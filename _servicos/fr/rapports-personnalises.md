@@ -19,6 +19,4 @@ process: ["Nous définissons les indicateurs et sources.","Nous concevons le rap
 faq: [{"q":"Pouvez-vous utiliser les données de mon ERP ?","a":"Nous évaluons les accès autorisés et la structure des données."},{"q":"Pouvez-vous générer des rapports périodiques ?","a":"Oui, selon la disponibilité des données et l'environnement."}]
 related: ["/servicos/software-sob-medida","/servicos/dba-remoto","/servicos/automacao-de-emails"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

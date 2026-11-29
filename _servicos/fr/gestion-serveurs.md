@@ -19,6 +19,4 @@ process: ["Nous identifions systèmes, fonctions et accès.","Nous définissons 
 faq: [{"q":"Gérez-vous des serveurs tiers ?","a":"Oui, avec accès autorisé et compatibilité technique."},{"q":"Licences et hébergement sont-ils inclus ?","a":"Ces éléments sont détaillés dans la proposition."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

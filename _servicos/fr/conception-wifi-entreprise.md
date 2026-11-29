@@ -19,6 +19,4 @@ process: ["Nous identifions zones, équipements et usages.","Nous évaluons infr
 faq: [{"q":"Plus de points d'accès améliorent-ils toujours le Wi-Fi ?","a":"Placement, interférences, canaux et capacité sont essentiels."},{"q":"Puis-je réutiliser mes équipements ?","a":"Nous évaluons compatibilité et capacité avant remplacement."},{"q":"Concevez-vous des réseaux invités ?","a":"Oui, en les séparant du réseau interne."},{"q":"Pouvez-vous créer une page de connexion ?","a":"Oui, selon les équipements, l'authentification et la minimisation des données."}]
 related: ["/servicos/redes-corporativas-natal","/servicos/cabeamento-estruturado-natal"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

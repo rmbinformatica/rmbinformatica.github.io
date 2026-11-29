@@ -19,6 +19,4 @@ process: ["Nous identifions distribution, application et dépendances.","Nous d�
 faq: [{"q":"Intervenez-vous sur des serveurs cloud ?","a":"Oui, avec accès autorisé."},{"q":"Dois-je mettre à jour une application ancienne en même temps que le système ?","a":"Nous évaluons les alternatives de compatibilité avant toute modification."},{"q":"Travaillez-vous avec toutes les distributions ?","a":"Nous examinons version, distribution et exigences."}]
 related: ["/servicos/servidores-em-natal","/servicos/windows-server","/servicos/virtualizacao-de-servidores"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Nous identifions objectifs, équipe et outils.","Nous définissons le
 faq: [{"q":"Remplacez-vous le développeur ?","a":"Nous pouvons fournir un appui technique et définir les responsabilités selon le projet."},{"q":"Travaillez-vous avec tous les assistants d'IA ?","a":"Le conseil se concentre sur le résultat technique et évalue les outils utilisés."}]
 related: ["/servicos/revisao-arquitetura-software-ia","/servicos/auditoria-de-codigo-ia","/servicos/treinamento-de-ti"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

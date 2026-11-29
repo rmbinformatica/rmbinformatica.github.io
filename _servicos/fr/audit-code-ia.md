@@ -19,6 +19,4 @@ process: ["Nous identifions objectifs, dépôt de code et technologies.","Nous e
 faq: [{"q":"La correction du code est-elle incluse ?","a":"L'audit identifie les problèmes ; nous pouvons proposer des corrections séparément."},{"q":"Garantissez-vous l'absence de vulnérabilités ?","a":"La revue réduit les risques identifiables mais ne garantit pas l'absence totale de défauts."}]
 related: ["/servicos/revisao-arquitetura-software-ia","/servicos/recuperacao-projetos-vibe-coding","/servicos/documentacao-de-ti"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -7,6 +7,4 @@ category_id: "software"
 translation_key: "category-software"
 permalink: "/fr/services/developpement-logiciel-et-integration/"
 services: ["/fr/services/logiciel-sur-mesure/","/fr/services/automatisation-infrastructure/","/fr/services/bots-et-notifications/","/fr/services/rapports-personnalises/","/fr/services/conversion-fichiers/","/fr/services/developpement-api-rest/"]
-noindex: true
-sitemap: false
 ---

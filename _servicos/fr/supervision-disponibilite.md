@@ -19,6 +19,4 @@ process: ["Nous identifions les services et points de contrôle.","Nous définis
 faq: [{"q":"Dois-je héberger mes systèmes chez RMB ?","a":"Non, nous pouvons superviser les services d'autres fournisseurs via des points accessibles et autorisés."},{"q":"Une assistance humaine est-elle assurée 24 h/24 ?","a":"Les contrôles sont automatisés ; horaires et responsabilités de réponse sont convenus séparément."},{"q":"Vérifiez-vous toutes les fonctions du système ?","a":"Les contrôles portent sur les points configurés, pas nécessairement sur toutes les fonctions ou la livraison effective des messages."},{"q":"Puis-je partager le statut avec mes clients ?","a":"Oui, nous évaluons les pages de statut et les autorisations selon vos besoins."}]
 related: ["/servicos/monitoramento-de-infraestrutura","/servicos/hospedagem-de-sites","/servicos/gerenciamento-de-servidores","/servicos/bots-e-notificacoes"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Nous identifions les systèmes concernés.","Nous définissons les ch
 faq: [{"q":"Est-ce applicable hors du Brésil ?","a":"Ce service s'adresse aux entreprises et systèmes qui traitent le CNPJ brésilien."},{"q":"Le conseil fiscal est-il inclus ?","a":"Notre service se concentre sur l'adaptation technologique."}]
 related: ["/servicos/software-sob-medida","/servicos/dba-remoto","/servicos/integracao-de-sistemas-api"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

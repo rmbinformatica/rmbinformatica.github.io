@@ -7,6 +7,4 @@ category_id: "devops"
 translation_key: "category-devops"
 permalink: "/fr/services/conteneurs-et-devops/"
 services: ["/fr/services/conseil-docker/","/fr/services/modernisation-systemes-anciens/"]
-noindex: true
-sitemap: false
 ---

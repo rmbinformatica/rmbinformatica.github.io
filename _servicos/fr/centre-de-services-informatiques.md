@@ -19,6 +19,4 @@ process: ["Nous identifions canaux, équipes et types de demandes.","Nous défin
 faq: [{"q":"Dois-je changer d'outil ?","a":"Nous évaluons d'abord si votre outil répond aux besoins."},{"q":"Pouvez-vous le gérer ensuite ?","a":"Oui, les tâches et la couverture sont définies dans la proposition."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Nous identifions le public et les sources d'information.","Nous défi
 faq: [{"q":"Puis-je utiliser la documentation existante ?","a":"Oui, nous examinons les formats et la structure pour la valoriser."},{"q":"Peut-elle être privée ?","a":"Nous évaluons les options d'authentification et d'autorisation."}]
 related: ["/servicos/documentacao-de-ti","/servicos/criacao-de-sites","/servicos/implantacao-service-desk"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

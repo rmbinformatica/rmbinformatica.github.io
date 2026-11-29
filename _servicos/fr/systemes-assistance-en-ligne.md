@@ -19,6 +19,4 @@ process: ["Nous identifions canaux, équipes et exigences.","Nous définissons l
 faq: [{"q":"Le personnel chargé de répondre est-il inclus ?","a":"Le service concerne le déploiement technique ; l'exploitation par les opérateurs est définie séparément."},{"q":"Puis-je intégrer mon site actuel ?","a":"Oui, nous examinons la technologie et les possibilités d'intégration."}]
 related: ["/servicos/solucoes-open-source","/servicos/implantacao-service-desk","/servicos/criacao-de-sites"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

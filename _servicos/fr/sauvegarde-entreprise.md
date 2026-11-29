@@ -19,6 +19,4 @@ process: ["Nous identifions données, volumes, criticité et tolérance aux pert
 faq: [{"q":"Synchroniser les fichiers équivaut-il à une sauvegarde ?","a":"Pas nécessairement : modifications et suppressions peuvent se propager. Nous planifions une restauration indépendante."},{"q":"Puis-je conserver une copie hors site ?","a":"Oui, selon sécurité, connectivité et stockage."},{"q":"Comment savoir si cela fonctionne ?","a":"Nous vérifions l'exécution et réalisons les tests de restauration convenus."},{"q":"Peut-on restaurer après tout incident ?","a":"Les limites dépendent de la stratégie, de l'infrastructure et des tests."},{"q":"Les instantanés remplacent-ils des sauvegardes indépendantes ?","a":"Non, ils permettent de retrouver des états antérieurs mais dépendent de l'infrastructure."}]
 related: ["/servicos/gerenciamento-de-servidores","/servicos/virtualizacao-de-servidores","/servicos/dba-remoto"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

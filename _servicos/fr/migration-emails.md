@@ -19,6 +19,4 @@ process: ["Nous identifions fournisseurs, boîtes et volumes.","Nous définisson
 faq: [{"q":"Puis-je conserver mes adresses ?","a":"Dans de nombreux cas, oui, selon le contrôle du domaine et la destination."},{"q":"Migrez-vous contacts et calendriers ?","a":"Nous les évaluons séparément selon les fournisseurs."},{"q":"Vais-je cesser de recevoir des messages ?","a":"Nous planifions la transition pour limiter les interruptions selon les conditions des fournisseurs."},{"q":"Pouvez-vous migrer de très grandes boîtes ?","a":"Nous évaluons volumes, limites et délais."},{"q":"Convertissez-vous des archives ?","a":"Oui, après vérification des formats et de la compatibilité."}]
 related: ["/servicos/hospedagem-email","/servicos/assessoria-registro-de-dominios","/servicos/automacao-de-emails"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

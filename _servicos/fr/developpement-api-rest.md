@@ -19,6 +19,4 @@ process: ["Nous identifions les systèmes et flux d'information.","Nous définis
 faq: [{"q":"Pouvez-vous connecter toutes les plateformes ?","a":"Nous examinons les API, la documentation et les autorisations disponibles."},{"q":"Peut-on automatiser les échanges ?","a":"Oui, nous définissons la fréquence et les mécanismes selon le processus."}]
 related: ["/servicos/software-sob-medida","/servicos/conversores-de-arquivos","/servicos/bots-e-notificacoes"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

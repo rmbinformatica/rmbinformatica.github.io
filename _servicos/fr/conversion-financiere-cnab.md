@@ -19,6 +19,4 @@ process: ["Nous examinons les spécifications et exemples autorisés.","Nous dé
 faq: [{"q":"CNAB est-il une norme internationale ?","a":"Ce format est utilisé au Brésil ; nous évaluons les autres formats selon leurs spécifications."},{"q":"Pouvez-vous adapter des fichiers de plusieurs banques ?","a":"Oui, après examen des variantes et exigences de chaque établissement."}]
 related: ["/servicos/conversores-de-arquivos","/servicos/conciliacao-bancaria","/servicos/integracao-pix-e-apis-bancarias"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

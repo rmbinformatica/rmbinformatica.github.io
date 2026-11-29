@@ -19,6 +19,4 @@ process: ["Nous identifions symptômes, charge et technologie.","Nous analysons 
 faq: [{"q":"Garantissez-vous une amélioration précise ?","a":"Nous mesurons les résultats selon les problèmes identifiés et l'environnement."},{"q":"Pouvez-vous intervenir sur des bases en production ?","a":"Oui, avec contrôles d'accès et modifications planifiées."}]
 related: ["/servicos/dba-remoto","/servicos/engenharia-de-dados-etl","/servicos/relatorios-personalizados"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

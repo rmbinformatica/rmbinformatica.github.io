@@ -19,6 +19,4 @@ process: ["Nous identifions applications et ressources.","Nous définissons moda
 faq: [{"q":"Quelle différence entre les deux modalités ?","a":"Pour un VPS infogéré, nous convenons des tâches administratives ; pour l'autre, votre équipe gère le système."},{"q":"Les sauvegardes sont-elles incluses ?","a":"Protection et restauration sont définies dans la proposition."},{"q":"Puis-je augmenter les ressources ?","a":"Nous évaluons les possibilités selon l'infrastructure."},{"q":"Puis-je souscrire uniquement à la supervision ?","a":"Oui, nous pouvons contrôler les services accessibles sans administrer le système d'exploitation."}]
 related: ["/servicos/gerenciamento-de-servidores","/servicos/servidores-linux","/servicos/hospedagem-de-sistemas","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

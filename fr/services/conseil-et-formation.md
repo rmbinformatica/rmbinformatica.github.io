@@ -7,6 +7,4 @@ category_id: "consulting"
 translation_key: "category-consulting"
 permalink: "/fr/services/conseil-et-formation/"
 services: ["/fr/services/documentation-informatique/","/fr/services/centre-de-services-informatiques/","/fr/services/formation-equipes-informatiques/","/fr/services/supervision-developpement-ia/"]
-noindex: true
-sitemap: false
 ---

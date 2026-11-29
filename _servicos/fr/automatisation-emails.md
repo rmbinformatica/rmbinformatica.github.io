@@ -19,6 +19,4 @@ process: ["Nous identifions types de messages et résultats attendus.","Nous dé
 faq: [{"q":"Extrayez-vous des données de différents formats ?","a":"Nous évaluons les exemples et la régularité des messages."},{"q":"Pouvez-vous transmettre les données à un autre système ?","a":"Oui, nous étudions formats et interfaces."},{"q":"Dois-je envoyer des mots de passe dans le formulaire ?","a":"Non, nous gérons les accès par des canaux appropriés."},{"q":"Un message peut-il déclencher un processus ?","a":"Oui, selon les interfaces et règles autorisées."},{"q":"Pouvez-vous extraire certaines pièces jointes uniquement ?","a":"Oui, nous définissons filtres et mesures de traitement sécurisé."}]
 related: ["/servicos/migracao-de-emails","/servicos/software-sob-medida","/servicos/bots-e-notificacoes"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

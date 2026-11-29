@@ -19,6 +19,4 @@ process: ["Nous examinons infrastructure et symptômes.","Nous choisissons la co
 faq: [{"q":"Pouvez-vous configurer Cloudflare de zéro ?","a":"Oui, nous planifions domaine, hébergement et services existants."},{"q":"Est-ce utile contre les attaques DDoS ?","a":"Cloudflare propose des fonctions d'atténuation dont l'efficacité dépend de l'architecture et de la configuration."},{"q":"Faut-il une offre payante ?","a":"Nous comparons fonctions et limites selon vos besoins."},{"q":"Remplace-t-il l'hébergement ?","a":"Il complète généralement le serveur d'origine."},{"q":"La rapidité sera-t-elle améliorée ?","a":"Nous identifions les optimisations et mesurons les résultats selon l'application et l'environnement."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/gerenciamento-cpanel","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Nous identifions le périmètre et les sources.","Nous structurons la
 faq: [{"q":"Insérez-vous les mots de passe dans les documents ?","a":"Nous n'incluons pas de secrets dans la documentation courante ; nous définissons des références vers des mécanismes sécurisés."},{"q":"Pouvez-vous documenter les infrastructures existantes ?","a":"Oui, avec les accès autorisés et la collaboration des responsables."}]
 related: ["/servicos/consultoria-de-ti-natal","/servicos/implantacao-service-desk","/servicos/gerenciamento-de-servidores"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

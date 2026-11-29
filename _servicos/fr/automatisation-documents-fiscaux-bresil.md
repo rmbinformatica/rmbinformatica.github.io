@@ -19,6 +19,4 @@ process: ["Nous identifions les documents, sources et objectifs.","Nous définis
 faq: [{"q":"Le conseil fiscal est-il inclus ?","a":"Le service est technique et utilise les règles validées par les responsables fiscaux."},{"q":"Est-ce applicable à d'autres pays ?","a":"Cette offre concerne le Brésil ; les autres formats nécessitent une évaluation spécifique."}]
 related: ["/servicos/engenharia-de-dados-etl","/servicos/conversores-de-arquivos","/servicos/integracao-de-sistemas-api"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

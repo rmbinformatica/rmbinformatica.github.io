@@ -19,6 +19,4 @@ process: ["Nous examinons les exemples autorisés.","Nous définissons les corre
 faq: [{"q":"Convertissez-vous des formats propriétaires ?","a":"Nous évaluons la documentation, les accès et la compatibilité."},{"q":"Pouvez-vous traiter des fichiers par lots ?","a":"Oui, nous concevons l'automatisation selon les volumes et l'environnement."}]
 related: ["/servicos/integracao-de-sistemas-api","/servicos/software-sob-medida","/servicos/engenharia-de-dados-etl"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Nous identifions utilisateurs, applications, versions et licences.","
 faq: [{"q":"Puis-je conserver mon domaine ?","a":"Nous vérifions intégrité et version pour choisir entre maintenance et migration."},{"q":"L'accès distant nécessite-t-il des licences ?","a":"Cela dépend des modalités et utilisateurs ; nous l'évaluons dans la proposition."},{"q":"Configurez-vous les autorisations des dossiers ?","a":"Oui, selon les groupes et règles approuvés."}]
 related: ["/servicos/servidores-em-natal","/servicos/servidores-linux","/servicos/virtualizacao-de-servidores"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

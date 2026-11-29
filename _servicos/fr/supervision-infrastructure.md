@@ -19,6 +19,4 @@ process: ["Nous identifions ressources, services critiques et indicateurs.","Nou
 faq: [{"q":"Une assistance humaine est-elle assurée 24 h/24 ?","a":"Les contrôles peuvent être automatisés ; les horaires de réponse sont convenus séparément."},{"q":"Les mises à jour sont-elles automatiques ?","a":"Nous définissons les politiques selon criticité, compatibilité et fenêtres approuvées."},{"q":"Puis-je héberger mon propre RMM ?","a":"Oui, nous évaluons plateforme et sécurité."},{"q":"Pouvez-vous superviser des services d'autres fournisseurs ?","a":"Oui, au moyen de points de contrôle autorisés et accessibles."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

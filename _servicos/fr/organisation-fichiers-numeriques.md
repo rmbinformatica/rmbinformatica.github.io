@@ -19,6 +19,4 @@ process: ["Nous examinons exemples et objectifs.","Nous définissons les règles
 faq: [{"q":"Pouvez-vous conserver les fichiers originaux ?","a":"Nous concevons le processus pour les protéger selon les exigences."},{"q":"Pouvez-vous organiser les fichiers à partir des métadonnées ?","a":"Oui, lorsqu'elles sont disponibles et adaptées au classement."}]
 related: ["/servicos/backup-corporativo","/servicos/engenharia-de-dados-etl","/servicos/nextcloud-empresarial"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

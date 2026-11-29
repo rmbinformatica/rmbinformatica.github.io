@@ -19,6 +19,4 @@ process: ["Nous identifions utilisateurs, exigences et état du projet.","Nous d
 faq: [{"q":"Pouvez-vous publier n'importe quel prototype ?","a":"Nous évaluons d'abord son état, ses exigences et ses risques afin de définir la démarche adaptée."},{"q":"L'assistance ultérieure est-elle incluse ?","a":"Nous pouvons définir l'hébergement, la supervision et la maintenance selon les besoins de l'application."}]
 related: ["/servicos/revisao-arquitetura-software-ia","/servicos/consultoria-docker","/servicos/hospedagem-de-sistemas"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

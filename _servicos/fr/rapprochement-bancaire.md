@@ -19,6 +19,4 @@ process: ["Nous identifions les sources et critères de rapprochement.","Nous d�
 faq: [{"q":"L'outil remplace-t-il la vérification comptable ?","a":"Il facilite le traitement et signale les exceptions ; les décisions comptables relèvent des responsables compétents."},{"q":"Pouvez-vous traiter les données de plusieurs banques ?","a":"Nous évaluons les formats et les différences entre fournisseurs."}]
 related: ["/servicos/conversores-de-arquivos","/servicos/integracao-bancaria-cnab","/servicos/relatorios-personalizados"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

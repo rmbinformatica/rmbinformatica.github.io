@@ -19,6 +19,4 @@ process: ["Nous alignons plateformes, accès et processus d'escalade.","Nous dé
 faq: [{"q":"Travaillez-vous en marque blanche ?","a":"Oui, nous pouvons définir une collaboration avec responsabilités et confidentialité."},{"q":"Remplacez-vous le niveau 1 ?","a":"Nous nous concentrons sur le support spécialisé et convenons du processus d'assistance."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/monitoramento-de-infraestrutura"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

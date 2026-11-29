@@ -19,6 +19,4 @@ process: ["Nous identifions utilisateurs, objectifs et contraintes.","Nous propo
 faq: [{"q":"Pouvez-vous améliorer un système existant ?","a":"Nous évaluons le code, les dépendances et les exigences."},{"q":"La maintenance est-elle incluse ?","a":"Nous pouvons définir l'assistance ultérieure dans la proposition."}]
 related: ["/servicos/relatorios-personalizados","/servicos/automacao-de-infraestrutura","/servicos/hospedagem-de-sistemas"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

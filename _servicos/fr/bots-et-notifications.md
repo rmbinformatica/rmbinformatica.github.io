@@ -19,6 +19,4 @@ process: ["Nous identifions les événements et canaux.","Nous définissons les 
 faq: [{"q":"Pouvez-vous envoyer des alertes via Telegram ?","a":"Oui, nous évaluons l'intégration et les autorisations du canal."},{"q":"Pouvez-vous éviter les messages en double ?","a":"Nous concevons des règles de déduplication selon les événements."}]
 related: ["/servicos/automacao-de-emails","/servicos/automacao-de-infraestrutura","/servicos/software-sob-medida","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

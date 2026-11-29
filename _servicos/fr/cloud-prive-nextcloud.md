@@ -19,6 +19,4 @@ process: ["Nous identifions utilisateurs, volumes et workflows.","Nous définiss
 faq: [{"q":"Puis-je utiliser mon propre serveur ?","a":"Oui, nous évaluons la capacité et les exigences."},{"q":"La synchronisation remplace-t-elle la sauvegarde ?","a":"Pas nécessairement ; nous recommandons une stratégie de restauration indépendante."}]
 related: ["/servicos/solucoes-open-source","/servicos/backup-corporativo","/servicos/servidores-linux"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

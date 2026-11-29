@@ -19,6 +19,4 @@ process: ["Nous identifions les exigences et l'architecture actuelle.","Nous ana
 faq: [{"q":"Faut-il changer toutes les technologies ?","a":"Pas nécessairement : nous hiérarchisons selon les problèmes et objectifs."},{"q":"Pouvez-vous appliquer les recommandations ?","a":"Nous pouvons évaluer séparément les étapes de mise en œuvre."}]
 related: ["/servicos/preparacao-aplicacoes-ia-producao","/servicos/software-sob-medida","/servicos/documentacao-de-ti"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Nous identifions le public, les objectifs et les ressources.","Nous d
 faq: [{"q":"L'hébergement et le domaine sont-ils inclus ?","a":"Nous pouvons combiner ces services dans la proposition."},{"q":"Garantissez-vous le classement dans les moteurs de recherche ?","a":"Nous appliquons les bonnes pratiques techniques ; le classement dépend de nombreux facteurs."}]
 related: ["/servicos/criacao-de-landing-pages","/servicos/hospedagem-de-sites","/servicos/assessoria-registro-de-dominios"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

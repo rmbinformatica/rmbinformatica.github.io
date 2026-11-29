@@ -7,6 +7,4 @@ category_id: "finance"
 translation_key: "category-finance"
 permalink: "/fr/services/integration-bancaire-et-financiere/"
 services: ["/fr/services/integration-api-bancaires-pix/","/fr/services/conversion-financiere-cnab/","/fr/services/rapprochement-bancaire/","/fr/services/automatisation-documents-fiscaux-bresil/","/fr/services/logiciel-sur-mesure/"]
-noindex: true
-sitemap: false
 ---

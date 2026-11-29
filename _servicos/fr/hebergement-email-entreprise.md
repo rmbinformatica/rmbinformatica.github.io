@@ -19,6 +19,4 @@ process: ["Nous identifions domaine, utilisateurs, volumes et accès.","Nous pro
 faq: [{"q":"Puis-je conserver mes adresses ?","a":"Si vous contrôlez le domaine, nous étudions comment les conserver."},{"q":"Pouvez-vous migrer les messages ?","a":"Oui, selon les boîtes, les volumes et le fournisseur d'origine."},{"q":"Puis-je avoir mon propre serveur ?","a":"Oui, nous évaluons infrastructure, délivrabilité, sécurité et maintenance."},{"q":"Quel est le tarif ?","a":"Demandez une proposition en précisant le stockage et le nombre de boîtes."},{"q":"La supervision garantit-elle la livraison des messages ?","a":"Elle vérifie la connectivité et la disponibilité ; les tests complets d'envoi et de réception nécessitent une configuration spécifique."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/hospedagem-de-sistemas","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

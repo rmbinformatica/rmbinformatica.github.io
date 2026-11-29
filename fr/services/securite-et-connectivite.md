@@ -7,6 +7,4 @@ category_id: "security"
 translation_key: "category-security"
 permalink: "/fr/services/securite-et-connectivite/"
 services: ["/fr/services/pare-feu-entreprise/","/fr/services/vpn-entreprise/","/fr/services/assistance-informatique-entreprise/","/fr/services/conception-wifi-entreprise/","/fr/services/solutions-open-source/","/fr/services/supervision-infrastructure/"]
-noindex: true
-sitemap: false
 ---

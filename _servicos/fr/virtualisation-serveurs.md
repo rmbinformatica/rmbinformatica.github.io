@@ -19,6 +19,4 @@ process: ["Nous identifions matériel, systèmes et dépendances.","Nous défini
 faq: [{"q":"Puis-je réutiliser mes serveurs ?","a":"Nous évaluons capacité, compatibilité et état du matériel."},{"q":"La migration nécessite-t-elle une interruption ?","a":"Nous planifions la fenêtre selon l'architecture et les besoins."},{"q":"Pouvez-vous déployer un SDN ?","a":"Oui, nous évaluons plateforme, topologie et exigences."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

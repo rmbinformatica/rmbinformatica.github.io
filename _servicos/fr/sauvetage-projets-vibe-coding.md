@@ -19,6 +19,4 @@ process: ["Nous examinons l'état du projet et les objectifs.","Nous proposons u
 faq: [{"q":"Peut-on toujours récupérer le code existant ?","a":"Nous évaluons son état et le coût de la reprise par rapport aux alternatives."},{"q":"Pouvez-vous travailler sur des projets créés avec différents outils d'IA ?","a":"Oui, nous examinons les technologies, le code disponible et les accès autorisés."}]
 related: ["/servicos/auditoria-de-codigo-ia","/servicos/preparacao-aplicacoes-ia-producao","/servicos/modernizacao-de-sistemas-legados"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

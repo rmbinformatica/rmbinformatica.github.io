@@ -19,6 +19,4 @@ process: ["Nous identifions utilisateurs, équipements et problèmes récurrents
 faq: [{"q":"L'assistance est-elle illimitée ?","a":"La proposition précise la couverture et les modalités."},{"q":"Puis-je demander une intervention ponctuelle ?","a":"Oui, nous évaluons le problème et la disponibilité."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-infraestrutura"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Nous identifions topologie, connexions et besoins d'accès.","Nous d�
 faq: [{"q":"Dois-je remplacer mon routeur ?","a":"Nous vérifions d'abord compatibilité et capacité."},{"q":"Le pare-feu bloque-t-il toutes les attaques ?","a":"Il fait partie d'une stratégie comprenant maintenance et autres protections."},{"q":"Pouvez-vous le gérer à distance ?","a":"Oui, par accès administratif sécurisé et autorisé."}]
 related: ["/servicos/vpn-empresarial","/servicos/redundancia-de-internet-natal","/servicos/gerenciamento-de-redes"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

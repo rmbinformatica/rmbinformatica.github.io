@@ -19,6 +19,4 @@ process: ["Nous identifions versions, architecture et accès.","Nous convenons d
 faq: [{"q":"Gérez-vous des serveurs tiers ?","a":"Oui, avec autorisation et accès approprié."},{"q":"Les licences sont-elles incluses ?","a":"Licences et infrastructure sont détaillées séparément."},{"q":"Travaillez-vous avec les agences ?","a":"Oui, nous définissons les responsabilités et conditions de collaboration."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/consultoria-cloudflare"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

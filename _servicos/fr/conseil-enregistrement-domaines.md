@@ -19,6 +19,4 @@ process: ["Nous identifions noms, extensions et finalités.","Nous vérifions la
 faq: [{"q":"Le domaine sera-t-il au nom de mon entreprise ?","a":"Nous définissons le titulaire conformément aux règles de l'extension."},{"q":"Puis-je enregistrer des domaines internationaux ?","a":"Oui, lorsque les conditions applicables sont remplies."},{"q":"Garantissez-vous la disponibilité ?","a":"Elle peut évoluer avant l'enregistrement ; il convient aussi de vérifier les droits de marque."},{"q":"L'hébergement est-il inclus ?","a":"Ce sont des services distincts que nous pouvons combiner."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/hospedagem-email","/servicos/consultoria-cloudflare"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

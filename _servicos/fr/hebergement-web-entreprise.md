@@ -19,6 +19,4 @@ process: ["Nous identifions technologies, domaine, volumes et besoins d'assistan
 faq: [{"q":"Dois-je transférer mon domaine ?","a":"Pas nécessairement. Nous examinons les enregistrements DNS pour conserver votre bureau d'enregistrement lorsque c'est possible."},{"q":"HTTPS est-il inclus ?","a":"La configuration et le renouvellement des certificats sont précisés dans la proposition."},{"q":"Travaillez-vous avec les agences ?","a":"Oui, nous pouvons préparer une solution pour les sites de vos clients."},{"q":"Puis-je superviser mon site ?","a":"Oui, nous pouvons intégrer des contrôles et alertes automatisés."}]
 related: ["/servicos/hospedagem-email","/servicos/hospedagem-de-sistemas","/servicos/consultoria-cloudflare","/servicos/assessoria-registro-de-dominios","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

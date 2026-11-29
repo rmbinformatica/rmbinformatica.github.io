@@ -19,6 +19,4 @@ process: ["Nous identifions sites, équipements et accès.","Nous définissons r
 faq: [{"q":"Gérez-vous plusieurs sites ?","a":"Oui, nous organisons la gestion selon la connectivité et les accès distants."},{"q":"L'installation physique est-elle incluse ?","a":"Nous privilégions la gestion à distance ; les interventions locales sont coordonnées séparément."}]
 related: ["/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-infraestrutura"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

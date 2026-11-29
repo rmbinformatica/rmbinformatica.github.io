@@ -19,6 +19,4 @@ process: ["Nous examinons dépendances, exigences de l'éditeur et usages.","Nou
 faq: [{"q":"Peut-on héberger n'importe quel ERP ?","a":"Nous examinons architecture, licences et exigences afin de choisir l'environnement adapté."},{"q":"L'assistance sur l'ERP est-elle incluse ?","a":"Nous définissons les responsabilités et coordonnons avec l'éditeur si nécessaire."},{"q":"Comment dimensionnez-vous l'environnement ?","a":"Nous prenons en compte utilisateurs, volumes, charge et exigences techniques."},{"q":"Vérifiez-vous toutes les fonctions ?","a":"Les contrôles de disponibilité portent sur des points définis ; les tests fonctionnels sont évalués séparément."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/gerenciamento-cpanel","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

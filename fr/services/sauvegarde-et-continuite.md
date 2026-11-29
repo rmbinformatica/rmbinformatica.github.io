@@ -7,6 +7,4 @@ category_id: "backup"
 translation_key: "category-backup"
 permalink: "/fr/services/sauvegarde-et-continuite/"
 services: ["/fr/services/sauvegarde-entreprise/"]
-noindex: true
-sitemap: false
 ---

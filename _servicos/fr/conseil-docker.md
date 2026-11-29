@@ -19,6 +19,4 @@ process: ["Nous identifions applications, services et infrastructures.","Nous d�
 faq: [{"q":"Intervenez-vous sur des environnements tiers ?","a":"Oui, avec accès autorisé."},{"q":"Le développement applicatif est-il inclus ?","a":"Nous nous concentrons sur l'environnement ; le développement peut être évalué séparément."},{"q":"Peut-on conteneuriser toute application ?","a":"Nous examinons architecture, dépendances, licences, persistance et exploitation."},{"q":"Pouvez-vous automatiser les déploiements ?","a":"Oui, selon le dépôt de code, l'infrastructure, les tests et le retour arrière."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

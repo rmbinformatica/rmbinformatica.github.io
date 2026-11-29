@@ -1,3 +1,6 @@
 # Approved permanent URL migrations. JSON syntax is valid YAML 1.2.
-# Empty until destination pages and mappings are approved.
-{"redirects": []}
+{
+  "redirects": [
+    {"from": "/contato.html", "to": "/contato", "status": 301}
+  ]
+}

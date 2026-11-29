@@ -10,7 +10,7 @@
       node.textContent = message;
       if (failed) {
         const link = document.createElement('a');
-        link.href = '/contato.html';
+        link.href = '/contato';
         link.textContent = 'Usar formulário de contato';
         node.append(' ', link);
       }

@@ -34,11 +34,13 @@ end
 puts "Proposal schemas and #{pages.size} rendered forms validated"
 
 contacts = {
-  'contato.html'=>'pt', 'en/contact/index.html'=>'en', 'es/contacto/index.html'=>'es',
+  'contato'=>'pt', 'en/contact/index.html'=>'en', 'es/contacto/index.html'=>'es',
   'it/contatti/index.html'=>'it', 'fr/contact/index.html'=>'fr', 'de/kontakt/index.html'=>'de'
 }
 contacts.each do |route, lang|
-  html = File.read(File.join(root, route))
+  path = File.join(root, route)
+  path += '.html' unless File.file?(path)
+  html = File.read(path)
   form = html[/<form\b[^>]*\bdata-contact-form\b[^>]*>.*?<\/form>/m]
   raise "Missing contact form #{route}" unless form
   %w[nome email celular mensagem].each do |field|

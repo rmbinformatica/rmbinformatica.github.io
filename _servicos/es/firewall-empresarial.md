@@ -19,6 +19,4 @@ process: ["Identificamos topología, enlaces y necesidades de acceso.","Definimo
 faq: [{"q":"¿Debo sustituir mi router?","a":"Primero revisamos compatibilidad y capacidad."},{"q":"¿El firewall detiene todos los ataques?","a":"Forma parte de una estrategia de protección que incluye mantenimiento y otras medidas."},{"q":"¿Pueden administrarlo remotamente?","a":"Sí, mediante acceso administrativo seguro y autorizado."}]
 related: ["/servicos/vpn-empresarial","/servicos/redundancia-de-internet-natal","/servicos/gerenciamento-de-redes"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

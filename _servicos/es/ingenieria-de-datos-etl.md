@@ -19,6 +19,4 @@ process: ["Identificamos fuentes y destinos autorizados.","Definimos reglas y cr
 faq: [{"q":"¿Pueden procesar datos de varios formatos?","a":"Sí, evaluamos estructura, volumen y documentación."},{"q":"¿Pueden automatizar cargas periódicas?","a":"Sí, según las fuentes, frecuencia y recursos."}]
 related: ["/servicos/dba-remoto","/servicos/conversores-de-arquivos","/servicos/relatorios-personalizados"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

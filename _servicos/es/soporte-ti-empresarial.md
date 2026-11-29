@@ -19,6 +19,4 @@ process: ["Identificamos usuarios, equipos e incidencias recurrentes.","Definimo
 faq: [{"q":"¿El soporte es ilimitado?","a":"La propuesta define cobertura y condiciones de atención."},{"q":"¿Puedo solicitar ayuda puntual?","a":"Sí, evaluamos la incidencia y disponibilidad."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-infraestrutura"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

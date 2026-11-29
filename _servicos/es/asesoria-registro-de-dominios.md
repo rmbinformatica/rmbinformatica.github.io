@@ -19,6 +19,4 @@ process: ["Identificamos nombres, extensiones y finalidad.","Revisamos disponibi
 faq: [{"q":"¿El dominio estará a nombre de mi empresa?","a":"Definimos la titularidad respetando las reglas de la extensión."},{"q":"¿Puedo registrar dominios internacionales?","a":"Sí, cuando se cumplen los requisitos aplicables."},{"q":"¿Garantizan la disponibilidad?","a":"Puede cambiar antes del registro; también conviene revisar derechos de marca."},{"q":"¿Incluye alojamiento?","a":"Son servicios distintos que podemos combinar."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/hospedagem-email","/servicos/consultoria-cloudflare"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

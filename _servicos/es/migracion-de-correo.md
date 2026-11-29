@@ -19,6 +19,4 @@ process: ["Identificamos proveedores, buzones y volumen.","Definimos responsabil
 faq: [{"q":"¿Puedo conservar mis direcciones?","a":"En muchos casos sí, según control del dominio y destino."},{"q":"¿Migran contactos y calendarios?","a":"Evaluamos estos elementos por separado según los proveedores."},{"q":"¿Dejaré de recibir mensajes?","a":"Planificamos la transición para reducir interrupciones, considerando condiciones de los proveedores."},{"q":"¿Pueden migrar buzones muy grandes?","a":"Evaluamos volumen, límites y plazos."},{"q":"¿Convierten archivos de mensajes?","a":"Sí, tras revisar formatos y compatibilidad."}]
 related: ["/servicos/hospedagem-email","/servicos/assessoria-registro-de-dominios","/servicos/automacao-de-emails"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

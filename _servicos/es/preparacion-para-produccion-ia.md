@@ -19,6 +19,4 @@ process: ["Identificamos usuarios, requisitos y estado del proyecto.","Definimos
 faq: [{"q":"¿Pueden publicar cualquier prototipo?","a":"Primero evaluamos su estado, requisitos y riesgos para definir el camino adecuado."},{"q":"¿Incluye soporte posterior?","a":"Podemos definir alojamiento, monitorización y mantenimiento según las necesidades de la aplicación."}]
 related: ["/servicos/revisao-arquitetura-software-ia","/servicos/consultoria-docker","/servicos/hospedagem-de-sistemas"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

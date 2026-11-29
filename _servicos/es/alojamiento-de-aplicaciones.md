@@ -19,6 +19,4 @@ process: ["Revisamos dependencias, requisitos del proveedor y uso.","Definimos r
 faq: [{"q":"¿Se puede alojar cualquier ERP?","a":"Revisamos arquitectura, licencias y requisitos para elegir el entorno adecuado."},{"q":"¿Incluye soporte del ERP?","a":"Definimos responsabilidades y coordinamos con el proveedor de software cuando corresponda."},{"q":"¿Cómo dimensionan el entorno?","a":"Consideramos usuarios, volumen, carga y requisitos técnicos."},{"q":"¿Se comprueban todas las funciones?","a":"Las comprobaciones de disponibilidad cubren puntos definidos; las pruebas funcionales se evalúan por separado."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/gerenciamento-cpanel","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

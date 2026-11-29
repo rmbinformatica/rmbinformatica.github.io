@@ -19,6 +19,4 @@ process: ["Identificamos objetivos, equipo y herramientas.","Definimos necesidad
 faq: [{"q":"¿Sustituyen al desarrollador?","a":"Podemos actuar como respaldo técnico y definir responsabilidades según el proyecto."},{"q":"¿Trabajan con cualquier asistente de IA?","a":"La consultoría se centra en el resultado técnico y evalúa las herramientas utilizadas."}]
 related: ["/servicos/revisao-arquitetura-software-ia","/servicos/auditoria-de-codigo-ia","/servicos/treinamento-de-ti"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

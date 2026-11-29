@@ -19,6 +19,4 @@ process: ["Revisamos ejemplos y objetivos.","Definimos reglas y medidas de prote
 faq: [{"q":"¿Pueden conservar los archivos originales?","a":"Diseñamos el proceso para proteger los originales según los requisitos."},{"q":"¿Pueden organizar archivos por metadatos?","a":"Sí, cuando están disponibles y son adecuados para la clasificación."}]
 related: ["/servicos/backup-corporativo","/servicos/engenharia-de-dados-etl","/servicos/nextcloud-empresarial"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

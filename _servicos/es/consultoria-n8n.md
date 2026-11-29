@@ -19,6 +19,4 @@ process: ["Identificamos procesos y plataformas.","Definimos infraestructura y f
 faq: [{"q":"¿Puedo alojar n8n en mi servidor?","a":"Sí, evaluamos infraestructura, seguridad y licenciamiento."},{"q":"¿Pueden corregir flujos existentes?","a":"Sí, revisamos los nodos, datos y dependencias."}]
 related: ["/servicos/integracao-de-sistemas-api","/servicos/automacao-de-infraestrutura","/servicos/bots-e-notificacoes","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

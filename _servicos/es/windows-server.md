@@ -19,6 +19,4 @@ process: ["Identificamos usuarios, aplicaciones, versiones y licencias.","Defini
 faq: [{"q":"¿Puedo conservar mi dominio?","a":"Revisamos su integridad y versión para elegir entre mantenimiento y migración."},{"q":"¿El acceso remoto requiere licencias?","a":"Depende de la modalidad y usuarios; lo evaluamos en la propuesta."},{"q":"¿Configuran permisos de carpetas?","a":"Sí, según grupos y reglas aprobadas."}]
 related: ["/servicos/servidores-em-natal","/servicos/servidores-linux","/servicos/virtualizacao-de-servidores"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

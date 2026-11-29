@@ -19,6 +19,4 @@ process: ["Identificamos documentos, fuentes y objetivos.","Definimos formatos y
 faq: [{"q":"¿Incluye asesoría tributaria?","a":"El servicio es tecnológico y utiliza reglas validadas por los responsables fiscales."},{"q":"¿Es aplicable a otros países?","a":"Esta oferta se centra en Brasil; otros formatos requieren evaluación propia."}]
 related: ["/servicos/engenharia-de-dados-etl","/servicos/conversores-de-arquivos","/servicos/integracao-de-sistemas-api"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

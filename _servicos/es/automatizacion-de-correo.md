@@ -19,6 +19,4 @@ process: ["Identificamos tipos de mensajes y resultados deseados.","Definimos re
 faq: [{"q":"¿Extraen datos de formatos diferentes?","a":"Evaluamos ejemplos y regularidad de los mensajes."},{"q":"¿Pueden enviar datos a otro sistema?","a":"Sí, estudiamos formatos e interfaces."},{"q":"¿Debo enviar contraseñas en el formulario?","a":"No; gestionamos accesos por canales adecuados."},{"q":"¿Un mensaje puede activar un proceso?","a":"Sí, según interfaces y reglas autorizadas."},{"q":"¿Pueden extraer solo ciertos adjuntos?","a":"Sí, definimos filtros y medidas de tratamiento seguro."}]
 related: ["/servicos/migracao-de-emails","/servicos/software-sob-medida","/servicos/bots-e-notificacoes"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

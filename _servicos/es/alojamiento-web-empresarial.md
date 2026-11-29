@@ -19,6 +19,4 @@ process: ["Identificamos tecnología, dominio, volumen y necesidades de soporte.
 faq: [{"q":"¿Debo transferir mi dominio?","a":"No necesariamente. Revisamos los registros DNS para conservar tu registrador cuando sea posible."},{"q":"¿Se incluye HTTPS?","a":"La configuración y renovación de certificados se definen en la propuesta."},{"q":"¿Trabajan con agencias?","a":"Sí, podemos preparar una solución para los sitios de tus clientes."},{"q":"¿Puedo monitorizar mi sitio?","a":"Sí, podemos incorporar comprobaciones y alertas automatizadas."}]
 related: ["/servicos/hospedagem-email","/servicos/hospedagem-de-sistemas","/servicos/consultoria-cloudflare","/servicos/assessoria-registro-de-dominios","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

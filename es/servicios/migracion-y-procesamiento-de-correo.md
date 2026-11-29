@@ -7,6 +7,4 @@ category_id: "mail"
 translation_key: "category-mail"
 permalink: "/es/servicios/migracion-y-procesamiento-de-correo/"
 services: ["/es/servicios/migracion-de-correo/","/es/servicios/automatizacion-de-correo/"]
-noindex: true
-sitemap: false
 ---

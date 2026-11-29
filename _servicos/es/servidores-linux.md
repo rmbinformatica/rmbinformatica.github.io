@@ -19,6 +19,4 @@ process: ["Identificamos distribución, aplicación y dependencias.","Definimos 
 faq: [{"q":"¿Trabajan con servidores en la nube?","a":"Sí, con acceso autorizado."},{"q":"¿Debo actualizar una aplicación heredada junto al sistema operativo?","a":"Evaluamos alternativas de compatibilidad antes de cambiar el entorno."},{"q":"¿Trabajan con cualquier distribución?","a":"Revisamos versión, distribución y requisitos para definir el servicio."}]
 related: ["/servicos/servidores-em-natal","/servicos/windows-server","/servicos/virtualizacao-de-servidores"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

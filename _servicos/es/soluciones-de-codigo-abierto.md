@@ -19,6 +19,4 @@ process: ["Identificamos necesidades y recursos.","Evaluamos alternativas y resp
 faq: [{"q":"¿Código abierto significa coste cero?","a":"Puede reducir costes de licencias, pero infraestructura, mantenimiento y soporte siguen siendo necesarios."},{"q":"¿Puedo conservar el control de mis datos?","a":"Diseñamos la ubicación, acceso y operación según tus requisitos."}]
 related: ["/servicos/nextcloud-empresarial","/servicos/servidores-linux","/servicos/consultoria-docker"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

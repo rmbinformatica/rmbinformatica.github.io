@@ -19,6 +19,4 @@ process: ["Identificamos objetivos, repositorio y tecnologías.","Revisamos el c
 faq: [{"q":"¿Incluye corrección del código?","a":"La auditoría identifica problemas; podemos proponer correcciones por separado."},{"q":"¿Garantiza que no existan vulnerabilidades?","a":"La revisión reduce riesgos identificables, pero no garantiza ausencia total de fallos."}]
 related: ["/servicos/revisao-arquitetura-software-ia","/servicos/recuperacao-projetos-vibe-coding","/servicos/documentacao-de-ti"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

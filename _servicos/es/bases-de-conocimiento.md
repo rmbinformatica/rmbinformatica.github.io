@@ -19,6 +19,4 @@ process: ["Identificamos público y fuentes de información.","Definimos estruct
 faq: [{"q":"¿Puedo utilizar documentación existente?","a":"Sí, revisamos formatos y estructura para aprovecharla."},{"q":"¿Puede ser privada?","a":"Evaluamos opciones de autenticación y permisos."}]
 related: ["/servicos/documentacao-de-ti","/servicos/criacao-de-sites","/servicos/implantacao-service-desk"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

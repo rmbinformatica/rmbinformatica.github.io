@@ -19,6 +19,4 @@ process: ["Identificamos eventos y canales.","Definimos reglas y accesos.","Desa
 faq: [{"q":"¿Pueden enviar avisos por Telegram?","a":"Sí, evaluamos la integración y permisos del canal."},{"q":"¿Pueden evitar mensajes duplicados?","a":"Diseñamos reglas de deduplicación según los eventos."}]
 related: ["/servicos/automacao-de-emails","/servicos/automacao-de-infraestrutura","/servicos/software-sob-medida","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

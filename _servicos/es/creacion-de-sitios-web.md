@@ -19,6 +19,4 @@ process: ["Identificamos público, objetivos y materiales.","Definimos estructur
 faq: [{"q":"¿Incluye alojamiento y dominio?","a":"Podemos combinar estos servicios en la propuesta."},{"q":"¿Garantizan posiciones en buscadores?","a":"Aplicamos buenas prácticas técnicas; la posición depende de múltiples factores."}]
 related: ["/servicos/criacao-de-landing-pages","/servicos/hospedagem-de-sites","/servicos/assessoria-registro-de-dominios"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

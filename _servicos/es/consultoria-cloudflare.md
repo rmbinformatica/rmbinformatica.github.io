@@ -19,6 +19,4 @@ process: ["Revisamos infraestructura y síntomas.","Elegimos configuración y pl
 faq: [{"q":"¿Pueden implantar Cloudflare desde cero?","a":"Sí, planificamos dominio, alojamiento y servicios existentes."},{"q":"¿Ayuda contra DDoS?","a":"Dispone de funciones de mitigación; su eficacia depende de la arquitectura y configuración."},{"q":"¿Necesito un plan de pago?","a":"Comparamos funciones y límites según tus necesidades."},{"q":"¿Sustituye el alojamiento?","a":"Normalmente complementa el servidor de origen."},{"q":"¿Mejorará la velocidad?","a":"Identificamos oportunidades y medimos los resultados según la aplicación y el entorno."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/gerenciamento-cpanel","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

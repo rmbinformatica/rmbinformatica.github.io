@@ -19,6 +19,4 @@ process: ["Identificamos servicios y puntos de comprobación.","Definimos frecue
 faq: [{"q":"¿Necesito alojar mis sistemas con RMB?","a":"No, podemos monitorizar servicios de otros proveedores mediante puntos accesibles y autorizados."},{"q":"¿Implica atención humana 24/7?","a":"Las comprobaciones son automatizadas; los horarios y responsabilidades de respuesta se acuerdan por separado."},{"q":"¿Comprueba todas las funciones del sistema?","a":"Las comprobaciones supervisan los puntos configurados, no necesariamente todas las funciones o la entrega efectiva de mensajes."},{"q":"¿Puedo compartir el estado con mis clientes?","a":"Sí, evaluamos páginas de estado y permisos según tus necesidades."}]
 related: ["/servicos/monitoramento-de-infraestrutura","/servicos/hospedagem-de-sites","/servicos/gerenciamento-de-servidores","/servicos/bots-e-notificacoes"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

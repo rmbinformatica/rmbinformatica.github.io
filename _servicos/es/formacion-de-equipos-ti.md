@@ -19,6 +19,4 @@ process: ["Identificamos participantes, conocimientos y objetivos.","Definimos t
 faq: [{"q":"¿La formación es personalizada?","a":"Sí, adaptamos el contenido a los objetivos y nivel del equipo."},{"q":"¿Incluye certificación oficial?","a":"No anunciamos certificaciones de fabricantes; el alcance formativo se define en la propuesta."}]
 related: ["/servicos/consultoria-de-ti-natal","/servicos/documentacao-de-ti","/servicos/implantacao-service-desk"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

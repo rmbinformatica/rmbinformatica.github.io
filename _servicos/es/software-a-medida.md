@@ -19,6 +19,4 @@ process: ["Identificamos usuarios, objetivos y restricciones.","Proponemos alcan
 faq: [{"q":"¿Pueden mejorar un sistema existente?","a":"Evaluamos el código, las dependencias y los requisitos."},{"q":"¿Incluye mantenimiento?","a":"Podemos definir soporte posterior en la propuesta."}]
 related: ["/servicos/relatorios-personalizados","/servicos/automacao-de-infraestrutura","/servicos/hospedagem-de-sistemas"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

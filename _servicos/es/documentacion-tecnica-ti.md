@@ -19,6 +19,4 @@ process: ["Identificamos el alcance y fuentes.","Estructuramos la documentación
 faq: [{"q":"¿Incluyen contraseñas en los documentos?","a":"No incorporamos secretos en documentación ordinaria; definimos referencias a mecanismos seguros."},{"q":"¿Pueden documentar infraestructura existente?","a":"Sí, con acceso autorizado y colaboración de los responsables."}]
 related: ["/servicos/consultoria-de-ti-natal","/servicos/implantacao-service-desk","/servicos/gerenciamento-de-servidores"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

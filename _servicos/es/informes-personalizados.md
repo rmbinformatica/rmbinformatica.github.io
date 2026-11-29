@@ -19,6 +19,4 @@ process: ["Definimos indicadores y fuentes.","Diseñamos el informe y validamos 
 faq: [{"q":"¿Pueden usar datos de mi ERP?","a":"Evaluamos acceso autorizado y estructura de datos."},{"q":"¿Pueden generar informes periódicos?","a":"Sí, según la disponibilidad de datos y el entorno."}]
 related: ["/servicos/software-sob-medida","/servicos/dba-remoto","/servicos/automacao-de-emails"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

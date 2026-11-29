@@ -19,6 +19,4 @@ process: ["Identificamos datos, volumen, criticidad y tolerancia a pérdidas.","
 faq: [{"q":"¿Sincronizar archivos equivale a hacer backup?","a":"No necesariamente: los cambios y eliminaciones pueden propagarse. Planificamos recuperación independiente."},{"q":"¿Puedo mantener una copia externa?","a":"Sí, considerando seguridad, conectividad y almacenamiento."},{"q":"¿Cómo sé que funciona?","a":"Además de verificar ejecución, realizamos pruebas de restauración acordadas."},{"q":"¿Se puede recuperar cualquier incidente?","a":"Los límites dependen de la estrategia, infraestructura y pruebas."},{"q":"¿Los snapshots sustituyen copias independientes?","a":"No, ayudan a recuperar estados anteriores, pero dependen de la infraestructura."}]
 related: ["/servicos/gerenciamento-de-servidores","/servicos/virtualizacao-de-servidores","/servicos/dba-remoto"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

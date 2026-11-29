@@ -19,6 +19,4 @@ process: ["Identificamos síntomas, carga y tecnología.","Analizamos consultas 
 faq: [{"q":"¿Garantizan una mejora específica?","a":"Medimos los resultados según los problemas identificados y el entorno."},{"q":"¿Pueden trabajar sobre bases en producción?","a":"Sí, con controles de acceso y cambios planificados."}]
 related: ["/servicos/dba-remoto","/servicos/engenharia-de-dados-etl","/servicos/relatorios-personalizados"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

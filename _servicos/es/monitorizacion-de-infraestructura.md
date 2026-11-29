@@ -19,6 +19,4 @@ process: ["Identificamos activos, servicios críticos e indicadores.","Definimos
 faq: [{"q":"¿Implica atención humana 24 horas?","a":"Las comprobaciones pueden automatizarse; los horarios de respuesta se acuerdan por separado."},{"q":"¿Las actualizaciones son automáticas?","a":"Definimos políticas según criticidad, compatibilidad y ventanas aprobadas."},{"q":"¿Puedo alojar mi propio RMM?","a":"Sí, evaluamos plataforma y seguridad."},{"q":"¿Pueden supervisar servicios de otros proveedores?","a":"Sí, mediante puntos de comprobación autorizados y accesibles."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

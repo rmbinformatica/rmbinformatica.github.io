@@ -19,6 +19,4 @@ process: ["Revisamos ejemplos autorizados.","Definimos correspondencias y reglas
 faq: [{"q":"¿Pueden convertir formatos propietarios?","a":"Evaluamos documentación, acceso y compatibilidad."},{"q":"¿Pueden procesar archivos por lotes?","a":"Sí, diseñamos la automatización según el volumen y entorno."}]
 related: ["/servicos/integracao-de-sistemas-api","/servicos/software-sob-medida","/servicos/engenharia-de-dados-etl"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Identificamos hardware, sistemas y dependencias.","Definimos arquitec
 faq: [{"q":"¿Puedo reutilizar servidores existentes?","a":"Evaluamos capacidad, compatibilidad y estado del hardware."},{"q":"¿La migración requiere interrupciones?","a":"Planificamos la ventana según arquitectura y necesidades operativas."},{"q":"¿Pueden implantar SDN?","a":"Sí, evaluamos plataforma, topología y requisitos del proyecto."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

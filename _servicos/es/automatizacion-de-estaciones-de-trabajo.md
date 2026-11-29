@@ -19,6 +19,4 @@ process: ["Identificamos sistemas, aplicaciones y perfiles.","Definimos procedim
 faq: [{"q":"¿Pueden adaptar el kit a mi empresa?","a":"Sí, seleccionamos aplicaciones y configuraciones según tus requisitos."},{"q":"¿Incluye licencias?","a":"Las licencias necesarias deben estar disponibles y autorizadas."}]
 related: ["/servicos/automacao-de-infraestrutura","/servicos/suporte-de-ti-para-empresas","/servicos/documentacao-de-ti"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Identificamos versiones, arquitectura y accesos.","Acordamos tareas y
 faq: [{"q":"¿Administran servidores de terceros?","a":"Sí, con autorización y acceso adecuado."},{"q":"¿Incluye licencias?","a":"Las licencias y la infraestructura se detallan por separado."},{"q":"¿Pueden trabajar con agencias?","a":"Sí, definimos responsabilidades y condiciones de colaboración."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/consultoria-cloudflare"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

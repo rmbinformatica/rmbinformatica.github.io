@@ -19,6 +19,4 @@ process: ["Identificamos dominio, usuarios, volumen y accesos.","Proponemos la i
 faq: [{"q":"¿Puedo conservar mis direcciones?","a":"Si controlas el dominio, estudiamos cómo mantenerlas."},{"q":"¿Pueden migrar mensajes?","a":"Sí, según buzones, volumen y proveedor de origen."},{"q":"¿Puedo tener servidor propio?","a":"Sí, evaluamos infraestructura, entregabilidad, seguridad y mantenimiento."},{"q":"¿Cuál es el precio?","a":"Solicita una propuesta con la capacidad y cantidad de buzones."},{"q":"¿La monitorización garantiza la entrega?","a":"Comprueba conectividad y disponibilidad; las pruebas de envío y recepción de extremo a extremo requieren configuración específica."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/hospedagem-de-sistemas","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Identificamos dependencias y funciones críticas.","Proponemos una es
 faq: [{"q":"¿Es necesario reescribir todo?","a":"No siempre; evaluamos opciones de evolución y sustitución gradual."},{"q":"¿Pueden mantener versiones antiguas?","a":"Evaluamos riesgos, aislamiento y alternativas de actualización."}]
 related: ["/servicos/consultoria-docker","/servicos/servidores-linux","/servicos/virtualizacao-de-servidores"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

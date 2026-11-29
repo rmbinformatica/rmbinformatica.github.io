@@ -19,6 +19,4 @@ process: ["Identificamos áreas, dispositivos y usos.","Evaluamos infraestructur
 faq: [{"q":"¿Más puntos de acceso siempre mejoran el Wi-Fi?","a":"La ubicación, interferencias, canales y capacidad son esenciales."},{"q":"¿Puedo reutilizar equipos?","a":"Evaluamos compatibilidad y capacidad antes de sustituirlos."},{"q":"¿Diseñan redes de invitados?","a":"Sí, considerando separación de la red interna."},{"q":"¿Pueden crear una página de acceso?","a":"Sí, adaptada al equipo, autenticación y minimización de datos."}]
 related: ["/servicos/redes-corporativas-natal","/servicos/cabeamento-estruturado-natal"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

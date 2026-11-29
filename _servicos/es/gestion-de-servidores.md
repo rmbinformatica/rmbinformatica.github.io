@@ -19,6 +19,4 @@ process: ["Identificamos sistemas, funciones y accesos.","Definimos cobertura y 
 faq: [{"q":"¿Administran servidores de otros proveedores?","a":"Sí, con acceso autorizado y compatibilidad técnica."},{"q":"¿Incluye licencias y alojamiento?","a":"Estos conceptos se detallan en la propuesta."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

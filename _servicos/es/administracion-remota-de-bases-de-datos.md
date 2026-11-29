@@ -19,6 +19,4 @@ process: ["Identificamos tecnología, volumen, carga y criticidad.","Definimos t
 faq: [{"q":"¿Pueden trabajar en producción?","a":"Sí, con autorización, evaluación de riesgos y cambios planificados."},{"q":"¿Trabajan con cualquier tecnología?","a":"Revisamos la plataforma para definir la solución adecuada."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

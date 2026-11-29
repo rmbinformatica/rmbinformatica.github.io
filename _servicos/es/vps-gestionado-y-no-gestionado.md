@@ -19,6 +19,4 @@ process: ["Identificamos aplicaciones y recursos.","Definimos modalidad e infrae
 faq: [{"q":"¿Cuál es la diferencia entre ambas modalidades?","a":"En un VPS gestionado acordamos las tareas de administración; en uno no gestionado tu equipo administra el sistema."},{"q":"¿Incluye copias de seguridad?","a":"La protección y recuperación se definen en la propuesta."},{"q":"¿Puedo ampliar recursos?","a":"Evaluamos opciones de ampliación según la infraestructura."},{"q":"¿Puedo contratar solo monitorización?","a":"Sí, podemos comprobar servicios accesibles sin administrar el sistema operativo."}]
 related: ["/servicos/gerenciamento-de-servidores","/servicos/servidores-linux","/servicos/hospedagem-de-sistemas","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

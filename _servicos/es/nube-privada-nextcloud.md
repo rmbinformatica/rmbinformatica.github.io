@@ -19,6 +19,4 @@ process: ["Identificamos usuarios, volumen y flujos de trabajo.","Definimos infr
 faq: [{"q":"¿Puedo utilizar mi propio servidor?","a":"Sí, evaluamos capacidad y requisitos."},{"q":"¿La sincronización sustituye al backup?","a":"No necesariamente; recomendamos una estrategia de recuperación independiente."}]
 related: ["/servicos/solucoes-open-source","/servicos/backup-corporativo","/servicos/servidores-linux"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

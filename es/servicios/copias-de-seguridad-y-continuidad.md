@@ -7,6 +7,4 @@ category_id: "backup"
 translation_key: "category-backup"
 permalink: "/es/servicios/copias-de-seguridad-y-continuidad/"
 services: ["/es/servicios/backup-empresarial/"]
-noindex: true
-sitemap: false
 ---

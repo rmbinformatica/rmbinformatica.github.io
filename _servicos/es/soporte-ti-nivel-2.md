@@ -19,6 +19,4 @@ process: ["Alineamos plataformas, accesos y escalamiento.","Definimos cobertura 
 faq: [{"q":"¿Trabajan en marca blanca?","a":"Sí, podemos definir una colaboración con responsabilidades y confidencialidad."},{"q":"¿Sustituyen el nivel 1?","a":"Nos centramos en el respaldo especializado y acordamos el flujo de atención."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/monitoramento-de-infraestrutura"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

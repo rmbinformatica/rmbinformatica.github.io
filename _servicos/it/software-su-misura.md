@@ -19,6 +19,4 @@ process: ["Identifichiamo utenti, obiettivi e vincoli.","Proponiamo ambito, arch
 faq: [{"q":"Potete migliorare un sistema esistente?","a":"Valutiamo codice, dipendenze e requisiti."},{"q":"È inclusa la manutenzione?","a":"Possiamo definire l'assistenza successiva nella proposta."}]
 related: ["/servicos/relatorios-personalizados","/servicos/automacao-de-infraestrutura","/servicos/hospedagem-de-sistemas"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

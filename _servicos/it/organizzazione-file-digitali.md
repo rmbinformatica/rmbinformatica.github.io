@@ -19,6 +19,4 @@ process: ["Esaminiamo esempi e obiettivi.","Definiamo regole e protezione degli 
 faq: [{"q":"Potete conservare i file originali?","a":"Progettiamo il processo per proteggerli in base ai requisiti."},{"q":"Potete organizzare i file tramite metadati?","a":"Sì, quando sono disponibili e adatti alla classificazione."}]
 related: ["/servicos/backup-corporativo","/servicos/engenharia-de-dados-etl","/servicos/nextcloud-empresarial"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

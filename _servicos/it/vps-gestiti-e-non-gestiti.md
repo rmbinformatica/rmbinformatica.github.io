@@ -19,6 +19,4 @@ process: ["Identifichiamo applicazioni e risorse.","Definiamo modalità e infras
 faq: [{"q":"Qual è la differenza tra le due modalità?","a":"Nel VPS gestito concordiamo le attività amministrative; nell'altro il tuo team gestisce il sistema."},{"q":"Sono inclusi i backup?","a":"Protezione e ripristino vengono definiti nella proposta."},{"q":"Posso ampliare le risorse?","a":"Valutiamo le possibilità in base all'infrastruttura."},{"q":"Posso richiedere solo il monitoraggio?","a":"Sì, possiamo controllare i servizi accessibili senza amministrare il sistema operativo."}]
 related: ["/servicos/gerenciamento-de-servidores","/servicos/servidores-linux","/servicos/hospedagem-de-sistemas","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

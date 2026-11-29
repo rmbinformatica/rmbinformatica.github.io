@@ -19,6 +19,4 @@ process: ["Identifichiamo fornitore, operazioni e requisiti.","Definiamo interfa
 faq: [{"q":"Lavorate con qualsiasi banca?","a":"Valutiamo la documentazione e gli accessi messi a disposizione da ogni istituto."},{"q":"Pix funziona in qualsiasi paese?","a":"Pix è un sistema brasiliano; valutiamo altri fornitori secondo il paese e le interfacce disponibili."}]
 related: ["/servicos/integracao-de-sistemas-api","/servicos/integracao-bancaria-cnab","/servicos/software-sob-medida"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

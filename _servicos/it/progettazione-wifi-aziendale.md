@@ -19,6 +19,4 @@ process: ["Identifichiamo aree, dispositivi e utilizzi.","Valutiamo infrastruttu
 faq: [{"q":"Più access point migliorano sempre il Wi-Fi?","a":"Posizionamento, interferenze, canali e capacità sono essenziali."},{"q":"Posso riutilizzare i dispositivi?","a":"Valutiamo compatibilità e capacità prima di sostituirli."},{"q":"Progettate reti ospiti?","a":"Sì, considerando la separazione dalla rete interna."},{"q":"Potete creare una pagina di accesso?","a":"Sì, adattata al dispositivo, all'autenticazione e alla minimizzazione dei dati."}]
 related: ["/servicos/redes-corporativas-natal","/servicos/cabeamento-estruturado-natal"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

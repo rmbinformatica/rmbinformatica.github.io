@@ -19,6 +19,4 @@ process: ["Esaminiamo dipendenze, requisiti del produttore e modalità d'uso.","
 faq: [{"q":"Si può ospitare qualsiasi ERP?","a":"Esaminiamo architettura, licenze e requisiti per scegliere l'ambiente adatto."},{"q":"È incluso il supporto dell'ERP?","a":"Definiamo le responsabilità e ci coordiniamo con il fornitore quando opportuno."},{"q":"Come dimensionate l'ambiente?","a":"Consideriamo utenti, volumi, carico e requisiti tecnici."},{"q":"Controllate tutte le funzionalità?","a":"I controlli di disponibilità riguardano punti definiti; i test funzionali si valutano separatamente."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/gerenciamento-cpanel","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

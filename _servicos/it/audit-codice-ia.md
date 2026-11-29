@@ -19,6 +19,4 @@ process: ["Identifichiamo obiettivi, repository e tecnologie.","Esaminiamo il co
 faq: [{"q":"È inclusa la correzione del codice?","a":"L'audit individua i problemi; possiamo proporre interventi di correzione separatamente."},{"q":"Garantite l'assenza di vulnerabilità?","a":"La revisione riduce i rischi individuabili, ma non garantisce l'assenza totale di difetti."}]
 related: ["/servicos/revisao-arquitetura-software-ia","/servicos/recuperacao-projetos-vibe-coding","/servicos/documentacao-de-ti"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

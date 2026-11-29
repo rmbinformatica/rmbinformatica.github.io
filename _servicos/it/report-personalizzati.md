@@ -19,6 +19,4 @@ process: ["Definiamo indicatori e fonti.","Progettiamo il report e validiamo i c
 faq: [{"q":"Potete utilizzare dati del mio ERP?","a":"Valutiamo accesso autorizzato e struttura dei dati."},{"q":"Potete generare report periodici?","a":"Sì, in base alla disponibilità dei dati e all'ambiente."}]
 related: ["/servicos/software-sob-medida","/servicos/dba-remoto","/servicos/automacao-de-emails"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

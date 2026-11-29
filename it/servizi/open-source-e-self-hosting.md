@@ -7,6 +7,4 @@ category_id: "open"
 translation_key: "category-open"
 permalink: "/it/servizi/open-source-e-self-hosting/"
 services: ["/it/servizi/soluzioni-open-source/","/it/servizi/cloud-privato-nextcloud/","/it/servizi/bot-e-notifiche/","/it/servizi/sistemi-assistenza-online/"]
-noindex: true
-sitemap: false
 ---

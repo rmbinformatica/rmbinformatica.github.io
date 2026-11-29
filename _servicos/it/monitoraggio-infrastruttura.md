@@ -19,6 +19,4 @@ process: ["Identifichiamo risorse, servizi critici e indicatori.","Definiamo avv
 faq: [{"q":"È prevista assistenza umana 24 ore su 24?","a":"I controlli possono essere automatizzati; gli orari di risposta sono concordati separatamente."},{"q":"Gli aggiornamenti sono automatici?","a":"Definiamo politiche secondo criticità, compatibilità e finestre approvate."},{"q":"Posso ospitare il mio RMM?","a":"Sì, valutiamo piattaforma e sicurezza."},{"q":"Potete monitorare servizi di altri fornitori?","a":"Sì, tramite punti di controllo autorizzati e accessibili."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

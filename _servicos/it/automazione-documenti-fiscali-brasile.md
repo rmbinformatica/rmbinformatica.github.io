@@ -19,6 +19,4 @@ process: ["Identifichiamo documenti, fonti e obiettivi.","Definiamo formati e re
 faq: [{"q":"È inclusa la consulenza tributaria?","a":"Il servizio è tecnologico e utilizza regole validate dai responsabili fiscali."},{"q":"È applicabile ad altri paesi?","a":"Questa offerta riguarda il Brasile; altri formati richiedono una valutazione specifica."}]
 related: ["/servicos/engenharia-de-dados-etl","/servicos/conversores-de-arquivos","/servicos/integracao-de-sistemas-api"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

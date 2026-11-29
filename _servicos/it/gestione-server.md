@@ -19,6 +19,4 @@ process: ["Identifichiamo sistemi, funzioni e accessi.","Definiamo copertura e f
 faq: [{"q":"Gestite server di altri fornitori?","a":"Sì, con accesso autorizzato e compatibilità tecnica."},{"q":"Licenze e hosting sono inclusi?","a":"Queste voci vengono dettagliate nella proposta."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

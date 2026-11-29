@@ -19,6 +19,4 @@ process: ["Identifichiamo dominio, utenti, volumi e accessi.","Proponiamo infras
 faq: [{"q":"Posso mantenere i miei indirizzi?","a":"Se controlli il dominio, valutiamo come conservarli."},{"q":"Potete migrare i messaggi?","a":"Sì, in base a caselle, volumi e fornitore di origine."},{"q":"Posso avere un server autonomo?","a":"Sì, valutiamo infrastruttura, recapitabilità, sicurezza e manutenzione."},{"q":"Quanto costa?","a":"Richiedi una proposta indicando spazio e numero di caselle."},{"q":"Il monitoraggio garantisce il recapito?","a":"Verifica connettività e disponibilità; le prove complete di invio e ricezione richiedono una configurazione specifica."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/hospedagem-de-sistemas","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

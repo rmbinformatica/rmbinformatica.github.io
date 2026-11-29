@@ -19,6 +19,4 @@ process: ["Identifichiamo dipendenze e funzioni critiche.","Proponiamo una strat
 faq: [{"q":"È necessario riscrivere tutto?","a":"Non sempre: valutiamo opzioni di evoluzione e sostituzione graduale."},{"q":"Potete mantenere versioni obsolete?","a":"Valutiamo rischi, isolamento e alternative di aggiornamento."}]
 related: ["/servicos/consultoria-docker","/servicos/servidores-linux","/servicos/virtualizacao-de-servidores"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

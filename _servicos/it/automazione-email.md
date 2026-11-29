@@ -19,6 +19,4 @@ process: ["Identifichiamo tipi di messaggi e risultati desiderati.","Definiamo r
 faq: [{"q":"Estraete dati da formati diversi?","a":"Valutiamo esempi e regolarità dei messaggi."},{"q":"Potete inviare dati a un altro sistema?","a":"Sì, studiamo formati e interfacce."},{"q":"Devo inviare password nel modulo?","a":"No, gestiamo gli accessi tramite canali adeguati."},{"q":"Un messaggio può avviare un processo?","a":"Sì, secondo interfacce e regole autorizzate."},{"q":"Potete estrarre solo determinati allegati?","a":"Sì, definiamo filtri e misure di trattamento sicuro."}]
 related: ["/servicos/migracao-de-emails","/servicos/software-sob-medida","/servicos/bots-e-notificacoes"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

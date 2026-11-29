@@ -19,6 +19,4 @@ process: ["Identifichiamo attività, dipendenze e rischi.","Definiamo regole e p
 faq: [{"q":"Potete automatizzare attività esistenti?","a":"Sì, esaminiamo la procedura e le eccezioni."},{"q":"Si possono eseguire in produzione?","a":"Pianifichiamo test, permessi e finestre di esecuzione."}]
 related: ["/servicos/gerenciamento-de-servidores","/servicos/bots-e-notificacoes"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

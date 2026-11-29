@@ -19,6 +19,4 @@ process: ["Identifichiamo fonti e destinazioni autorizzate.","Definiamo regole e
 faq: [{"q":"Potete elaborare dati in diversi formati?","a":"Sì, valutiamo struttura, volume e documentazione."},{"q":"Potete automatizzare caricamenti periodici?","a":"Sì, in base a fonti, frequenza e risorse."}]
 related: ["/servicos/dba-remoto","/servicos/conversores-de-arquivos","/servicos/relatorios-personalizados"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

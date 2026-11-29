@@ -19,6 +19,4 @@ process: ["Identifichiamo ambito e fonti.","Strutturiamo la documentazione.","Ri
 faq: [{"q":"Inserite le password nei documenti?","a":"Non includiamo segreti nella documentazione ordinaria; definiamo riferimenti a meccanismi sicuri."},{"q":"Potete documentare infrastrutture esistenti?","a":"Sì, con accesso autorizzato e collaborazione dei responsabili."}]
 related: ["/servicos/consultoria-de-ti-natal","/servicos/implantacao-service-desk","/servicos/gerenciamento-de-servidores"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

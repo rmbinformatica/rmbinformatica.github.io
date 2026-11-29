@@ -19,6 +19,4 @@ process: ["Identifichiamo nomi, estensioni e finalità.","Verifichiamo disponibi
 faq: [{"q":"Il dominio sarà intestato alla mia azienda?","a":"Definiamo l'intestatario rispettando le regole dell'estensione."},{"q":"Posso registrare domini internazionali?","a":"Sì, quando sono soddisfatti i requisiti applicabili."},{"q":"Garantite la disponibilità?","a":"Può cambiare prima della registrazione; è opportuno verificare anche i diritti sul marchio."},{"q":"L'hosting è incluso?","a":"Sono servizi distinti che possiamo combinare."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/hospedagem-email","/servicos/consultoria-cloudflare"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

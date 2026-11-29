@@ -19,6 +19,4 @@ process: ["Identifichiamo sintomi, carico e tecnologia.","Analizziamo query e ri
 faq: [{"q":"Garantite un miglioramento specifico?","a":"Misuriamo i risultati in base ai problemi individuati e all'ambiente."},{"q":"Potete lavorare su database in produzione?","a":"Sì, con controlli di accesso e modifiche pianificate."}]
 related: ["/servicos/dba-remoto","/servicos/engenharia-de-dados-etl","/servicos/relatorios-personalizados"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

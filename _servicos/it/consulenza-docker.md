@@ -19,6 +19,4 @@ process: ["Identifichiamo applicazioni, servizi e infrastruttura.","Definiamo re
 faq: [{"q":"Lavorate su ambienti di terzi?","a":"Sì, con accesso autorizzato."},{"q":"È incluso lo sviluppo delle applicazioni?","a":"Ci concentriamo sull'ambiente; possiamo valutare lo sviluppo separatamente."},{"q":"Si può containerizzare qualsiasi applicazione?","a":"Esaminiamo architettura, dipendenze, licenze, persistenza e gestione operativa."},{"q":"Potete automatizzare i rilasci?","a":"Sì, progettiamo il flusso considerando repository, infrastruttura, test e rollback."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

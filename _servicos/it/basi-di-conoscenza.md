@@ -19,6 +19,4 @@ process: ["Identifichiamo pubblico e fonti informative.","Definiamo struttura e 
 faq: [{"q":"Posso utilizzare la documentazione esistente?","a":"Sì, esaminiamo formati e struttura per valorizzarla."},{"q":"Può essere privata?","a":"Valutiamo opzioni di autenticazione e autorizzazione."}]
 related: ["/servicos/documentacao-de-ti","/servicos/criacao-de-sites","/servicos/implantacao-service-desk"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

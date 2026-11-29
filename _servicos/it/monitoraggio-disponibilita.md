@@ -19,6 +19,4 @@ process: ["Identifichiamo servizi e punti di controllo.","Definiamo frequenza, a
 faq: [{"q":"Devo ospitare i miei sistemi presso RMB?","a":"No, possiamo monitorare servizi di altri fornitori tramite punti accessibili e autorizzati."},{"q":"È prevista assistenza umana 24 ore su 24?","a":"I controlli sono automatizzati; orari e responsabilità di risposta sono concordati separatamente."},{"q":"Verificate tutte le funzioni del sistema?","a":"I controlli riguardano i punti configurati, non necessariamente tutte le funzioni o l'effettivo recapito dei messaggi."},{"q":"Posso condividere lo stato con i miei clienti?","a":"Sì, valutiamo pagine di stato e permessi in base alle tue esigenze."}]
 related: ["/servicos/monitoramento-de-infraestrutura","/servicos/hospedagem-de-sites","/servicos/gerenciamento-de-servidores","/servicos/bots-e-notificacoes"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

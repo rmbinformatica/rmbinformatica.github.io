@@ -19,6 +19,4 @@ process: ["Esaminiamo esempi autorizzati.","Definiamo corrispondenze e regole.",
 faq: [{"q":"Convertite formati proprietari?","a":"Valutiamo documentazione, accesso e compatibilità."},{"q":"Potete elaborare file in batch?","a":"Sì, progettiamo l'automazione in base ai volumi e all'ambiente."}]
 related: ["/servicos/integracao-de-sistemas-api","/servicos/software-sob-medida","/servicos/engenharia-de-dados-etl"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

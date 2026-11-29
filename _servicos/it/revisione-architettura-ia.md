@@ -19,6 +19,4 @@ process: ["Identifichiamo requisiti e architettura attuale.","Analizziamo compon
 faq: [{"q":"È necessario cambiare tutte le tecnologie?","a":"Non necessariamente: definiamo le priorità secondo problemi e obiettivi."},{"q":"Potete implementare le raccomandazioni?","a":"Possiamo valutare separatamente le fasi di implementazione."}]
 related: ["/servicos/preparacao-aplicacoes-ia-producao","/servicos/software-sob-medida","/servicos/documentacao-de-ti"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

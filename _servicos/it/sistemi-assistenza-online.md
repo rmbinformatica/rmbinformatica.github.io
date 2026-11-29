@@ -19,6 +19,4 @@ process: ["Identifichiamo canali, team e requisiti.","Definiamo la soluzione e i
 faq: [{"q":"È incluso il personale per rispondere?","a":"Il servizio riguarda l'implementazione tecnologica; la gestione da parte degli operatori si definisce separatamente."},{"q":"Posso integrare il mio sito attuale?","a":"Sì, esaminiamo la tecnologia e le possibilità di integrazione."}]
 related: ["/servicos/solucoes-open-source","/servicos/implantacao-service-desk","/servicos/criacao-de-sites"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

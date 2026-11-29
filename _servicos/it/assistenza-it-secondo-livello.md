@@ -19,6 +19,4 @@ process: ["Allineiamo piattaforme, accessi ed escalation.","Definiamo copertura 
 faq: [{"q":"Lavorate in white label?","a":"Sì, possiamo definire una collaborazione con responsabilità e riservatezza."},{"q":"Sostituite il primo livello?","a":"Ci concentriamo sul supporto specialistico e concordiamo il flusso di assistenza."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/monitoramento-de-infraestrutura"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

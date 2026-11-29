@@ -19,6 +19,4 @@ process: ["Identifichiamo offerta, pubblico e obiettivo.","Definiamo contenuti e
 faq: [{"q":"Potete creare più pagine per servizi diversi?","a":"Sì, quando ogni offerta giustifica contenuti distinti."},{"q":"È inclusa la gestione pubblicitaria?","a":"La creazione della pagina è distinta dalla gestione delle campagne."}]
 related: ["/servicos/criacao-de-sites","/servicos/integracao-de-sistemas-api","/servicos/software-sob-medida"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

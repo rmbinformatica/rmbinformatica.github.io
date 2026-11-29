@@ -19,6 +19,4 @@ process: ["Identifichiamo fornitori, caselle e volumi.","Definiamo responsabilit
 faq: [{"q":"Posso mantenere gli indirizzi?","a":"In molti casi sì, in base al controllo del dominio e alla destinazione."},{"q":"Migrate contatti e calendari?","a":"Valutiamo questi elementi separatamente in base ai fornitori."},{"q":"Smetterò di ricevere messaggi?","a":"Pianifichiamo la transizione per ridurre le interruzioni, considerando le condizioni dei fornitori."},{"q":"Potete migrare caselle molto grandi?","a":"Valutiamo volumi, limiti e tempi."},{"q":"Convertite archivi di messaggi?","a":"Sì, dopo aver verificato formati e compatibilità."}]
 related: ["/servicos/hospedagem-email","/servicos/assessoria-registro-de-dominios","/servicos/automacao-de-emails"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

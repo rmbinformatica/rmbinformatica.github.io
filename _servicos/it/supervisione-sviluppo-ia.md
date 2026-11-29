@@ -19,6 +19,4 @@ process: ["Identifichiamo obiettivi, team e strumenti.","Definiamo le esigenze d
 faq: [{"q":"Sostituite lo sviluppatore?","a":"Possiamo offrire supporto tecnico e definire le responsabilità in base al progetto."},{"q":"Lavorate con qualsiasi assistente di IA?","a":"La consulenza si concentra sul risultato tecnico e valuta gli strumenti utilizzati."}]
 related: ["/servicos/revisao-arquitetura-software-ia","/servicos/auditoria-de-codigo-ia","/servicos/treinamento-de-ti"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Identifichiamo utenti, volumi e flussi di lavoro.","Definiamo infrast
 faq: [{"q":"Posso utilizzare il mio server?","a":"Sì, valutiamo capacità e requisiti."},{"q":"La sincronizzazione sostituisce il backup?","a":"Non necessariamente; consigliamo una strategia di ripristino indipendente."}]
 related: ["/servicos/solucoes-open-source","/servicos/backup-corporativo","/servicos/servidores-linux"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

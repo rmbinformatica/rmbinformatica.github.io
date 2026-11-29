@@ -7,6 +7,4 @@ category_id: "devops"
 translation_key: "category-devops"
 permalink: "/it/servizi/container-e-devops/"
 services: ["/it/servizi/consulenza-docker/","/it/servizi/modernizzazione-sistemi-legacy/"]
-noindex: true
-sitemap: false
 ---

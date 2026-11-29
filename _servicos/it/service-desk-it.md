@@ -19,6 +19,4 @@ process: ["Identifichiamo canali, team e tipi di richieste.","Definiamo flusso, 
 faq: [{"q":"Devo cambiare lo strumento attuale?","a":"Prima valutiamo se soddisfa le tue esigenze."},{"q":"Potete gestirlo successivamente?","a":"Sì, definiamo le attività e la copertura nella proposta."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

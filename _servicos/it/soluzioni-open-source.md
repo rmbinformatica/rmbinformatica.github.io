@@ -19,6 +19,4 @@ process: ["Identifichiamo esigenze e risorse.","Valutiamo alternative e responsa
 faq: [{"q":"Open source significa costo zero?","a":"Può ridurre i costi di licenza, ma infrastruttura, manutenzione e assistenza rimangono necessarie."},{"q":"Posso mantenere il controllo dei miei dati?","a":"Progettiamo ubicazione, accessi e gestione secondo i tuoi requisiti."}]
 related: ["/servicos/nextcloud-empresarial","/servicos/servidores-linux","/servicos/consultoria-docker"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

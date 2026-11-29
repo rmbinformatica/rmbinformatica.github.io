@@ -19,6 +19,4 @@ process: ["Identifichiamo utenti, dispositivi e problemi ricorrenti.","Definiamo
 faq: [{"q":"L'assistenza è illimitata?","a":"La proposta definisce copertura e condizioni."},{"q":"Posso richiedere un intervento singolo?","a":"Sì, valutiamo il problema e la disponibilità."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-infraestrutura"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

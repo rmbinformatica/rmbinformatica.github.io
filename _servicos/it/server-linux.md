@@ -19,6 +19,4 @@ process: ["Identifichiamo distribuzione, applicazione e dipendenze.","Definiamo 
 faq: [{"q":"Lavorate con server cloud?","a":"Sì, con accesso autorizzato."},{"q":"Devo aggiornare un'applicazione legacy insieme al sistema operativo?","a":"Valutiamo alternative di compatibilità prima di modificare l'ambiente."},{"q":"Lavorate con qualsiasi distribuzione?","a":"Esaminiamo versione, distribuzione e requisiti per definire il servizio."}]
 related: ["/servicos/servidores-em-natal","/servicos/windows-server","/servicos/virtualizacao-de-servidores"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

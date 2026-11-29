@@ -19,6 +19,4 @@ process: ["Identifichiamo partecipanti, competenze e obiettivi.","Definiamo prog
 faq: [{"q":"La formazione è personalizzata?","a":"Sì, adattiamo i contenuti agli obiettivi e al livello del team."},{"q":"È inclusa una certificazione ufficiale?","a":"Non offriamo certificazioni dei produttori; il programma formativo viene definito nella proposta."}]
 related: ["/servicos/consultoria-de-ti-natal","/servicos/documentacao-de-ti","/servicos/implantacao-service-desk"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

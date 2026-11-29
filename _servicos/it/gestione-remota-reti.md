@@ -19,6 +19,4 @@ process: ["Identifichiamo sedi, dispositivi e accessi.","Definiamo responsabilit
 faq: [{"q":"Gestite più sedi?","a":"Sì, organizziamo la gestione in base alla connettività e all'accesso remoto."},{"q":"È inclusa l'installazione fisica?","a":"Ci concentriamo sulla gestione remota; gli interventi locali vengono coordinati separatamente."}]
 related: ["/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-infraestrutura"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Identifichiamo eventi e canali.","Definiamo regole e accessi.","Svilu
 faq: [{"q":"Potete inviare avvisi tramite Telegram?","a":"Sì, valutiamo l'integrazione e i permessi del canale."},{"q":"Potete evitare messaggi duplicati?","a":"Progettiamo regole di deduplicazione in base agli eventi."}]
 related: ["/servicos/automacao-de-emails","/servicos/automacao-de-infraestrutura","/servicos/software-sob-medida","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

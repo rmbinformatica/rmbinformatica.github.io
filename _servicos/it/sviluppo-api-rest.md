@@ -19,6 +19,4 @@ process: ["Identifichiamo sistemi e flussi informativi.","Definiamo contratti di
 faq: [{"q":"Potete collegare qualsiasi piattaforma?","a":"Esaminiamo API, documentazione e permessi disponibili."},{"q":"Si possono automatizzare gli scambi?","a":"Sì, definiamo frequenza e meccanismi in base al processo."}]
 related: ["/servicos/software-sob-medida","/servicos/conversores-de-arquivos","/servicos/bots-e-notificacoes"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

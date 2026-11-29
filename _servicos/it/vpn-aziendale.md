@@ -19,6 +19,4 @@ process: ["Identifichiamo utenti, sedi e risorse.","Definiamo soluzione, autenti
 faq: [{"q":"La VPN permette di accedere a tutte le risorse interne?","a":"Solo a quelle consentite dal routing e dalle politiche definite."},{"q":"Serve un IP fisso?","a":"Valutiamo alternative in base a connettività e fornitori."},{"q":"Posso collegare sedi e singoli utenti?","a":"Sì, progettiamo entrambi gli scenari."}]
 related: ["/servicos/firewall-corporativo","/servicos/gerenciamento-de-redes","/servicos/redundancia-de-internet-natal","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

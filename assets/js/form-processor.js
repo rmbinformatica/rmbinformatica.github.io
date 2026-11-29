@@ -42,7 +42,7 @@
         const widget = form.querySelector('.cf-turnstile');
         if (!widget || !window.turnstile) return;
         try {
-            window.turnstile.reset(widget);
+            window.turnstile.reset(widget.dataset.turnstileWidgetId || (widget.id ? '#' + CSS.escape(widget.id) : widget));
         } catch (_) {
             // The widget may already have been removed or expired.
         }

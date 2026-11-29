@@ -84,6 +84,7 @@ def main():
     validate_spanish(root, urls)
     validate_italian(root, urls)
     validate_french(root, urls)
+    validate_german(root, urls)
     for asset in ("assets/css/rmb.css", "assets/js/theme.js", "assets/brand/globe-light.svg", "assets/brand/globe-dark.svg"):
         assert (root / asset).is_file(), f"Missing asset {asset}"
     blog = (root / "blog/index.html").read_text(encoding="utf-8")
@@ -296,6 +297,61 @@ def validate_french(root, urls):
         reached = new
     assert reached == expected, ("Unreachable French pages", expected - reached)
     print("French preview: 55 service pages, 16 categories, home and contact reachable.")
+
+
+
+
+def validate_german(root, urls):
+    import json
+    from urllib.parse import urlsplit
+    routes = json.loads(Path("_data/rmb_de_routes.yml").read_text(encoding="utf-8"))
+    assert len(routes) == 71 and len(set(routes.values())) == 71
+    assert not any("/de/dienstleistungen/" in url or "/de/kontakt/" in url for url in urls)
+    home = "/preview-v2/de/"
+    contact = "/de/kontakt/"
+    expected = set(routes.values()) | {home, contact}
+    class Links(Page):
+        def __init__(self):
+            super().__init__()
+            self.links = []
+            self.forms = []
+        def handle_starttag(self, tag, attrs):
+            super().handle_starttag(tag, attrs)
+            a = dict(attrs)
+            if tag == "a" and a.get("href"):
+                self.links.append(a["href"])
+            if tag == "form" and a.get("data-proposal-form"):
+                self.forms.append(a)
+    seen = {}
+    for route in expected:
+        html = (root / route.strip("/") / "index.html").read_text(encoding="utf-8")
+        page = Links()
+        page.feed(html)
+        assert page.lang == "de" and page.noindex and not page.analytics and not page.alternates, route
+        assert 'href="/preview-v2/de/#services"' in html, route
+        assert 'href="/de/kontakt/"' in html, route
+        assert 'href="/contato.html"' not in html, route
+        assert not any(x.startswith("/servicos/") for x in page.links if x != page.hreflang.get("pt-BR")), route
+        if route == home:
+            assert html.count('data-tone=') == 28 and html.count('>Mehr erfahren</a>') == 6
+        elif route != contact:
+            if page.forms:
+                assert len(page.forms) == 1 and page.forms[0].get("data-locale") == "de", route
+                assert "Häufig gestellte Fragen" in html and "Angebot anfragen" in html, route
+                assert "disabled" in html, route
+            else:
+                assert "Entdecken Sie unsere Lösungen" in html and "Dienstleistung entdecken" in html, route
+        seen[route] = {urlsplit(x).path for x in page.links if x.startswith("/de/") or x.startswith("/preview-v2/de/")}
+        assert seen[route] <= expected, (route, seen[route] - expected)
+    reached = {home}
+    while True:
+        new = reached | set().union(*(seen[r] for r in reached))
+        if new == reached:
+            break
+        reached = new
+    assert reached == expected, ("Unreachable German pages", expected - reached)
+    print("German preview: 55 service pages, 16 categories, home and contact reachable.")
+
 
 
 

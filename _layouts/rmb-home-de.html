@@ -1,0 +1,73 @@
+---
+layout: rmb-v2
+---
+<div class="rmb-home">
+<section class="rmb-hero rmb-home-hero">
+  <div class="rmb-container rmb-hero-inner">
+    <div>
+      <p class="rmb-eyebrow">Computerengineering und IT-Dienstleistungen</p>
+      <h1>Technologie, damit Ihr Unternehmen besser funktioniert.</h1>
+      <p>Von der Infrastruktur, die Ihr Unternehmen vernetzt, bis zur Software, die Ihre Prozesse vereinfacht: Technologielösungen auf Grundlage von Erfahrung, technischem Sachverstand und klarer Kommunikation.</p>
+      <div class="rmb-actions">
+        <a class="rmb-button" href="{{ '/de/kontakt/' | relative_url }}">Mein Projekt besprechen</a>
+        <a class="rmb-button rmb-button-secondary" href="#services">Unsere Leistungen entdecken</a>
+      </div>
+    </div>
+    <aside class="rmb-hero-panel">
+      <svg class="rmb-hero-network" viewBox="0 0 320 150" fill="none" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="1.5"><path d="M160 75 45 30M160 75 45 120M160 75 275 30M160 75 275 120M160 75 160 12M160 75 160 138"/><rect x="132" y="48" width="56" height="54" rx="10"/><path d="M144 65h32m-32 12h32m-32 12h20"/><rect x="27" y="12" width="36" height="36" rx="8"/><rect x="27" y="102" width="36" height="36" rx="8"/><rect x="257" y="12" width="36" height="36" rx="8"/><rect x="257" y="102" width="36" height="36" rx="8"/></g><g fill="currentColor"><circle cx="45" cy="30" r="4"/><circle cx="45" cy="120" r="4"/><circle cx="275" cy="30" r="4"/><circle cx="275" cy="120" r="4"/><circle cx="160" cy="12" r="3"/><circle cx="160" cy="138" r="3"/><circle class="rmb-network-pulse" cx="160" cy="75" r="7"/></g></svg>
+      <h2>Praxisorientiertes Engineering</h2>
+      <ul><li>Technologie für Unternehmen seit 2003.</li><li>Mit Sitz in Natal, Brasilien, und internationalen Remote-Dienstleistungen.</li><li>Projekte und technischer Support für Unternehmen und Technologiepartner.</li></ul>
+    </aside>
+  </div>
+</section>
+<section class="rmb-section" aria-labelledby="rmb-history-title"><div class="rmb-container"><h2 id="rmb-history-title">Technologie für Unternehmen seit 2003</h2><p>RMB Informática wurde 2003 gegründet und ging aus einer technischen Laufbahn hervor, die 1998 mit der Entwicklung von Weblösungen durch den Gründer begann. Seither haben wir unsere Tätigkeiten auf Infrastruktur, Netzwerke, Systeme, Softwareentwicklung und Automatisierung ausgeweitet.</p><p>Von Natal in Brasilien aus bieten wir Remote-Dienstleistungen für brasilianische und internationale Unternehmen an.</p></div></section>
+<section id="services" class="rmb-section rmb-home-solutions">
+  <div class="rmb-container">
+    <h2>Wie können wir Ihnen helfen?</h2>
+    <p class="rmb-section-intro">Sie müssen die technische Bezeichnung der Lösung nicht kennen. Schildern Sie uns, was Sie erreichen möchten.</p>
+    <div class="rmb-grid">
+      {% for item in site.data.rmb_home_de.solutions %}
+        <article class="rmb-card rmb-solution-card" data-tone="{{ item.tone | escape }}">
+          <span class="rmb-home-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="28" height="28"><path d="{{ item.icon | escape }}"/></svg></span>
+          <h3>{{ item.title | escape }}</h3><p>{{ item.description | escape }}</p>
+          {% if item.url %}<p><a href="{{ item.url | relative_url }}">Mehr erfahren</a></p>{% endif %}
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+<section class="rmb-section rmb-featured" aria-labelledby="rmb-featured-title">
+  <div class="rmb-container">
+    <p class="rmb-eyebrow">Lösungen für Ihren Betrieb</p>
+    <h2 id="rmb-featured-title">Ausgewählte Dienstleistungen</h2>
+    <p class="rmb-section-intro">Entdecken Sie unsere Leistungen für zuverlässige Verbindungen, den Schutz Ihrer Informationen und die Weiterentwicklung Ihrer Systeme.</p>
+    <div class="rmb-featured-grid">
+      {% for item in site.data.rmb_home_de.featured %}
+      <article class="rmb-feature-card{% if forloop.first %} rmb-feature-primary{% endif %}" data-tone="{{ item.tone | escape }}">
+        <span class="rmb-home-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="32" height="32"><path d="{{ item.icon | escape }}"/></svg></span>
+        <p class="rmb-feature-kicker">{{ item.kicker | escape }}</p>
+        <h3><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h3>
+        <p>{{ item.description | escape }}</p>
+        <a class="rmb-feature-link" href="{{ item.url | relative_url }}" aria-label="Entdecken Sie {{ item.title | escape }}">Dienstleistung entdecken <span aria-hidden="true">→</span></a>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% include rmb-categories.html %}
+<section class="rmb-section">
+  <div class="rmb-container rmb-cta rmb-home-ai">
+    <p class="rmb-eyebrow">Mit KI entwickelte Software</p>
+    <h2>Sie kennen Ihr Unternehmen. Wir kennen Softwareengineering.</h2>
+    <p>Haben Sie mit KI eine Tabellenkalkulation, eine Automatisierung oder eine Anwendung erstellt? Wir können Ihr Projekt bewerten und Sie bei der Vorbereitung für den professionellen Einsatz durch Ihre Teams und Kunden unterstützen.</p>
+    <div class="rmb-actions"><a class="rmb-button" href="{{ '/de/kontakt/' | relative_url }}">Stellen Sie Ihr Projekt vor</a><a class="rmb-button rmb-button-secondary" href="{{ '/de/dienstleistungen/engineering-ki-loesungen/' | relative_url }}">KI-Lösungen entdecken</a></div>
+  </div>
+</section>
+<section class="rmb-section">
+  <div class="rmb-container rmb-grid">
+    <article class="rmb-card"><h2>Unterstützung ohne Grenzen</h2><p>Von Natal in Brasilien aus bieten wir internationale Remote-Dienstleistungen entsprechend Ihren betrieblichen Anforderungen an.</p></article>
+    <article class="rmb-card"><h2>B2B-Partnerschaften</h2><p>Technischer Support für Technologieunternehmen, Agenturen und Dienstleister, auch als White-Label-Partner mit klar definierten Verantwortlichkeiten.</p></article>
+  </div>
+</section>
+
+</div>

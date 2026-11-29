@@ -4,23 +4,9 @@
 {%- assign all_documents = site.pages | concat: site.servicos -%}
 {%- if page.translation_key -%}
   {%- assign translations = all_documents | where: "translation_key", page.translation_key -%}
-  {%- assign home_url = '/' -%}
-  {%- if page.noindex -%}
-    {%- assign local_home = all_documents | where: "translation_key", "preview-home" | where: "lang", locale | first -%}
-    {%- if local_home -%}{%- assign home_url = local_home.url -%}{%- endif -%}
-  {%- elsif locale != 'pt-BR' -%}
-    {%- assign home_url = '/' | append: locale | append: '/' -%}
-  {%- endif -%}
-{%- else -%}
-  {%- assign home_url = '/' -%}
-  {%- assign preview_home = site.pages | where: "translation_key", "preview-home" | where: "lang", "pt-BR" | first -%}
-  {%- if preview_home -%}{%- assign home_url = preview_home.url -%}{%- endif -%}
 {%- endif -%}
-{%- if locale == 'pt-BR' -%}
-  {%- assign preview_home = site.pages | where: "translation_key", "preview-home" | where: "lang", "pt-BR" | first -%}
-  {%- if preview_home -%}{%- assign home_url = preview_home.url -%}{%- endif -%}
-{%- endif -%}
-{%- if locale == 'en' -%}{%- assign home_url = '/preview-v2/en/' -%}{%- elsif locale == 'es' -%}{%- assign home_url = '/preview-v2/es/' -%}{%- elsif locale == 'it' -%}{%- assign home_url = '/preview-v2/it/' -%}{%- elsif locale == 'fr' -%}{%- assign home_url = '/preview-v2/fr/' -%}{%- elsif locale == 'de' -%}{%- assign home_url = '/preview-v2/de/' -%}{%- endif -%}
+{%- assign home_url = '/' -%}
+{%- if locale != 'pt-BR' -%}{%- assign home_url = '/' | append: locale | append: '/' -%}{%- endif -%}
 <!doctype html>
 <html lang="{{ locale | escape }}">
 <head>

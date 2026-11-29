@@ -80,7 +80,7 @@ server=make_server(root, port=0)
 thread=Thread(target=server.serve_forever, daemon=True)
 thread.start()
 try:
-    for route in ['/preview-v2/', '/servicos/hospedagem-e-nuvem/', '/servicos/servicos-gerenciados-ti/', '/servicos/sistemas-e-servidores/', '/servicos/infraestrutura-empresarial/', '/servicos/seguranca-e-conectividade/', '/servicos/backup-e-continuidade/', '/servicos/migracao-e-processamento-de-emails/', '/servicos/desenvolvimento-de-software-e-integracao/', '/servicos/automacao-de-processos/', '/servicos/open-source-e-self-hosted/', '/servicos/consultoria-e-treinamento/', '/servicos/engenharia-de-dados/', '/servicos/conteinerizacao-e-devops/', '/servicos/desenvolvimento-web/', '/servicos/integracao-bancaria-e-financeira/', '/servicos/engenharia-de-solucoes-com-ia/'] + ['/servicos/'+s for s in slugs]:
+    for route in ['/', '/servicos/hospedagem-e-nuvem/', '/servicos/servicos-gerenciados-ti/', '/servicos/sistemas-e-servidores/', '/servicos/infraestrutura-empresarial/', '/servicos/seguranca-e-conectividade/', '/servicos/backup-e-continuidade/', '/servicos/migracao-e-processamento-de-emails/', '/servicos/desenvolvimento-de-software-e-integracao/', '/servicos/automacao-de-processos/', '/servicos/open-source-e-self-hosted/', '/servicos/consultoria-e-treinamento/', '/servicos/engenharia-de-dados/', '/servicos/conteinerizacao-e-devops/', '/servicos/desenvolvimento-web/', '/servicos/integracao-bancaria-e-financeira/', '/servicos/engenharia-de-solucoes-com-ia/'] + ['/servicos/'+s for s in slugs]:
         with urlopen(f'http://127.0.0.1:{server.server_port}{route}', timeout=10) as response:
             assert response.status == 200, route
             assert 'text/html' in response.headers.get('Content-Type',''), route

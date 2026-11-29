@@ -5,7 +5,7 @@ layout: rmb-v2
 {% assign category = site.data.rmb_categories | where: "id", page.category_id | first %}
 {% assign category_page = site.pages | where: "layout", "rmb-category" | where: "category_id", page.category_id | where: "lang", page.lang | first %}
 <section class="rmb-hero"><div class="rmb-container">
-  <nav class="rmb-breadcrumb" aria-label="Breadcrumb"><a href="{{ '/preview-v2/en/' | relative_url }}">Home</a> / {% if category_page %}<a href="{{ category_page.url | relative_url }}">{{ category.labels[page.lang] | escape }}</a>{% else %}{{ category.labels[page.lang] | escape }}{% endif %}</nav>
+  <nav class="rmb-breadcrumb" aria-label="Breadcrumb"><a href="{{ '/en/' | relative_url }}">Home</a> / {% if category_page %}<a href="{{ category_page.url | relative_url }}">{{ category.labels[page.lang] | escape }}</a>{% else %}{{ category.labels[page.lang] | escape }}{% endif %}</nav>
   <p class="rmb-eyebrow">{{ page.title | escape }}</p>
   <h1>{{ page.headline | escape }}</h1><p>{{ page.intro | escape }}</p>
   <a class="rmb-button" href="#proposal">Request a proposal</a>
@@ -26,7 +26,7 @@ layout: rmb-v2
 {% assign category = site.data.rmb_categories | where: "id", page.category_id | first %}
 {% assign category_page = site.pages | where: "layout", "rmb-category" | where: "category_id", page.category_id | where: "lang", page.lang | first %}
 <section class="rmb-hero"><div class="rmb-container">
-  <nav class="rmb-breadcrumb" aria-label="Ruta de navegación"><a href="{{ '/preview-v2/es/' | relative_url }}">Inicio</a> / {% if category_page %}<a href="{{ category_page.url | relative_url }}">{{ category.labels[page.lang] | escape }}</a>{% else %}{{ category.labels[page.lang] | escape }}{% endif %}</nav>
+  <nav class="rmb-breadcrumb" aria-label="Ruta de navegación"><a href="{{ '/es/' | relative_url }}">Inicio</a> / {% if category_page %}<a href="{{ category_page.url | relative_url }}">{{ category.labels[page.lang] | escape }}</a>{% else %}{{ category.labels[page.lang] | escape }}{% endif %}</nav>
   <p class="rmb-eyebrow">{{ page.title | escape }}</p>
   <h1>{{ page.headline | escape }}</h1><p>{{ page.intro | escape }}</p>
   <a class="rmb-button" href="#proposal">Solicitar propuesta</a>
@@ -47,7 +47,7 @@ layout: rmb-v2
 {% assign category = site.data.rmb_categories | where: "id", page.category_id | first %}
 {% assign category_page = site.pages | where: "layout", "rmb-category" | where: "category_id", page.category_id | where: "lang", page.lang | first %}
 <section class="rmb-hero"><div class="rmb-container">
-  <nav class="rmb-breadcrumb" aria-label="Percorso di navigazione"><a href="{{ '/preview-v2/it/' | relative_url }}">Home</a> / {% if category_page %}<a href="{{ category_page.url | relative_url }}">{{ category.labels[page.lang] | escape }}</a>{% else %}{{ category.labels[page.lang] | escape }}{% endif %}</nav>
+  <nav class="rmb-breadcrumb" aria-label="Percorso di navigazione"><a href="{{ '/it/' | relative_url }}">Home</a> / {% if category_page %}<a href="{{ category_page.url | relative_url }}">{{ category.labels[page.lang] | escape }}</a>{% else %}{{ category.labels[page.lang] | escape }}{% endif %}</nav>
   <p class="rmb-eyebrow">{{ page.title | escape }}</p>
   <h1>{{ page.headline | escape }}</h1><p>{{ page.intro | escape }}</p>
   <a class="rmb-button" href="#proposal">Richiedi un preventivo</a>
@@ -68,7 +68,7 @@ layout: rmb-v2
 {% assign category = site.data.rmb_categories | where: "id", page.category_id | first %}
 {% assign category_page = site.pages | where: "layout", "rmb-category" | where: "category_id", page.category_id | where: "lang", page.lang | first %}
 <section class="rmb-hero"><div class="rmb-container">
-  <nav class="rmb-breadcrumb" aria-label="Fil d'Ariane"><a href="{{ '/preview-v2/fr/' | relative_url }}">Accueil</a> / {% if category_page %}<a href="{{ category_page.url | relative_url }}">{{ category.labels[page.lang] | escape }}</a>{% else %}{{ category.labels[page.lang] | escape }}{% endif %}</nav>
+  <nav class="rmb-breadcrumb" aria-label="Fil d'Ariane"><a href="{{ '/fr/' | relative_url }}">Accueil</a> / {% if category_page %}<a href="{{ category_page.url | relative_url }}">{{ category.labels[page.lang] | escape }}</a>{% else %}{{ category.labels[page.lang] | escape }}{% endif %}</nav>
   <p class="rmb-eyebrow">{{ page.title | escape }}</p>
   <h1>{{ page.headline | escape }}</h1><p>{{ page.intro | escape }}</p>
   <a class="rmb-button" href="#proposal">Demander un devis</a>
@@ -89,7 +89,7 @@ layout: rmb-v2
 {% assign category = site.data.rmb_categories | where: "id", page.category_id | first %}
 {% assign category_page = site.pages | where: "layout", "rmb-category" | where: "category_id", page.category_id | where: "lang", page.lang | first %}
 <section class="rmb-hero"><div class="rmb-container">
-  <nav class="rmb-breadcrumb" aria-label="Brotkrümelnavigation"><a href="{{ '/preview-v2/de/' | relative_url }}">Startseite</a> / {% if category_page %}<a href="{{ category_page.url | relative_url }}">{{ category.labels[page.lang] | escape }}</a>{% else %}{{ category.labels[page.lang] | escape }}{% endif %}</nav>
+  <nav class="rmb-breadcrumb" aria-label="Brotkrümelnavigation"><a href="{{ '/de/' | relative_url }}">Startseite</a> / {% if category_page %}<a href="{{ category_page.url | relative_url }}">{{ category.labels[page.lang] | escape }}</a>{% else %}{{ category.labels[page.lang] | escape }}{% endif %}</nav>
   <p class="rmb-eyebrow">{{ page.title | escape }}</p>
   <h1>{{ page.headline | escape }}</h1><p>{{ page.intro | escape }}</p>
   <a class="rmb-button" href="#proposal">Angebot anfragen</a>
@@ -110,7 +110,7 @@ layout: rmb-v2
 {% assign category = site.data.rmb_categories | where: "id", page.category_id | first %}
 {% assign category_page = site.pages | where: "layout", "rmb-category" | where: "category_id", page.category_id | where: "lang", page.lang | first %}
 <section class="rmb-hero"><div class="rmb-container">
-  <nav class="rmb-breadcrumb" aria-label="Localização"><a href="{{ '/preview-v2/' | relative_url }}">Início</a> / {% if category_page %}<a href="{{ category_page.url | relative_url }}">{{ category.labels[page.lang] | escape }}</a>{% else %}{{ category.labels[page.lang] | escape }}{% endif %}</nav>
+  <nav class="rmb-breadcrumb" aria-label="Localização"><a href="{{ '/' | relative_url }}">Início</a> / {% if category_page %}<a href="{{ category_page.url | relative_url }}">{{ category.labels[page.lang] | escape }}</a>{% else %}{{ category.labels[page.lang] | escape }}{% endif %}</nav>
   <p class="rmb-eyebrow">{{ page.title | escape }}</p>
   <h1>{{ page.headline | escape }}</h1><p>{{ page.intro | escape }}</p>
   <a class="rmb-button" href="#proposal">Solicitar proposta comercial</a>

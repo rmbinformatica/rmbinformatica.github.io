@@ -6,7 +6,7 @@ from xml.etree import ElementTree as ET
 import sys
 
 LANGS = {"pt-BR", "en", "es", "it", "fr", "de"}
-ROUTES = {lang: "/preview-v2/" + (lang + "/" if lang != "pt-BR" else "") for lang in LANGS}
+ROUTES = {lang: "/" + (lang + "/" if lang != "pt-BR" else "") for lang in LANGS}
 
 class Page(HTMLParser):
     def __init__(self):
@@ -72,9 +72,9 @@ def main():
             import re
             assert not re.search(r'\((?:Portuguese|portugués|portoghese|portugais|Portugiesisch)\)\s*</a>', html.split('<div class="rmb-actions">', 1)[-1].split('</div>', 1)[0], re.I), "Unnecessary language qualifier in project CTA"
         assert page.lang == lang, f"{route}: wrong HTML language"
-        assert page.noindex, f"{route}: missing noindex"
-        assert not page.alternates, f"{route}: unexpected SEO alternate"
-        assert not page.analytics, f"{route}: analytics enabled"
+        assert not page.noindex, f"{route}: unexpected noindex"
+        assert len(page.alternates) == 7, f"{route}: missing SEO alternates"
+        assert page.analytics, f"{route}: analytics missing"
         expected = {k:v for k,v in ROUTES.items() if k != lang}
         assert len(page.categories) == 16, f"{route}: missing categories"
         assert page.flags == 6, f"{route}: missing flags"
@@ -89,15 +89,14 @@ def main():
         assert (root / asset).is_file(), f"Missing asset {asset}"
     blog = (root / "blog/index.html").read_text(encoding="utf-8")
     assert "rmb-blog-grid" in blog and "assets/css/rmb.css" in blog, "Blog not using redesign"
-    print("All six preview pages passed language, navigation, noindex and asset checks.")
+    print("All six production homepages passed language, navigation, indexing and asset checks.")
 
 def validate_english(root, urls):
     import json
     from urllib.parse import urlsplit
     routes = json.loads(Path("_data/rmb_en_routes.yml").read_text(encoding="utf-8"))
     assert len(routes) == 71 and len(set(routes.values())) == 71
-    assert not any("/en/services/" in url or "/en/contact/" in url for url in urls)
-    home = "/preview-v2/en/"
+    home = "/en/"
     contact = "/en/contact/"
     expected = set(routes.values()) | {home, contact}
     class Links(Page):
@@ -117,8 +116,10 @@ def validate_english(root, urls):
         html = (root / route.strip("/") / "index.html").read_text(encoding="utf-8")
         page = Links()
         page.feed(html)
-        assert page.lang == "en" and page.noindex and not page.analytics and not page.alternates, route
-        assert 'href="/preview-v2/en/#services"' in html, route
+        assert page.lang == "en" and not page.noindex and page.analytics, route
+        assert "https://rmbinformatica.com" + route in urls, route
+        assert page.alternates, route
+        assert 'href="/en/#services"' in html, route
         assert 'href="/en/contact/"' in html, route
         assert 'href="/contato.html"' not in html, route
         assert not any(x.startswith("/servicos/") for x in page.links if x != page.hreflang.get("pt-BR")), route
@@ -131,7 +132,7 @@ def validate_english(root, urls):
                 assert 'data-rmb-form' in html or 'Submission is not available yet' in html, route
             else:
                 assert "Explore our solutions" in html and "Explore service" in html, route
-        seen[route] = {urlsplit(x).path for x in page.links if x.startswith("/en/") or x.startswith("/preview-v2/en/")}
+        seen[route] = {urlsplit(x).path for x in page.links if x.startswith("/en/") }
         assert seen[route] <= expected, (route, seen[route] - expected)
     reached = {home}
     while True:
@@ -140,15 +141,14 @@ def validate_english(root, urls):
             break
         reached = new
     assert reached == expected, ("Unreachable English pages", expected - reached)
-    print("English preview: 55 service pages, 16 categories, home and contact reachable.")
+    print("English production: 55 service pages, 16 categories, home and contact reachable.")
 
 def validate_spanish(root, urls):
     import json
     from urllib.parse import urlsplit
     routes = json.loads(Path("_data/rmb_es_routes.yml").read_text(encoding="utf-8"))
     assert len(routes) == 71 and len(set(routes.values())) == 71
-    assert not any("/es/servicios/" in url or "/es/contacto/" in url for url in urls)
-    home = "/preview-v2/es/"
+    home = "/es/"
     contact = "/es/contacto/"
     expected = set(routes.values()) | {home, contact}
     class Links(Page):
@@ -168,8 +168,10 @@ def validate_spanish(root, urls):
         html = (root / route.strip("/") / "index.html").read_text(encoding="utf-8")
         page = Links()
         page.feed(html)
-        assert page.lang == "es" and page.noindex and not page.analytics and not page.alternates, route
-        assert 'href="/preview-v2/es/#services"' in html, route
+        assert page.lang == "es" and not page.noindex and page.analytics, route
+        assert "https://rmbinformatica.com" + route in urls, route
+        assert page.alternates, route
+        assert 'href="/es/#services"' in html, route
         assert 'href="/es/contacto/"' in html, route
         assert 'href="/contato.html"' not in html, route
         assert not any(x.startswith("/servicos/") for x in page.links if x != page.hreflang.get("pt-BR")), route
@@ -182,7 +184,7 @@ def validate_spanish(root, urls):
                 assert 'data-rmb-form' in html or 'disabled' in html, route
             else:
                 assert "Conoce nuestras soluciones" in html and "Conocer servicio" in html, route
-        seen[route] = {urlsplit(x).path for x in page.links if x.startswith("/es/") or x.startswith("/preview-v2/es/")}
+        seen[route] = {urlsplit(x).path for x in page.links if x.startswith("/es/") }
         assert seen[route] <= expected, (route, seen[route] - expected)
     reached = {home}
     while True:
@@ -191,7 +193,7 @@ def validate_spanish(root, urls):
             break
         reached = new
     assert reached == expected, ("Unreachable Spanish pages", expected - reached)
-    print("Spanish preview: 55 service pages, 16 categories, home and contact reachable.")
+    print("Spanish production: 55 service pages, 16 categories, home and contact reachable.")
 
 
 def validate_italian(root, urls):
@@ -199,8 +201,7 @@ def validate_italian(root, urls):
     from urllib.parse import urlsplit
     routes = json.loads(Path("_data/rmb_it_routes.yml").read_text(encoding="utf-8"))
     assert len(routes) == 71 and len(set(routes.values())) == 71
-    assert not any("/it/servizi/" in url or "/it/contatti/" in url for url in urls)
-    home = "/preview-v2/it/"
+    home = "/it/"
     contact = "/it/contatti/"
     expected = set(routes.values()) | {home, contact}
     class Links(Page):
@@ -220,8 +221,10 @@ def validate_italian(root, urls):
         html = (root / route.strip("/") / "index.html").read_text(encoding="utf-8")
         page = Links()
         page.feed(html)
-        assert page.lang == "it" and page.noindex and not page.analytics and not page.alternates, route
-        assert 'href="/preview-v2/it/#services"' in html, route
+        assert page.lang == "it" and not page.noindex and page.analytics, route
+        assert "https://rmbinformatica.com" + route in urls, route
+        assert page.alternates, route
+        assert 'href="/it/#services"' in html, route
         assert 'href="/it/contatti/"' in html, route
         assert 'href="/contato.html"' not in html, route
         assert not any(x.startswith("/servicos/") for x in page.links if x != page.hreflang.get("pt-BR")), route
@@ -234,7 +237,7 @@ def validate_italian(root, urls):
                 assert 'data-rmb-form' in html or 'disabled' in html, route
             else:
                 assert "Scopri le nostre soluzioni" in html and "Scopri il servizio" in html, route
-        seen[route] = {urlsplit(x).path for x in page.links if x.startswith("/it/") or x.startswith("/preview-v2/it/")}
+        seen[route] = {urlsplit(x).path for x in page.links if x.startswith("/it/") }
         assert seen[route] <= expected, (route, seen[route] - expected)
     reached = {home}
     while True:
@@ -243,7 +246,7 @@ def validate_italian(root, urls):
             break
         reached = new
     assert reached == expected, ("Unreachable Italian pages", expected - reached)
-    print("Italian preview: 55 service pages, 16 categories, home and contact reachable.")
+    print("Italian production: 55 service pages, 16 categories, home and contact reachable.")
 
 
 
@@ -252,8 +255,7 @@ def validate_french(root, urls):
     from urllib.parse import urlsplit
     routes = json.loads(Path("_data/rmb_fr_routes.yml").read_text(encoding="utf-8"))
     assert len(routes) == 71 and len(set(routes.values())) == 71
-    assert not any("/fr/services/" in url or "/fr/contact/" in url for url in urls)
-    home = "/preview-v2/fr/"
+    home = "/fr/"
     contact = "/fr/contact/"
     expected = set(routes.values()) | {home, contact}
     class Links(Page):
@@ -273,8 +275,10 @@ def validate_french(root, urls):
         html = (root / route.strip("/") / "index.html").read_text(encoding="utf-8")
         page = Links()
         page.feed(html)
-        assert page.lang == "fr" and page.noindex and not page.analytics and not page.alternates, route
-        assert 'href="/preview-v2/fr/#services"' in html, route
+        assert page.lang == "fr" and not page.noindex and page.analytics, route
+        assert "https://rmbinformatica.com" + route in urls, route
+        assert page.alternates, route
+        assert 'href="/fr/#services"' in html, route
         assert 'href="/fr/contact/"' in html, route
         assert 'href="/contato.html"' not in html, route
         assert not any(x.startswith("/servicos/") for x in page.links if x != page.hreflang.get("pt-BR")), route
@@ -287,7 +291,7 @@ def validate_french(root, urls):
                 assert 'data-rmb-form' in html or 'disabled' in html, route
             else:
                 assert "Découvrez nos solutions" in html and "Découvrir le service" in html, route
-        seen[route] = {urlsplit(x).path for x in page.links if x.startswith("/fr/") or x.startswith("/preview-v2/fr/")}
+        seen[route] = {urlsplit(x).path for x in page.links if x.startswith("/fr/") }
         assert seen[route] <= expected, (route, seen[route] - expected)
     reached = {home}
     while True:
@@ -296,7 +300,7 @@ def validate_french(root, urls):
             break
         reached = new
     assert reached == expected, ("Unreachable French pages", expected - reached)
-    print("French preview: 55 service pages, 16 categories, home and contact reachable.")
+    print("French production: 55 service pages, 16 categories, home and contact reachable.")
 
 
 
@@ -306,8 +310,7 @@ def validate_german(root, urls):
     from urllib.parse import urlsplit
     routes = json.loads(Path("_data/rmb_de_routes.yml").read_text(encoding="utf-8"))
     assert len(routes) == 71 and len(set(routes.values())) == 71
-    assert not any("/de/dienstleistungen/" in url or "/de/kontakt/" in url for url in urls)
-    home = "/preview-v2/de/"
+    home = "/de/"
     contact = "/de/kontakt/"
     expected = set(routes.values()) | {home, contact}
     class Links(Page):
@@ -327,8 +330,10 @@ def validate_german(root, urls):
         html = (root / route.strip("/") / "index.html").read_text(encoding="utf-8")
         page = Links()
         page.feed(html)
-        assert page.lang == "de" and page.noindex and not page.analytics and not page.alternates, route
-        assert 'href="/preview-v2/de/#services"' in html, route
+        assert page.lang == "de" and not page.noindex and page.analytics, route
+        assert "https://rmbinformatica.com" + route in urls, route
+        assert page.alternates, route
+        assert 'href="/de/#services"' in html, route
         assert 'href="/de/kontakt/"' in html, route
         assert 'href="/contato.html"' not in html, route
         assert not any(x.startswith("/servicos/") for x in page.links if x != page.hreflang.get("pt-BR")), route
@@ -341,7 +346,7 @@ def validate_german(root, urls):
                 assert 'data-rmb-form' in html or 'disabled' in html, route
             else:
                 assert "Entdecken Sie unsere Lösungen" in html and "Dienstleistung entdecken" in html, route
-        seen[route] = {urlsplit(x).path for x in page.links if x.startswith("/de/") or x.startswith("/preview-v2/de/")}
+        seen[route] = {urlsplit(x).path for x in page.links if x.startswith("/de/") }
         assert seen[route] <= expected, (route, seen[route] - expected)
     reached = {home}
     while True:
@@ -350,7 +355,7 @@ def validate_german(root, urls):
             break
         reached = new
     assert reached == expected, ("Unreachable German pages", expected - reached)
-    print("German preview: 55 service pages, 16 categories, home and contact reachable.")
+    print("German production: 55 service pages, 16 categories, home and contact reachable.")
 
 
 

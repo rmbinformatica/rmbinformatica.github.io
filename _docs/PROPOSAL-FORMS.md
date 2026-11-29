@@ -13,3 +13,6 @@ O backend RMB Form Processor foi homologado pelo responsável. O contrato efetiv
 
 ## Contato geral
 As seis páginas de contato reutilizam rmb-contact-form.html, proposal_ui.yml e form_processor.yml. Enviam form_id=contact, lang, source_path, nome, email, celular, empresa, mensagem e privacy_ack. Nome, email, telefone e mensagem são obrigatórios no navegador; empresa opcional. Mantidos os endereços das páginas e o canal de e-mail. O contato em português utiliza o novo layout e preserva o mapa existente. Os testes de build verificam os seis formulários; homologação real ainda necessária.
+
+## Refinamento dos canais de contato
+As seis páginas de contato direcionam clientes existentes ao portal de suporte e novos contatos ao formulário; não apresentam links mailto. O serviço enviado pelas landing pages em service_id deriva da translation_key (sem prefixo service-), com service_title localizado e service_ids preservados. Contato geral usa contato-geral. O chat continua carregado sob demanda e aciona o controle do widget para abrir sem segundo clique; se a estrutura do fornecedor mudar, o botão flutuante permanece disponível. Homologar no navegador.

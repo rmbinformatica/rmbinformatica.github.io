@@ -10,6 +10,9 @@
 <form class="rmb-proposal-form" data-proposal-form="{{ page.proposal_form | escape }}" data-page-id="{{ page.page_id | escape }}" data-service-ids="{{ page.service_ids | join: ',' | escape }}" data-locale="{{ form_locale | escape }}" {% if processor.enabled %}action="{{ processor.endpoint | escape }}" method="post" data-rmb-form{% endif %} autocomplete="off">
 <input type="hidden" name="lang" value="{{ processor_lang | escape }}">
 <input type="hidden" name="form_id" value="{{ page.proposal_form | escape }}">
+{% assign service_identifier = page.translation_key | default: page.page_id | default: page.proposal_form | remove_first: 'service-' | slugify: 'ascii' | truncate: 128, '' %}
+<input type="hidden" name="service_id" value="{{ service_identifier | escape }}">
+<input type="hidden" name="service_title" value="{{ page.title | escape }}">
 <input type="hidden" name="page_id" value="{{ page.page_id | escape }}">
 <input type="hidden" name="service_ids" value="{{ page.service_ids | join: ',' | escape }}">
 <input type="hidden" name="source_path" value="{{ page.url | escape }}">

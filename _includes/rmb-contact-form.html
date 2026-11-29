@@ -10,6 +10,7 @@
       <form class="rmb-proposal-form" data-contact-form {% if processor.enabled %}data-rmb-form action="{{ processor.endpoint | escape }}"{% endif %} method="post" autocomplete="on">
         <input type="hidden" name="lang" value="{{ contact_lang | escape }}">
         <input type="hidden" name="form_id" value="contact">
+        <input type="hidden" name="service_id" value="contato-geral">
         <input type="hidden" name="source_path" value="{{ page.url | escape }}">
         <p>{{ contact_ui.required[contact_locale] | escape }}</p>
         <div class="rmb-form-grid">

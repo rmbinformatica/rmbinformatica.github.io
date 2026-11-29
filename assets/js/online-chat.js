@@ -16,10 +16,24 @@
       }
     }
   };
+  // The upstream widget renders a clickable header followed by its chat panel.
+  // Open only when the panel is hidden, so an already open chat is never closed.
+  const openChat = () => {
+    const root = document.getElementById('intergramRoot');
+    const wrapper = root && root.firstElementChild;
+    const header = wrapper && wrapper.firstElementChild;
+    const panel = header && header.nextElementSibling;
+    if (!header || !panel || !panel.style) return false;
+    if (panel.style.display === 'none') {
+      header.click();
+    }
+    return true;
+  };
   const load = () => {
     if (loading) return;
     if (document.getElementById('intergramRoot')) {
-      show('O chat está disponível no canto da tela.');
+      if (openChat()) show('');
+      else show('O chat está disponível no canto da tela.');
       return;
     }
     loading = true;
@@ -59,12 +73,18 @@
       else delete window.addEventListener;
     };
     let timer;
+    let finished = false;
     const finish = (ok) => {
+      if (finished) return;
+      finished = true;
       clearTimeout(timer);
       restore();
       loading = false;
       buttons.forEach(b => b.disabled = false);
-      if (ok) show('O chat está disponível no canto da tela.');
+      if (ok) {
+        if (openChat()) show('');
+        else show('O chat está disponível no canto da tela.');
+      }
       else {
         script.remove();
         show('Não foi possível iniciar o chat.', true);

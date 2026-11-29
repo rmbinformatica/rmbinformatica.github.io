@@ -1,0 +1,123 @@
+---
+layout: rmb-v2
+title: Homologação de formulários
+description: Página temporária de testes do processador de formulários.
+lang: pt-BR
+permalink: /preview-v2/teste-formulario/
+sitemap: false
+noindex: true
+---
+<section class="rmb-section">
+  <div class="rmb-container">
+    <h1>Homologação do processador de formulários</h1>
+    <p>Página temporária para testes internos. Utilize apenas dados fictícios. As solicitações de teste serão armazenadas no banco e encaminhadas ao Telegram da RMB Informática.</p>
+    <p><strong>Endpoint:</strong> <code>https://rmbinformatica.com.br/contatinhos/</code></p>
+    <p><strong>Origem atual:</strong> <code id="test-origin">—</code></p>
+    <p>Esta origem precisa estar na lista de origens permitidas do backend, e o hostname precisa estar autorizado no Turnstile.</p>
+
+    <div class="rmb-form-test">
+      <label for="test-site-key">Site Key pública do Turnstile</label>
+      <input id="test-site-key" type="text" autocomplete="off" spellcheck="false" placeholder="Cole a chave pública aqui">
+      <button id="test-load-widget" type="button">Carregar CAPTCHA</button>
+      <p id="test-widget-status" role="status" aria-live="polite"></p>
+      <hr>
+      <form action="https://rmbinformatica.com.br/contatinhos/" method="post" data-rmb-form id="test-form">
+        <input type="hidden" name="form_id" value="homologacao">
+        <input type="hidden" name="service_id" value="email-migration">
+        <label>Nome <input name="nome" required value="Teste RMB"></label>
+        <label>E-mail <input name="email" type="email" required value="teste@example.com"></label>
+        <label>Empresa <input name="empresa" value="Empresa fictícia"></label>
+        <label>Telefone <input name="celular" type="tel" value="+55 84 99999-0000"></label>
+        <label>Idioma da resposta
+          <select name="lang">
+            <option value="pt">Português</option>
+            <option value="en">English</option>
+            <option value="es">Español</option>
+            <option value="it">Italiano</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+          </select>
+        </label>
+        <label>Quantidade de contas
+          <select name="quantidade_contas">
+            <option>Não sei informar</option>
+            <option>25</option>
+            <option>100</option>
+          </select>
+        </label>
+        <fieldset>
+          <legend>Serviços complementares</legend>
+          <label><input type="checkbox" name="servicos[]" value="E-mail" checked> E-mail</label>
+          <label><input type="checkbox" name="servicos[]" value="Backup" checked> Backup</label>
+        </fieldset>
+        <label>Mensagem <textarea name="mensagem" rows="4">Teste de homologação — ação, cœur, Größe, città, español.</textarea></label>
+        <div hidden aria-hidden="true">
+          <input type="text" name="website_hp" tabindex="-1" autocomplete="off">
+        </div>
+        <div id="test-captcha" class="cf-turnstile"></div>
+        <button type="submit" id="test-send" disabled>Enviar teste</button>
+        <p data-rmb-form-status role="status" aria-live="polite" aria-atomic="true"></p>
+      </form>
+    </div>
+    <p>Para testar a deduplicação, envie novamente os mesmos valores após o CAPTCHA ser renovado. Para testar outros idiomas, altere o campo de idioma.</p>
+    <p><a href="{{ '/preview-v2/' | relative_url }}">Voltar ao preview</a></p>
+  </div>
+</section>
+<style>
+.rmb-form-test { max-width: 42rem; display: grid; gap: .65rem; }
+.rmb-form-test form { display: grid; gap: .8rem; }
+.rmb-form-test label { display: grid; gap: .3rem; }
+.rmb-form-test input:not([type=checkbox]), .rmb-form-test select, .rmb-form-test textarea {
+  width: 100%; max-width: 100%; box-sizing: border-box; padding: .65rem; font: inherit;
+  color: inherit; background: transparent; border: 1px solid currentColor; border-radius: .35rem;
+}
+.rmb-form-test fieldset label { display: flex; align-items: center; gap: .5rem; }
+.rmb-form-test button { padding: .7rem 1rem; font: inherit; cursor: pointer; }
+.rmb-form-test button:disabled { cursor: not-allowed; opacity: .6; }
+.rmb-form-test [data-state=error] { font-weight: bold; }
+.rmb-form-test [data-state=success] { font-weight: bold; }
+</style>
+<script src="{{ '/assets/js/form-processor.js' | relative_url }}" defer></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+<script>
+(() => {
+  'use strict';
+  const form = document.getElementById('test-form');
+  const key = document.getElementById('test-site-key');
+  const status = document.getElementById('test-widget-status');
+  const send = document.getElementById('test-send');
+  const load = document.getElementById('test-load-widget');
+  const container = document.getElementById('test-captcha');
+  let widgetId = null;
+  document.getElementById('test-origin').textContent = location.origin;
+  load.addEventListener('click', () => {
+    if (!key.value.trim()) {
+      status.textContent = 'Informe a Site Key pública.';
+      return;
+    }
+    if (!window.turnstile) {
+      status.textContent = 'O script do Turnstile ainda não está disponível. Tente novamente.';
+      return;
+    }
+    if (form.getAttribute('aria-busy') === 'true') return;
+    try {
+      send.disabled = true;
+      if (widgetId !== null) window.turnstile.remove(widgetId);
+      widgetId = window.turnstile.render(container, {
+        sitekey: key.value.trim(),
+        action: 'form_submit',
+        language: 'pt-BR',
+        size: 'flexible',
+        callback: () => { status.textContent = 'CAPTCHA concluído.'; },
+        'expired-callback': () => { status.textContent = 'CAPTCHA expirado. Aguarde a renovação.'; },
+        'error-callback': () => { status.textContent = 'Erro no CAPTCHA. Confira a chave pública e o hostname autorizado.'; }
+      });
+      container.dataset.turnstileWidgetId = widgetId;
+      send.disabled = false;
+      status.textContent = 'Widget carregado. Conclua a verificação antes de enviar.';
+    } catch (_) {
+      status.textContent = 'Não foi possível carregar o CAPTCHA.';
+    }
+  });
+})();
+</script>

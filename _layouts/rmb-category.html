@@ -1,0 +1,39 @@
+---
+layout: rmb-v2
+---
+{% if page.lang == 'en' %}
+<section class="rmb-hero"><div class="rmb-container"><nav class="rmb-breadcrumb" aria-label="Breadcrumb"><a href="{{ '/en/' | relative_url }}">Home</a> / Services</nav><h1>{{ page.title | escape }}</h1><p>{{ page.description | escape }}</p></div></section>
+<section class="rmb-section"><div class="rmb-container"><h2>Explore our solutions</h2><div class="rmb-grid">
+{% assign documents = site.pages | concat: site.servicos %}{% for route in page.services %}{% assign item = documents | where: "url", route | first %}{% if item %}<article class="rmb-card"><h3><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h3><p>{{ item.description | escape }}</p><p><a href="{{ item.url | relative_url }}">Explore service →</a></p></article>{% endif %}{% endfor %}
+</div></div></section><section class="rmb-section"><div class="rmb-container rmb-cta"><h2>Need help choosing a solution?</h2><a class="rmb-button" href="{{ '/en/contact/' | relative_url }}">Talk to RMB</a></div></section>
+
+{% elsif page.lang == 'es' %}
+<section class="rmb-hero"><div class="rmb-container"><nav class="rmb-breadcrumb" aria-label="Ruta de navegación"><a href="{{ '/es/' | relative_url }}">Inicio</a> / Servicios</nav><h1>{{ page.title | escape }}</h1><p>{{ page.description | escape }}</p></div></section>
+<section class="rmb-section"><div class="rmb-container"><h2>Conoce nuestras soluciones</h2><div class="rmb-grid">
+{% assign documents = site.pages | concat: site.servicos %}{% for route in page.services %}{% assign item = documents | where: "url", route | first %}{% if item %}<article class="rmb-card"><h3><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h3><p>{{ item.description | escape }}</p><p><a href="{{ item.url | relative_url }}">Conocer servicio →</a></p></article>{% endif %}{% endfor %}
+</div></div></section><section class="rmb-section"><div class="rmb-container rmb-cta"><h2>¿Necesitas orientación para elegir?</h2><a class="rmb-button" href="{{ '/es/contacto/' | relative_url }}">Hablar con RMB</a></div></section>
+
+{% elsif page.lang == 'it' %}
+<section class="rmb-hero"><div class="rmb-container"><nav class="rmb-breadcrumb" aria-label="Percorso di navigazione"><a href="{{ '/it/' | relative_url }}">Home</a> / Servizi</nav><h1>{{ page.title | escape }}</h1><p>{{ page.description | escape }}</p></div></section>
+<section class="rmb-section"><div class="rmb-container"><h2>Scopri le nostre soluzioni</h2><div class="rmb-grid">
+{% assign documents = site.pages | concat: site.servicos %}{% for route in page.services %}{% assign item = documents | where: "url", route | first %}{% if item %}<article class="rmb-card"><h3><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h3><p>{{ item.description | escape }}</p><p><a href="{{ item.url | relative_url }}">Scopri il servizio →</a></p></article>{% endif %}{% endfor %}
+</div></div></section><section class="rmb-section"><div class="rmb-container rmb-cta"><h2>Hai bisogno di aiuto per scegliere?</h2><a class="rmb-button" href="{{ '/it/contatti/' | relative_url }}">Parla con RMB</a></div></section>
+
+{% elsif page.lang == 'fr' %}
+<section class="rmb-hero"><div class="rmb-container"><nav class="rmb-breadcrumb" aria-label="Fil d'Ariane"><a href="{{ '/fr/' | relative_url }}">Accueil</a> / Services</nav><h1>{{ page.title | escape }}</h1><p>{{ page.description | escape }}</p></div></section>
+<section class="rmb-section"><div class="rmb-container"><h2>Découvrez nos solutions</h2><div class="rmb-grid">
+{% assign documents = site.pages | concat: site.servicos %}{% for route in page.services %}{% assign item = documents | where: "url", route | first %}{% if item %}<article class="rmb-card"><h3><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h3><p>{{ item.description | escape }}</p><p><a href="{{ item.url | relative_url }}">Découvrir le service →</a></p></article>{% endif %}{% endfor %}
+</div></div></section><section class="rmb-section"><div class="rmb-container rmb-cta"><h2>Besoin d'aide pour choisir ?</h2><a class="rmb-button" href="{{ '/fr/contact/' | relative_url }}">Parlons avec RMB</a></div></section>
+
+{% elsif page.lang == 'de' %}
+<section class="rmb-hero"><div class="rmb-container"><nav class="rmb-breadcrumb" aria-label="Brotkrümelnavigation"><a href="{{ '/de/' | relative_url }}">Startseite</a> / Dienstleistungen</nav><h1>{{ page.title | escape }}</h1><p>{{ page.description | escape }}</p></div></section>
+<section class="rmb-section"><div class="rmb-container"><h2>Entdecken Sie unsere Lösungen</h2><div class="rmb-grid">
+{% assign documents = site.pages | concat: site.servicos %}{% for route in page.services %}{% assign item = documents | where: "url", route | first %}{% if item %}<article class="rmb-card"><h3><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h3><p>{{ item.description | escape }}</p><p><a href="{{ item.url | relative_url }}">Dienstleistung entdecken →</a></p></article>{% endif %}{% endfor %}
+</div></div></section><section class="rmb-section"><div class="rmb-container rmb-cta"><h2>Benötigen Sie Hilfe bei der Auswahl?</h2><a class="rmb-button" href="{{ '/de/kontakt/' | relative_url }}">Mit RMB sprechen</a></div></section>
+
+{% else %}
+<section class="rmb-hero"><div class="rmb-container"><nav class="rmb-breadcrumb" aria-label="Localização"><a href="{{ '/' | relative_url }}">Início</a> / Serviços</nav><h1>{{ page.title | escape }}</h1><p>{{ page.description | escape }}</p></div></section>
+<section class="rmb-section"><div class="rmb-container"><h2>Conheça nossas soluções</h2><div class="rmb-grid">
+{% assign documents = site.pages | concat: site.servicos %}{% for route in page.services %}{% assign item = documents | where: "url", route | first %}{% if item %}<article class="rmb-card"><h3><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h3><p>{{ item.description | escape }}</p><p><a href="{{ item.url | relative_url }}">Conhecer serviço →</a></p></article>{% endif %}{% endfor %}
+</div></div></section><section class="rmb-section"><div class="rmb-container rmb-cta"><h2>Precisa de orientação para escolher?</h2><a class="rmb-button" href="{{ '/contato' | relative_url }}">Conversar com a RMB</a></div></section>
+{% endif %}

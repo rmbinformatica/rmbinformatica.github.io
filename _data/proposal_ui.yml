@@ -1,0 +1,154 @@
+{
+  "title": {
+    "pt-BR": "Solicitar proposta comercial",
+    "en": "Request a proposal",
+    "es": "Solicitar una propuesta",
+    "it": "Richiedi un preventivo",
+    "fr": "Demander un devis",
+    "de": "Angebot anfragen"
+  },
+  "intro": {
+    "pt-BR": "Conte-nos o essencial para começarmos a conversar.",
+    "en": "Tell us the essentials to get started.",
+    "es": "Cuéntanos lo esencial para empezar.",
+    "it": "Indicaci le informazioni essenziali.",
+    "fr": "Indiquez-nous les informations essentielles.",
+    "de": "Nennen Sie uns die wichtigsten Informationen."
+  },
+  "name": {
+    "pt-BR": "Nome",
+    "en": "Name",
+    "es": "Nombre",
+    "it": "Nome",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "email": {
+    "pt-BR": "E-mail",
+    "en": "Email",
+    "es": "Correo electrónico",
+    "it": "E-mail",
+    "fr": "E-mail",
+    "de": "E-Mail"
+  },
+  "phone": {
+    "pt-BR": "Telefone com código de área",
+    "en": "Phone with country/area code",
+    "es": "Teléfono con prefijo",
+    "it": "Telefono con prefisso",
+    "fr": "Téléphone avec indicatif",
+    "de": "Telefon mit Vorwahl"
+  },
+  "company": {
+    "pt-BR": "Empresa",
+    "en": "Company",
+    "es": "Empresa",
+    "it": "Azienda",
+    "fr": "Entreprise",
+    "de": "Unternehmen"
+  },
+  "notes": {
+    "pt-BR": "Informações adicionais",
+    "en": "Additional information",
+    "es": "Información adicional",
+    "it": "Informazioni aggiuntive",
+    "fr": "Informations complémentaires",
+    "de": "Weitere Informationen"
+  },
+  "choose": {
+    "pt-BR": "Selecione",
+    "en": "Select",
+    "es": "Seleccione",
+    "it": "Seleziona",
+    "fr": "Sélectionnez",
+    "de": "Auswählen"
+  },
+  "unknown": {
+    "pt-BR": "Não sei informar",
+    "en": "Not sure",
+    "es": "No lo sé",
+    "it": "Non lo so",
+    "fr": "Je ne sais pas",
+    "de": "Weiß ich nicht"
+  },
+  "other": {
+    "pt-BR": "Outro",
+    "en": "Other",
+    "es": "Otro",
+    "it": "Altro",
+    "fr": "Autre",
+    "de": "Sonstiges"
+  },
+  "help": {
+    "pt-BR": "Ajude-me a escolher",
+    "en": "Help me choose",
+    "es": "Ayúdame a elegir",
+    "it": "Aiutami a scegliere",
+    "fr": "Aidez-moi à choisir",
+    "de": "Helfen Sie mir bei der Auswahl"
+  },
+  "required": {
+    "pt-BR": "Campos com * são obrigatórios.",
+    "en": "Fields marked * are required.",
+    "es": "Los campos con * son obligatorios.",
+    "it": "I campi con * sono obbligatori.",
+    "fr": "Les champs avec * sont obligatoires.",
+    "de": "Mit * markierte Felder sind Pflichtfelder."
+  },
+  "preview": {
+    "pt-BR": "Formulário em homologação. O envio ainda não está disponível; não insira dados reais.",
+    "en": "Preview form. Submission is not available yet; do not enter real data.",
+    "es": "Formulario de prueba. El envío aún no está disponible; no introduzcas datos reales.",
+    "it": "Modulo di prova. Invio non disponibile; non inserire dati reali.",
+    "fr": "Formulaire de test. Envoi indisponible ; ne saisissez pas de données réelles.",
+    "de": "Testformular. Versand noch nicht verfügbar; keine echten Daten eingeben."
+  },
+  "send": {
+    "pt-BR": "Enviar solicitação",
+    "en": "Send request",
+    "es": "Enviar solicitud",
+    "it": "Invia richiesta",
+    "fr": "Envoyer la demande",
+    "de": "Anfrage senden"
+  },
+  "invalid": {
+    "pt-BR": "Confira os campos obrigatórios.",
+    "en": "Check the required fields.",
+    "es": "Revisa los campos obligatorios.",
+    "it": "Controlla i campi obbligatori.",
+    "fr": "Vérifiez les champs obligatoires.",
+    "de": "Prüfen Sie die Pflichtfelder."
+  },
+  "privacy": {
+    "pt-BR": "A RMB Informática utilizará os dados informados para analisar e responder à sua solicitação comercial. O envio é protegido pelo Cloudflare Turnstile; recebemos notificações pelo Telegram. Não informe senhas ou credenciais.",
+    "en": "RMB Informática will use your details to assess and respond to your business inquiry. Cloudflare Turnstile protects submission; we receive notifications via Telegram. Do not enter passwords or credentials.",
+    "es": "RMB Informática utilizará los datos facilitados para evaluar y responder a tu solicitud comercial. El envío está protegido por Cloudflare Turnstile; recibimos notificaciones por Telegram. No introduzcas contraseñas ni credenciales.",
+    "it": "RMB Informática utilizzerà i dati forniti per valutare e rispondere alla tua richiesta commerciale. L’invio è protetto da Cloudflare Turnstile; riceviamo notifiche tramite Telegram. Non inserire password o credenziali.",
+    "fr": "RMB Informática utilisera les données fournies pour étudier votre demande commerciale et y répondre. L’envoi est protégé par Cloudflare Turnstile ; nous recevons des notifications via Telegram. Ne saisissez pas de mots de passe ni d’identifiants secrets.",
+    "de": "RMB Informática verwendet die angegebenen Daten zur Prüfung und Beantwortung Ihrer geschäftlichen Anfrage. Cloudflare Turnstile schützt die Übermittlung; wir erhalten Benachrichtigungen über Telegram. Geben Sie keine Passwörter oder Zugangsdaten ein."
+  },
+  "privacy_ack": {
+    "pt-BR": "Li o aviso sobre o tratamento dos dados desta solicitação.",
+    "en": "I have read the notice about the processing of my inquiry data.",
+    "es": "He leído el aviso sobre el tratamiento de los datos de mi solicitud.",
+    "it": "Ho letto l’informativa sul trattamento dei dati della mia richiesta.",
+    "fr": "J’ai lu la notice relative au traitement des données de ma demande.",
+    "de": "Ich habe den Hinweis zur Verarbeitung meiner Anfragedaten gelesen."
+  },
+  "contact_title": {
+    "pt-BR": "Envie sua mensagem",
+    "en": "Send us a message",
+    "es": "Envíanos un mensaje",
+    "it": "Inviaci un messaggio",
+    "fr": "Envoyez-nous un message",
+    "de": "Senden Sie uns eine Nachricht"
+  },
+  "contact_message": {
+    "pt-BR": "Sua mensagem",
+    "en": "Your message",
+    "es": "Tu mensaje",
+    "it": "Il tuo messaggio",
+    "fr": "Votre message",
+    "de": "Ihre Nachricht"
+  }
+}

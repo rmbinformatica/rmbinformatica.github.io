@@ -1,0 +1,73 @@
+---
+layout: rmb-v2
+---
+<div class="rmb-home">
+<section class="rmb-hero rmb-home-hero">
+  <div class="rmb-container rmb-hero-inner">
+    <div>
+      <p class="rmb-eyebrow">Ingénierie informatique et services IT</p>
+      <h1>La technologie au service du bon fonctionnement de votre entreprise.</h1>
+      <p>De l'infrastructure qui maintient votre entreprise connectée aux logiciels qui simplifient vos processus : des solutions technologiques fondées sur l'expérience, la rigueur technique et une communication claire.</p>
+      <div class="rmb-actions">
+        <a class="rmb-button" href="{{ '/fr/contact/' | relative_url }}">Parlons de mon projet</a>
+        <a class="rmb-button rmb-button-secondary" href="#services">Découvrez nos services</a>
+      </div>
+    </div>
+    <aside class="rmb-hero-panel">
+      <svg class="rmb-hero-network" viewBox="0 0 320 150" fill="none" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="1.5"><path d="M160 75 45 30M160 75 45 120M160 75 275 30M160 75 275 120M160 75 160 12M160 75 160 138"/><rect x="132" y="48" width="56" height="54" rx="10"/><path d="M144 65h32m-32 12h32m-32 12h20"/><rect x="27" y="12" width="36" height="36" rx="8"/><rect x="27" y="102" width="36" height="36" rx="8"/><rect x="257" y="12" width="36" height="36" rx="8"/><rect x="257" y="102" width="36" height="36" rx="8"/></g><g fill="currentColor"><circle cx="45" cy="30" r="4"/><circle cx="45" cy="120" r="4"/><circle cx="275" cy="30" r="4"/><circle cx="275" cy="120" r="4"/><circle cx="160" cy="12" r="3"/><circle cx="160" cy="138" r="3"/><circle class="rmb-network-pulse" cx="160" cy="75" r="7"/></g></svg>
+      <h2>Ingénierie appliquée</h2>
+      <ul><li>La technologie pour les entreprises depuis 2003.</li><li>Basés à Natal, au Brésil, avec des services à distance à l'international.</li><li>Projets et assistance technique pour les entreprises et partenaires technologiques.</li></ul>
+    </aside>
+  </div>
+</section>
+<section class="rmb-section" aria-labelledby="rmb-history-title"><div class="rmb-container"><h2 id="rmb-history-title">La technologie pour les entreprises depuis 2003</h2><p>Fondée en 2003, RMB Informática est issue d'un parcours technologique commencé en 1998, lorsque son fondateur a commencé à développer des solutions web. Depuis, nous avons étendu nos activités aux infrastructures, réseaux, systèmes, développement logiciel et automatisation.</p><p>Basés à Natal, au Brésil, nous proposons des services à distance aux entreprises brésiliennes et internationales.</p></div></section>
+<section id="services" class="rmb-section rmb-home-solutions">
+  <div class="rmb-container">
+    <h2>Comment pouvons-nous vous aider ?</h2>
+    <p class="rmb-section-intro">Vous n'avez pas besoin de connaître le nom technique de la solution. Expliquez-nous ce que vous souhaitez résoudre.</p>
+    <div class="rmb-grid">
+      {% for item in site.data.rmb_home_fr.solutions %}
+        <article class="rmb-card rmb-solution-card" data-tone="{{ item.tone | escape }}">
+          <span class="rmb-home-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="28" height="28"><path d="{{ item.icon | escape }}"/></svg></span>
+          <h3>{{ item.title | escape }}</h3><p>{{ item.description | escape }}</p>
+          {% if item.url %}<p><a href="{{ item.url | relative_url }}">En savoir plus</a></p>{% endif %}
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+<section class="rmb-section rmb-featured" aria-labelledby="rmb-featured-title">
+  <div class="rmb-container">
+    <p class="rmb-eyebrow">Des solutions pour votre activité</p>
+    <h2 id="rmb-featured-title">Services à la une</h2>
+    <p class="rmb-section-intro">Découvrez nos services pour maintenir votre entreprise connectée, protéger vos informations et faire évoluer vos systèmes.</p>
+    <div class="rmb-featured-grid">
+      {% for item in site.data.rmb_home_fr.featured %}
+      <article class="rmb-feature-card{% if forloop.first %} rmb-feature-primary{% endif %}" data-tone="{{ item.tone | escape }}">
+        <span class="rmb-home-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="32" height="32"><path d="{{ item.icon | escape }}"/></svg></span>
+        <p class="rmb-feature-kicker">{{ item.kicker | escape }}</p>
+        <h3><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h3>
+        <p>{{ item.description | escape }}</p>
+        <a class="rmb-feature-link" href="{{ item.url | relative_url }}" aria-label="Découvrez {{ item.title | escape }}">Découvrir le service <span aria-hidden="true">→</span></a>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% include rmb-categories.html %}
+<section class="rmb-section">
+  <div class="rmb-container rmb-cta rmb-home-ai">
+    <p class="rmb-eyebrow">Logiciels développés avec l'IA</p>
+    <h2>Vous connaissez votre entreprise. Nous connaissons l'ingénierie logicielle.</h2>
+    <p>Vous avez créé une feuille de calcul, une automatisation ou une application avec l'IA ? Nous pouvons évaluer votre projet et vous aider à le préparer pour un usage professionnel par vos équipes et vos clients.</p>
+    <div class="rmb-actions"><a class="rmb-button" href="{{ '/fr/contact/' | relative_url }}">Présentez votre projet</a><a class="rmb-button rmb-button-secondary" href="{{ '/fr/services/ingenierie-solutions-ia/' | relative_url }}">Découvrez les solutions d'IA</a></div>
+  </div>
+</section>
+<section class="rmb-section">
+  <div class="rmb-container rmb-grid">
+    <article class="rmb-card"><h2>Assistance sans frontières</h2><p>Depuis Natal, au Brésil, nous proposons des services à distance à l'international, selon les besoins de votre entreprise.</p></article>
+    <article class="rmb-card"><h2>Partenariats B2B</h2><p>Assistance technique pour les entreprises technologiques, agences et prestataires, y compris en marque blanche, avec des responsabilités clairement définies.</p></article>
+  </div>
+</section>
+
+</div>

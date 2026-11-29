@@ -1,0 +1,18 @@
+# Solicitação de proposta — arquitetura e regras aprovadas
+## Fluxo
+Landing page com FAQ -> qualificação inicial -> entrevista técnica interna -> proposta personalizada. Sem preços públicos. Nome, e-mail e telefone obrigatórios; empresa e perguntas específicas opcionais. Meta sugerida: 2–3 minutos, perguntas simples, não sei quando pertinente. Não solicitar segredos. Entrevistas e pesquisa de preços permanecem privadas.
+## Renderização
+Jekyll/Liquid, _data/proposal_forms.yml (JSON válido como YAML), _data/proposal_ui.yml, include rmb-proposal-form.html. Chaves estáveis, opções com value independente de tradução, labels em pt-BR/en/es/it/fr/de. Texto livre preservado no idioma informado. Não usar avisos de somente português nos formulários. CSS mobile-first. Não duplicar HTML por serviço. CTA aponta ao formulário.
+## Contrato proposto (não implementado no backend)
+POST HTTPS JSON, schema_version, form_id, page_id, service_ids, locale, source_path, contact {name,email,phone,company}, answers {field_id:value}, notes, attribution {utm_source,utm_medium,utm_campaign,utm_term,utm_content}. Backend valida tipos, limites, IDs e opções contra esquema autorizado, normaliza telefone sem impedir números internacionais, rejeita entradas inválidas e spam, não confia em metadados enviados pelo cliente. Não enviar dados pessoais a Analytics. Resposta 201 com protocol apenas após persistência, 400/422 para validação, 429 para limites, 5xx para falhas. Definir CORS, proteção contra abuso, retenção, acesso, aviso de privacidade e base legal antes de ativar. Não tratar ciência do aviso como consentimento de marketing. Não incluir dados pessoais em URL, logs ou repositório.
+## Estado atual
+Frontend em homologação, botão desabilitado e evento cancelado; sem endpoint, coleta, armazenamento ou transmissão. Não utilizar dados reais. Aviso de privacidade final e ciência obrigatória serão implementados antes da ativação. Cinco formulários conectados às páginas existentes, dois preparados para futuras páginas. Traduções preliminares sujeitas a revisão. Não publicar até integração e testes de ponta a ponta.
+
+## Integração homologada — redesign-v2
+O backend RMB Form Processor foi homologado pelo responsável. O contrato efetivo usa POST FormData, nome, email, celular, empresa, mensagem, lang, form_id, page_id, service_ids, source_path e answer_*; campos extras dinâmicos. O endpoint, Site Key pública e interruptor enabled estão em _data/form_processor.yml. O aviso localizado e sua ciência são apresentados no frontend; revisar a política de privacidade completa antes da publicação. Não há alteração na produção nesta etapa.
+
+## Contato geral
+As seis páginas de contato reutilizam rmb-contact-form.html, proposal_ui.yml e form_processor.yml. Enviam form_id=contact, lang, source_path, nome, email, celular, empresa, mensagem e privacy_ack. Nome, email, telefone e mensagem são obrigatórios no navegador; empresa opcional. Mantidos os endereços das páginas e o canal de e-mail. O contato em português utiliza o novo layout e preserva o mapa existente. Os testes de build verificam os seis formulários; homologação real ainda necessária.
+
+## Refinamento dos canais de contato
+As seis páginas de contato direcionam clientes existentes ao portal de suporte e novos contatos ao formulário; não apresentam links mailto. O serviço enviado pelas landing pages em service_id deriva da translation_key (sem prefixo service-), com service_title localizado e service_ids preservados. Contato geral usa contato-geral. O chat continua carregado sob demanda e aciona o controle do widget para abrir sem segundo clique; se a estrutura do fornecedor mudar, o botão flutuante permanece disponível. Homologar no navegador.

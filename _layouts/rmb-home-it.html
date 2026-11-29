@@ -1,0 +1,73 @@
+---
+layout: rmb-v2
+---
+<div class="rmb-home">
+<section class="rmb-hero rmb-home-hero">
+  <div class="rmb-container rmb-hero-inner">
+    <div>
+      <p class="rmb-eyebrow">Ingegneria informatica e servizi IT</p>
+      <h1>Tecnologia per far funzionare meglio la tua azienda.</h1>
+      <p>Dall'infrastruttura che mantiene connessa la tua azienda al software che semplifica i tuoi processi: soluzioni tecnologiche con esperienza, rigore tecnico e comunicazione chiara.</p>
+      <div class="rmb-actions">
+        <a class="rmb-button" href="{{ '/it/contatti/' | relative_url }}">Parliamo del mio progetto</a>
+        <a class="rmb-button rmb-button-secondary" href="#services">Scopri i nostri servizi</a>
+      </div>
+    </div>
+    <aside class="rmb-hero-panel">
+      <svg class="rmb-hero-network" viewBox="0 0 320 150" fill="none" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="1.5"><path d="M160 75 45 30M160 75 45 120M160 75 275 30M160 75 275 120M160 75 160 12M160 75 160 138"/><rect x="132" y="48" width="56" height="54" rx="10"/><path d="M144 65h32m-32 12h32m-32 12h20"/><rect x="27" y="12" width="36" height="36" rx="8"/><rect x="27" y="102" width="36" height="36" rx="8"/><rect x="257" y="12" width="36" height="36" rx="8"/><rect x="257" y="102" width="36" height="36" rx="8"/></g><g fill="currentColor"><circle cx="45" cy="30" r="4"/><circle cx="45" cy="120" r="4"/><circle cx="275" cy="30" r="4"/><circle cx="275" cy="120" r="4"/><circle cx="160" cy="12" r="3"/><circle cx="160" cy="138" r="3"/><circle class="rmb-network-pulse" cx="160" cy="75" r="7"/></g></svg>
+      <h2>Ingegneria applicata</h2>
+      <ul><li>Tecnologia per le aziende dal 2003.</li><li>Con sede a Natal, in Brasile, e servizi a distanza a livello internazionale.</li><li>Progetti e assistenza tecnica per aziende e partner tecnologici.</li></ul>
+    </aside>
+  </div>
+</section>
+<section class="rmb-section" aria-labelledby="rmb-history-title"><div class="rmb-container"><h2 id="rmb-history-title">Tecnologia per le aziende dal 2003</h2><p>Fondata nel 2003, RMB Informática nasce da un percorso tecnologico iniziato nel 1998, quando il suo fondatore ha cominciato a sviluppare soluzioni web. Da allora abbiamo ampliato le nostre attività a infrastrutture, reti, sistemi, sviluppo software e automazione.</p><p>Con sede a Natal, in Brasile, offriamo servizi a distanza alle aziende brasiliane e internazionali.</p></div></section>
+<section id="services" class="rmb-section rmb-home-solutions">
+  <div class="rmb-container">
+    <h2>Come possiamo aiutarti?</h2>
+    <p class="rmb-section-intro">Non devi conoscere il nome tecnico della soluzione. Raccontaci cosa vuoi risolvere.</p>
+    <div class="rmb-grid">
+      {% for item in site.data.rmb_home_it.solutions %}
+        <article class="rmb-card rmb-solution-card" data-tone="{{ item.tone | escape }}">
+          <span class="rmb-home-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="28" height="28"><path d="{{ item.icon | escape }}"/></svg></span>
+          <h3>{{ item.title | escape }}</h3><p>{{ item.description | escape }}</p>
+          {% if item.url %}<p><a href="{{ item.url | relative_url }}">Scopri di più</a></p>{% endif %}
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+<section class="rmb-section rmb-featured" aria-labelledby="rmb-featured-title">
+  <div class="rmb-container">
+    <p class="rmb-eyebrow">Soluzioni per la tua operatività</p>
+    <h2 id="rmb-featured-title">Servizi in evidenza</h2>
+    <p class="rmb-section-intro">Scopri i servizi per mantenere connessa la tua azienda, proteggere le informazioni e far evolvere i tuoi sistemi.</p>
+    <div class="rmb-featured-grid">
+      {% for item in site.data.rmb_home_it.featured %}
+      <article class="rmb-feature-card{% if forloop.first %} rmb-feature-primary{% endif %}" data-tone="{{ item.tone | escape }}">
+        <span class="rmb-home-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="32" height="32"><path d="{{ item.icon | escape }}"/></svg></span>
+        <p class="rmb-feature-kicker">{{ item.kicker | escape }}</p>
+        <h3><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h3>
+        <p>{{ item.description | escape }}</p>
+        <a class="rmb-feature-link" href="{{ item.url | relative_url }}" aria-label="Scopri {{ item.title | escape }}">Scopri il servizio <span aria-hidden="true">→</span></a>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% include rmb-categories.html %}
+<section class="rmb-section">
+  <div class="rmb-container rmb-cta rmb-home-ai">
+    <p class="rmb-eyebrow">Software sviluppato con l'IA</p>
+    <h2>Tu conosci la tua azienda. Noi conosciamo l'ingegneria del software.</h2>
+    <p>Hai creato un foglio di calcolo, un'automazione o un'applicazione con l'IA? Possiamo valutare il tuo progetto e aiutarti a prepararlo per l'uso professionale da parte di team e clienti.</p>
+    <div class="rmb-actions"><a class="rmb-button" href="{{ '/it/contatti/' | relative_url }}">Presenta il tuo progetto</a><a class="rmb-button rmb-button-secondary" href="{{ '/it/servizi/ingegneria-soluzioni-ia/' | relative_url }}">Scopri le soluzioni di IA</a></div>
+  </div>
+</section>
+<section class="rmb-section">
+  <div class="rmb-container rmb-grid">
+    <article class="rmb-card"><h2>Assistenza senza confini</h2><p>Da Natal, in Brasile, offriamo servizi a distanza a livello internazionale, in base alle esigenze della tua azienda.</p></article>
+    <article class="rmb-card"><h2>Collaborazioni B2B</h2><p>Supporto tecnico per aziende tecnologiche, agenzie e fornitori, anche in modalità white label, con responsabilità ben definite.</p></article>
+  </div>
+</section>
+
+</div>

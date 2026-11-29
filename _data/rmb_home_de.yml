@@ -1,0 +1,69 @@
+solutions:
+  - tone: msp
+    icon: 'M4 4h16v6H4z M4 14h16v6H4z M8 7h.01 M8 17h.01 M12 7h4 M12 17h4'
+    title: "Mein Unternehmen braucht eine zuverlässige IT"
+    description: "Infrastruktur, Server, Netzwerke, Support und Monitoring."
+    url: /de/dienstleistungen/managed-it-services/
+  - tone: cloud
+    icon: 'M5 17a4 4 0 0 1-1-8 6 6 0 0 1 11-3 5 5 0 0 1 3 11z M8 20h8'
+    title: "Ich benötige Hosting für Anwendungen und E-Mail"
+    description: "Hosting und Cloud-Dienste passend zu Ihrem Unternehmen."
+    url: /de/dienstleistungen/hosting-und-cloud/
+  - tone: security
+    icon: 'M12 3 21 7v5c0 5-4 8-9 10-5-2-9-5-9-10V7z M8 12l3 3 5-6'
+    title: "Ich muss meine Daten schützen"
+    description: "Datensicherung, Schutz, Konnektivität und Betriebskontinuität."
+    url: /de/dienstleistungen/backup-und-betriebskontinuitaet/
+  - tone: automation
+    icon: 'M3 3h6v6H3z M15 15h6v6h-6z M9 6h6a3 3 0 0 1 3 3v6 M6 9v6a3 3 0 0 0 3 3h6'
+    title: "Ich möchte Geschäftsprozesse automatisieren"
+    description: "Entwicklung, Integrationen und Automatisierung wiederkehrender Aufgaben."
+    url: /de/dienstleistungen/prozessautomatisierung/
+  - tone: diagnostic
+    icon: 'M4 19h16 M5 15l4-5 4 3 6-8 M16 5h3v3'
+    title: "Mein System ist langsam oder schwer zu warten"
+    description: "Diagnose, Optimierung, Datenbanken und Anwendungsmodernisierung."
+    url: /de/dienstleistungen/beratung-und-schulung/
+  - tone: ai
+    icon: 'M9 3v3 M15 3v3 M9 18v3 M15 18v3 M3 9h3 M3 15h3 M18 9h3 M18 15h3 M6 6h12v12H6z M9 9h6v6H9z'
+    title: "Ich habe eine KI-Lösung erstellt und benötige Unterstützung"
+    description: "Bewertung, Wiederherstellung und Vorbereitung KI-entwickelter Anwendungen für den Produktivbetrieb."
+    url: /de/dienstleistungen/engineering-ki-loesungen/
+
+featured:
+  - tone: msp
+    kicker: "Managed IT"
+    title: "Managed IT Services"
+    description: "Netzwerke, Server, Support und Monitoring für einen zuverlässigeren Betrieb."
+    url: /de/dienstleistungen/managed-it-services/
+    icon: 'M4 4h16v6H4z M4 14h16v6H4z M8 7h.01 M8 17h.01 M12 7h4 M12 17h4'
+  - tone: monitor
+    kicker: "Verfügbarkeit"
+    title: "Monitoring von Websites und Anwendungen"
+    description: "Erhalten Sie Meldungen und behalten Sie die Verfügbarkeit wichtiger Dienste im Blick."
+    url: /de/dienstleistungen/verfuegbarkeitsmonitoring/
+    icon: 'M2 12h5l3-7 4 14 3-7h5'
+  - tone: cloud
+    kicker: "Cloud-Infrastruktur"
+    title: "Hosting für Unternehmen"
+    description: "Websites, E-Mail, Anwendungen und virtuelle Server nach Ihrem betrieblichen Bedarf."
+    url: /de/dienstleistungen/hosting-und-cloud/
+    icon: 'M5 17a4 4 0 0 1-1-8 6 6 0 0 1 11-3 5 5 0 0 1 3 11z M8 20h8'
+  - tone: security
+    kicker: "Betriebskontinuität"
+    title: "Datensicherung und Wiederherstellung"
+    description: "Schützen Sie Informationen und bereiten Sie die Wiederherstellung nach Störungen vor."
+    url: /de/dienstleistungen/backup-und-betriebskontinuitaet/
+    icon: 'M12 3 21 7v5c0 5-4 8-9 10-5-2-9-5-9-10V7z M8 12l3 3 5-6'
+  - tone: automation
+    kicker: "Produktivität"
+    title: "Prozessautomatisierung"
+    description: "Reduzieren Sie wiederkehrende Aufgaben und verbessern Sie die Konsistenz Ihrer Abläufe."
+    url: /de/dienstleistungen/prozessautomatisierung/
+    icon: 'M3 3h6v6H3z M15 15h6v6h-6z M9 6h6a3 3 0 0 1 3 3v6 M6 9v6a3 3 0 0 0 3 3h6'
+  - tone: ai
+    kicker: "Softwareengineering"
+    title: "Mit KI entwickelte Software"
+    description: "Lassen Sie KI-entwickelte Anwendungen bewerten, wiederherstellen und für den professionellen Einsatz vorbereiten."
+    url: /de/dienstleistungen/engineering-ki-loesungen/
+    icon: 'M9 3v3 M15 3v3 M9 18v3 M15 18v3 M3 9h3 M3 15h3 M18 9h3 M18 15h3 M6 6h12v12H6z M9 9h6v6H9z'

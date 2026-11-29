@@ -19,6 +19,4 @@ process: ["We assess the project and production requirements.","We define adjust
 faq: [{"q":"Can any AI-built app be deployed?","a":"Not necessarily. Exportability, licences, architecture, code and dependencies need assessment."},{"q":"Do you guarantee no failures after launch?","a":"No. Tests, acceptance criteria and responsibilities are defined according to the project."},{"q":"Do you need passwords in the form?","a":"No. Access and secrets will be handled later through appropriate channels."}]
 related: ["/servicos/revisao-arquitetura-software-ia","/servicos/consultoria-docker","/servicos/hospedagem-de-sistemas"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

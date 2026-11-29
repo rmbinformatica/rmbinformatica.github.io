@@ -19,6 +19,4 @@ process: ["We define objectives, authorised access and assessment limits.","We a
 faq: [{"q":"Is this a full penetration test or certification?","a":"No. Code and security assessment has defined scope and does not imply certification or a full penetration test."},{"q":"Must I provide the entire repository?","a":"It depends on objectives. We define minimum necessary access and confidentiality conditions."},{"q":"Can you document AI-built software?","a":"We can assess documentation based on code and verified behaviour."}]
 related: ["/servicos/revisao-arquitetura-software-ia","/servicos/recuperacao-projetos-vibe-coding","/servicos/documentacao-de-ti"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

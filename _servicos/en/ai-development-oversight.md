@@ -19,6 +19,4 @@ process: ["We identify your profile, tools, objectives and project risks.","We a
 faq: [{"q":"Do you replace the development team?","a":"Not necessarily. Guidance and oversight have contractually defined responsibilities and limits."},{"q":"Can an agent deploy directly to production?","a":"We recommend human approval, access controls and validation criteria before impactful changes."},{"q":"Can mentoring be individual?","a":"We can assess individual or team sessions based on objectives, scope and availability."}]
 related: ["/servicos/revisao-arquitetura-software-ia","/servicos/auditoria-de-codigo-ia","/servicos/treinamento-de-ti"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

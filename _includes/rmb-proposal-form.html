@@ -29,7 +29,7 @@
 {% if processor.enabled %}
 <label class="rmb-form-consent"><input type="checkbox" name="privacy_ack" value="1" required> {{ form_ui.privacy_ack[form_locale] | escape }}</label>
 <div hidden aria-hidden="true"><input type="text" name="website_hp" tabindex="-1" autocomplete="off"></div>
-<div class="cf-turnstile" data-sitekey="{{ processor.site_key | escape }}" data-action="form_submit" data-language="{{ processor_lang | escape }}" data-theme="auto" data-size="flexible"></div>
+<div id="proposal-turnstile" class="cf-turnstile" data-sitekey="{{ processor.site_key | escape }}" data-action="form_submit" data-language="{{ processor_lang | escape }}" data-theme="auto" data-size="flexible"></div>
 {% endif %}
 <button class="rmb-button" type="submit"{% unless processor.enabled %} disabled{% endunless %}>{{ form_ui.send[form_locale] | escape }}</button>
 <p id="proposal-status" data-rmb-form-status role="status" aria-live="polite" aria-atomic="true"></p>

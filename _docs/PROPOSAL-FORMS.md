@@ -10,3 +10,6 @@ Frontend em homologação, botão desabilitado e evento cancelado; sem endpoint,
 
 ## Integração homologada — redesign-v2
 O backend RMB Form Processor foi homologado pelo responsável. O contrato efetivo usa POST FormData, nome, email, celular, empresa, mensagem, lang, form_id, page_id, service_ids, source_path e answer_*; campos extras dinâmicos. O endpoint, Site Key pública e interruptor enabled estão em _data/form_processor.yml. O aviso localizado e sua ciência são apresentados no frontend; revisar a política de privacidade completa antes da publicação. Não há alteração na produção nesta etapa.
+
+## Contato geral
+As seis páginas de contato reutilizam rmb-contact-form.html, proposal_ui.yml e form_processor.yml. Enviam form_id=contact, lang, source_path, nome, email, celular, empresa, mensagem e privacy_ack. Nome, email, telefone e mensagem são obrigatórios no navegador; empresa opcional. Mantidos os endereços das páginas e o canal de e-mail. O contato em português utiliza o novo layout e preserva o mapa existente. Os testes de build verificam os seis formulários; homologação real ainda necessária.

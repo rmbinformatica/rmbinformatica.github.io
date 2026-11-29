@@ -31,3 +31,28 @@ pages.each do |p|
   end
 end
 puts "Proposal schemas and #{pages.size} rendered forms validated"
+
+contacts = {
+  'contato.html'=>'pt', 'en/contact/index.html'=>'en', 'es/contacto/index.html'=>'es',
+  'it/contatti/index.html'=>'it', 'fr/contact/index.html'=>'fr', 'de/kontakt/index.html'=>'de'
+}
+contacts.each do |route, lang|
+  html = File.read(File.join(root, route))
+  form = html[/<form\b[^>]*\bdata-contact-form\b[^>]*>.*?<\/form>/m]
+  raise "Missing contact form #{route}" unless form
+  %w[nome email celular mensagem].each do |field|
+    raise "Missing required #{field} in #{route}" unless form.match?(/<(?:input|textarea)[^>]+name="#{field}"[^>]+required/)
+  end
+  raise "Wrong contact language #{route}" unless form.include?(%Q(name="lang" value="#{lang}"))
+  raise "Wrong form id #{route}" unless form.include?('name="form_id" value="contact"')
+  if processor['enabled']
+    raise "Missing contact endpoint #{route}" unless form.include?(%Q(action="#{processor['endpoint']}")) && form.include?('data-rmb-form') && form.include?('method="post"')
+    raise "Missing contact CAPTCHA #{route}" unless form.include?(%Q(data-sitekey="#{processor['site_key']}")) && form.include?('data-action="form_submit"')
+    %w[website_hp privacy_ack].each { |field| raise "Missing #{field} in #{route}" unless form.include?(%Q(name="#{field}")) }
+    raise "Disabled contact submit #{route}" if form.match?(/<button[^>]+type="submit"[^>]+disabled/)
+    raise "Missing shared JS #{route}" unless html.include?('/assets/js/form-processor.js')
+  else
+    raise "Unexpected active contact #{route}" unless form.match?(/<button[^>]+type="submit"[^>]+disabled/)
+  end
+end
+puts "All six contact forms validated"

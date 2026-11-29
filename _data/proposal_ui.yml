@@ -134,5 +134,21 @@
     "it": "Ho letto l’informativa sul trattamento dei dati della mia richiesta.",
     "fr": "J’ai lu la notice relative au traitement des données de ma demande.",
     "de": "Ich habe den Hinweis zur Verarbeitung meiner Anfragedaten gelesen."
+  },
+  "contact_title": {
+    "pt-BR": "Envie sua mensagem",
+    "en": "Send us a message",
+    "es": "Envíanos un mensaje",
+    "it": "Inviaci un messaggio",
+    "fr": "Envoyez-nous un message",
+    "de": "Senden Sie uns eine Nachricht"
+  },
+  "contact_message": {
+    "pt-BR": "Sua mensagem",
+    "en": "Your message",
+    "es": "Tu mensaje",
+    "it": "Il tuo messaggio",
+    "fr": "Votre message",
+    "de": "Ihre Nachricht"
   }
 }

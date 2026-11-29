@@ -43,6 +43,27 @@ layout: rmb-v2
 {% assign documents = site.pages | concat: site.servicos %}
 <section class="rmb-section"><div class="rmb-container"><h2>Servicios relacionados</h2><div class="rmb-grid">{% for route in page.related %}{% assign spanish_route = site.data.rmb_es_routes[route] %}{% assign item = documents | where: "url", spanish_route | where: "lang", "es" | first %}{% if item %}<a class="rmb-card" href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>{% endif %}{% endfor %}</div></div></section>
 
+{% elsif page.lang == 'it' %}
+{% assign category = site.data.rmb_categories | where: "id", page.category_id | first %}
+{% assign category_page = site.pages | where: "layout", "rmb-category" | where: "category_id", page.category_id | where: "lang", page.lang | first %}
+<section class="rmb-hero"><div class="rmb-container">
+  <nav class="rmb-breadcrumb" aria-label="Percorso di navigazione"><a href="{{ '/preview-v2/it/' | relative_url }}">Home</a> / {% if category_page %}<a href="{{ category_page.url | relative_url }}">{{ category.labels[page.lang] | escape }}</a>{% else %}{{ category.labels[page.lang] | escape }}{% endif %}</nav>
+  <p class="rmb-eyebrow">{{ page.title | escape }}</p>
+  <h1>{{ page.headline | escape }}</h1><p>{{ page.intro | escape }}</p>
+  <a class="rmb-button" href="#proposal">Richiedi un preventivo</a>
+</div></section>
+<section class="rmb-section"><div class="rmb-container rmb-service-grid">
+ <article class="rmb-card"><h2>Quando possiamo aiutarti</h2><ul>{% for item in page.situations %}<li>{{ item | escape }}</li>{% endfor %}</ul></article>
+ <article class="rmb-card"><h2>Cosa possiamo offrirti</h2><ul>{% for item in page.scope %}<li>{{ item | escape }}</li>{% endfor %}</ul></article>
+</div></section>
+<section class="rmb-section"><div class="rmb-container"><h2>Come lavoriamo</h2><ol class="rmb-process">{% for item in page.process %}<li class="rmb-card">{{ item | escape }}</li>{% endfor %}</ol><p>Servizi a distanza in base alle esigenze della tua azienda. Definiamo costi, tempi e responsabilità nella proposta.</p></div></section>
+<section class="rmb-section"><div class="rmb-container"><h2>Domande frequenti</h2>{% for item in page.faq %}<details class="rmb-faq"><summary>{{ item.q | escape }}</summary><p>{{ item.a | escape }}</p></details>{% endfor %}</div></section>
+<section class="rmb-section"><div class="rmb-container rmb-cta"><h2>Parliamo delle tue esigenze</h2><p>Raccontaci come funziona il tuo ambiente e cosa vuoi risolvere.</p><a class="rmb-button" href="#proposal">Richiedi un preventivo</a></div></section>
+{% include rmb-proposal-form.html %}
+<div class="rmb-container"><p>Vuoi parlare direttamente delle tue esigenze? <a href="{{ '/it/contatti/' | relative_url }}">Contatta il nostro team</a>.</p></div>
+{% assign documents = site.pages | concat: site.servicos %}
+<section class="rmb-section"><div class="rmb-container"><h2>Servizi correlati</h2><div class="rmb-grid">{% for route in page.related %}{% assign italian_route = site.data.rmb_it_routes[route] %}{% assign item = documents | where: "url", italian_route | where: "lang", "it" | first %}{% if item %}<a class="rmb-card" href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>{% endif %}{% endfor %}</div></div></section>
+
 {% else %}
 {% assign category = site.data.rmb_categories | where: "id", page.category_id | first %}
 {% assign category_page = site.pages | where: "layout", "rmb-category" | where: "category_id", page.category_id | where: "lang", page.lang | first %}

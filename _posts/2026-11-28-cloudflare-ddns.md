@@ -14,6 +14,8 @@ Enquanto o endereço IP não mudar, tudo funciona normalmente. O problema é que
 
 Uma das formas de resolver esse problema é através do DNS dinâmico (DDNS, do inglês Dynamic DNS).
 
+![Arte do Cloudflare DDNS da RMB Informática](/assets/images/blog/cloudflare-ddns-arte-catalogo.png)
+
 ## O que é DNS dinâmico?
 
 Em vez de configurar o acesso ao servidor utilizando seu endereço IP, podemos utilizar um nome de domínio, por exemplo, `vpn.example.com`. Esse nome possui um registro DNS que aponta para o endereço IP público da conexão à internet.

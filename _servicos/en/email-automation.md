@@ -19,6 +19,4 @@ process: ["We understand message types and desired outcomes.","We define rules, 
 faq: [{"q":"Can you extract data from different message formats?","a":"It depends on message regularity and structure; we assess representative examples."},{"q":"Can the solution send data to another system?","a":"Integration can be assessed based on available formats and interfaces."},{"q":"Do I need to provide passwords in the form?","a":"No. Access and permissions are handled later through appropriate channels."},{"q":"Can receiving a message trigger a process?","a":"Yes, subject to available interfaces and authorised rules."},{"q":"Can you extract only certain attachments?","a":"We assess filters, formats, limits and safe file handling before defining automation."}]
 related: ["/servicos/migracao-de-emails","/servicos/software-sob-medida","/servicos/bots-e-notificacoes"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

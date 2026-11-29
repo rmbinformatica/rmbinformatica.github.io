@@ -19,6 +19,4 @@ process: ["We identify versions, architecture, access and environment conditions
 faq: [{"q":"Do you manage third-party servers?","a":"We can assess environments under the client's responsibility when access is authorised."},{"q":"Are licences included?","a":"Licence and infrastructure costs are specified separately."},{"q":"Can agencies contract this service?","a":"Yes, with agreed scope and responsibilities."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/consultoria-cloudflare"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

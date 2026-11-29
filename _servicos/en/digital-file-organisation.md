@@ -19,6 +19,4 @@ process: ["We identify sources, volume and retention rules.","We define comparis
 faq: [{"q":"Are files with the same name necessarily identical?","a":"No. Comparison may consider size, content and other attributes."},{"q":"Do you automatically delete files?","a":"Not without agreed criteria, authorisation and recovery measures."},{"q":"Can you analyse large collections?","a":"We assess volume, storage, access and capacity before proposal."}]
 related: ["/servicos/backup-corporativo","/servicos/engenharia-de-dados-etl","/servicos/nextcloud-empresarial"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

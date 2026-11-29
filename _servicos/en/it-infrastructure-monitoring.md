@@ -19,6 +19,4 @@ process: ["We identify assets, critical services and indicators.","We define cov
 faq: [{"q":"Does monitoring mean 24-hour human support?","a":"Not automatically. Hours, escalation and response are defined in the contract."},{"q":"Are updates automatic?","a":"Policy depends on criticality, compatibility and approved maintenance windows."},{"q":"Can I host my own RMM platform?","a":"We can assess deployment based on compatibility, security and maintenance."},{"q":"Can third-party hosted services be monitored?","a":"Yes, with authorised and technically accessible monitoring endpoints."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

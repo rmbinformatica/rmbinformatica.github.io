@@ -19,6 +19,4 @@ process: ["We identify the institution, system and payment workflow.","We define
 faq: [{"q":"Are you a payment institution?","a":"No. We provide technical development and integration with authorised institutions and providers."},{"q":"Does generating a QR code confirm payment?","a":"No. Confirmation depends on reliable provider information and the contracted integration."},{"q":"Do all banks offer the same features?","a":"No. Interfaces, requirements, limits and terms vary by institution."},{"q":"Do you integrate other banking APIs?","a":"We assess the institution, authorised interfaces, scope and applicable regulatory conditions."}]
 related: ["/servicos/integracao-de-sistemas-api","/servicos/integracao-bancaria-cnab","/servicos/software-sob-medida"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

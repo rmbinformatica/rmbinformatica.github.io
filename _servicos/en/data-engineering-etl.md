@@ -19,6 +19,4 @@ process: ["We identify sources, formats and frequency.","We define update rules 
 faq: [{"q":"Can only changed records be updated?","a":"It depends on identifiers and available source information."},{"q":"Can updates be scheduled?","a":"Yes, when the environment and interfaces support scheduled execution."},{"q":"Do you handle inconsistent records?","a":"We define validation and exception handling rules with the client."},{"q":"Can you work with public data?","a":"Yes, provided source, licence, purpose, access limits and privacy requirements are respected."}]
 related: ["/servicos/dba-remoto","/servicos/conversores-de-arquivos","/servicos/relatorios-personalizados"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

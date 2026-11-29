@@ -19,6 +19,4 @@ process: ["We map channels, teams and request types.","We define workflows, plat
 faq: [{"q":"Do I need to replace my current tool?","a":"Not necessarily; we assess whether it meets your requirements."},{"q":"Can you administer the service desk after deployment?","a":"Yes, according to contracted coverage and responsibilities."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

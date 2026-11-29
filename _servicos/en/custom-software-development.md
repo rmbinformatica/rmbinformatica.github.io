@@ -19,6 +19,4 @@ process: ["We understand the problem, users and objectives.","We define requirem
 faq: [{"q":"Do I need to define all requirements first?","a":"No. Initial discovery helps identify requirements and open questions."},{"q":"Can I start with a small version?","a":"Yes, we can assess an initial release with priority features and later expansion."},{"q":"Is post-delivery support included?","a":"Maintenance, support and evolution are defined in the proposal."},{"q":"Do you develop small, specialised tools?","a":"Yes, we can scope a standalone task, calculation or file transformation without requiring a complete system."}]
 related: ["/servicos/relatorios-personalizados","/servicos/automacao-de-infraestrutura","/servicos/hospedagem-de-sistemas"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

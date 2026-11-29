@@ -19,6 +19,4 @@ process: ["We identify applications and required resources.","We define the serv
 faq: [{"q":"What is the difference between managed and unmanaged VPS?","a":"Managed administration tasks are agreed in the contract. With unmanaged VPS, the customer administers the operating system."},{"q":"Are backups included?","a":"Backup and recovery coverage must be defined in the proposal."},{"q":"Can resources be expanded later?","a":"This depends on the infrastructure and contracted terms."},{"q":"Can I buy monitoring without VPS administration?","a":"Yes. We can assess monitoring of accessible services without taking responsibility for the operating system."}]
 related: ["/servicos/gerenciamento-de-servidores","/servicos/servidores-linux","/servicos/hospedagem-de-sistemas","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

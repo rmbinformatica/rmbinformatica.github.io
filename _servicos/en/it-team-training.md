@@ -19,6 +19,4 @@ process: ["We identify participants, technologies and objectives.","We define co
 faq: [{"q":"Can training be customised?","a":"Yes. Content is based on team profile and objectives."},{"q":"Can training be delivered remotely?","a":"Yes, when content and environment allow."},{"q":"Do you issue official vendor certifications?","a":"No official certification is presumed; participation records are defined in the proposal."}]
 related: ["/servicos/consultoria-de-ti-natal","/servicos/documentacao-de-ti","/servicos/implantacao-service-desk"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

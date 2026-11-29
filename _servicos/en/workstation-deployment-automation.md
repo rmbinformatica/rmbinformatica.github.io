@@ -19,6 +19,4 @@ process: ["We identify computer profiles and required software.","We define stan
 faq: [{"q":"Do I need Windows and application licences?","a":"Automation does not replace licensing; each software product's usage requirements must be met."},{"q":"Can different departments have different standards?","a":"Yes, we can assess separate installation and configuration profiles."},{"q":"Does automation delete computer data?","a":"It depends on the installation type. We define data preservation and backup procedures before potentially destructive interventions."}]
 related: ["/servicos/automacao-de-infraestrutura","/servicos/suporte-de-ti-para-empresas","/servicos/documentacao-de-ti"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

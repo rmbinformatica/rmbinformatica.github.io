@@ -19,6 +19,4 @@ process: ["We establish the domain, mailbox count, message volumes and access ne
 faq: [{"q":"Can I keep my email address?","a":"If you control the domain, we assess whether existing addresses can be retained."},{"q":"Can messages be transferred from another provider?","a":"Yes, migration can be contracted based on mailbox count, data volume and source provider conditions."},{"q":"Can I have my own mail server?","a":"Yes, after assessing infrastructure, deliverability, security and maintenance."},{"q":"How much does it cost?","a":"Request an updated proposal specifying mailbox count and capacity."},{"q":"Does monitoring confirm every message is delivered?","a":"No. Connectivity and availability checks do not guarantee deliverability; end-to-end send and receive tests require specific configuration."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/hospedagem-de-sistemas","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

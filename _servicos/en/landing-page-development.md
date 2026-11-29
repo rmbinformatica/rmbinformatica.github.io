@@ -19,6 +19,4 @@ process: ["We identify objectives, audience and necessary information.","We defi
 faq: [{"q":"Can each service have different questions?","a":"Yes. We can define specific forms and reusable components."},{"q":"Can the page be used in advertisements?","a":"Yes, provided content and configuration meet campaign and platform requirements."},{"q":"Can you integrate the form with my system?","a":"Feasibility depends on available interfaces and authorised data processing."}]
 related: ["/servicos/criacao-de-sites","/servicos/integracao-de-sistemas-api","/servicos/software-sob-medida"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

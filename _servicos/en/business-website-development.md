@@ -19,6 +19,4 @@ process: ["We define objectives, pages and required materials.","We develop the 
 faq: [{"q":"Do I need a domain and hosting?","a":"We can assess these separately or include them in the proposal."},{"q":"Does the site work on smartphones?","a":"Responsive design is a development requirement."},{"q":"Do you guarantee first place on Google?","a":"No. We apply technical SEO foundations, but ranking depends on many factors."},{"q":"Can you maintain a website built by another company?","a":"We assess technology, access and maintenance conditions before agreeing scope."}]
 related: ["/servicos/criacao-de-landing-pages","/servicos/hospedagem-de-sites","/servicos/assessoria-registro-de-dominios"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

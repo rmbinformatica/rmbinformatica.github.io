@@ -19,6 +19,4 @@ process: ["We identify users, applications, versions and licences.","We define a
 faq: [{"q":"Can I retain my existing domain?","a":"We assess integrity, version and requirements before deciding on maintenance or migration."},{"q":"Does remote access require licences?","a":"Licensing depends on the access model and users and is evaluated in the proposal."},{"q":"Can you configure folder permissions?","a":"Yes, using approved groups and access rules."}]
 related: ["/servicos/servidores-em-natal","/servicos/servidores-linux","/servicos/virtualizacao-de-servidores"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

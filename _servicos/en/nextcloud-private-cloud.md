@@ -19,6 +19,4 @@ process: ["We identify user count, data and necessary resources.","We define arc
 faq: [{"q":"Can I use my own server?","a":"Yes, provided capacity, connectivity and security requirements are met."},{"q":"Does synchronisation replace backup?","a":"No. Backups and recovery tests must be planned separately."},{"q":"Can I access files from a mobile device?","a":"Nextcloud offers mobile clients; we assess appropriate features and configuration."}]
 related: ["/servicos/solucoes-open-source","/servicos/backup-corporativo","/servicos/servidores-linux"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

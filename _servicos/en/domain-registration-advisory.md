@@ -19,6 +19,4 @@ process: ["We identify desired names, extensions and purpose.","We assess availa
 faq: [{"q":"Will the domain be owned by my company?","a":"Ownership is agreed with the client under registrar and extension rules."},{"q":"Can I register an international domain?","a":"Yes, when extension eligibility requirements are met."},{"q":"Do you guarantee name availability?","a":"No. Availability can change before registration, and registration does not replace trademark checks."},{"q":"Does registration include hosting?","a":"They are separate services, which can be combined in a proposal."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/hospedagem-email","/servicos/consultoria-cloudflare"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

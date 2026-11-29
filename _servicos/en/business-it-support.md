@@ -19,6 +19,4 @@ process: ["We identify equipment, users and recurring issues.","We define covera
 faq: [{"q":"Is support unlimited?","a":"Coverage and support terms are defined in the proposal."},{"q":"Can I request help with a single incident?","a":"We can assess one-off support based on the problem and availability."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-infraestrutura"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

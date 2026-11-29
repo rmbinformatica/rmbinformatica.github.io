@@ -19,6 +19,4 @@ process: ["We identify applications, services and infrastructure.","We define re
 faq: [{"q":"Do you support third-party environments?","a":"Yes, subject to assessment and authorised access."},{"q":"Is application development included?","a":"Development can be assessed separately; this service focuses on environment operation."},{"q":"Can any application be containerised?","a":"Not necessarily. Dependencies, architecture, licensing, persistence and operational requirements need assessment."},{"q":"Can you automate application releases?","a":"We assess the repository, infrastructure, testing and rollback requirements before defining the workflow."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

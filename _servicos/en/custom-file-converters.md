@@ -19,6 +19,4 @@ process: ["We analyse authorised samples and format specifications.","We define 
 faq: [{"q":"Do you work with CSV, XML and JSON?","a":"Yes, we can assess these and other formats according to specifications."},{"q":"Can many files be processed automatically?","a":"Automation and volume are considered when sizing the solution."},{"q":"Should I send real data in the form?","a":"No. Anonymised examples and specifications will be requested later through an appropriate channel."}]
 related: ["/servicos/integracao-de-sistemas-api","/servicos/software-sob-medida","/servicos/engenharia-de-dados-etl"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

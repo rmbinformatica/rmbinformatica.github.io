@@ -19,6 +19,4 @@ process: ["We align platforms, escalation workflows and access.","We agree on se
 faq: [{"q":"Can you work white label?","a":"We can assess contractual partnerships with defined responsibilities and confidentiality."},{"q":"Do you replace tier 1 support?","a":"Our focus is specialist escalation; the workflow is agreed with the client."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/monitoramento-de-infraestrutura"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

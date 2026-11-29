@@ -19,6 +19,4 @@ process: ["We identify architecture, versions, dependencies and code access.","W
 faq: [{"q":"Must I rewrite my system?","a":"Not necessarily. We evaluate compatibility, upgrades and adaptation alternatives."},{"q":"Can any x86 software be moved to ARM?","a":"No. Feasibility depends on code, libraries, dependencies and licences."},{"q":"Is retaining a legacy system always safe?","a":"No. We assess unsupported-version risks and isolation, upgrade or replacement measures."}]
 related: ["/servicos/consultoria-docker","/servicos/servidores-linux","/servicos/virtualizacao-de-servidores"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

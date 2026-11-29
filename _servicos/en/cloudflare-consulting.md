@@ -19,6 +19,4 @@ process: ["We review existing infrastructure, Cloudflare use and observed issues
 faq: [{"q":"Can you deploy Cloudflare if I don't have it yet?","a":"Yes. We assess the domain, hosting and existing services."},{"q":"Does Cloudflare help against DDoS attacks?","a":"It offers mitigation features; protection depends on architecture and configuration, without absolute guarantees."},{"q":"Do I need a paid plan?","a":"It depends on required features and limits; we assess options first."},{"q":"Does Cloudflare replace hosting?","a":"Not necessarily. Here it acts as a complementary layer in front of origin infrastructure."},{"q":"Do you guarantee a faster website?","a":"No. Results depend on application, configuration and infrastructure."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/gerenciamento-cpanel","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["We identify channels, team and estimated volume.","We define platform
 faq: [{"q":"Can it be installed on my own server?","a":"Yes, depending on platform and technical requirements."},{"q":"Can it integrate with my current website?","a":"We assess compatibility and available integration features."},{"q":"Does the solution include human customer service?","a":"Platform deployment does not include customer support operations unless separately contracted."}]
 related: ["/servicos/solucoes-open-source","/servicos/implantacao-service-desk","/servicos/criacao-de-sites"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["We map processes, applications and access requirements.","We define a
 faq: [{"q":"Do I need an n8n Cloud account?","a":"Not necessarily. We assess hosting and licensing options according to usage."},{"q":"Can any application be integrated?","a":"It depends on APIs, interfaces, permissions and service limits."},{"q":"Do you collect credentials in the form?","a":"No. Credentials must be handled later through secure channels."},{"q":"Can I contract managed n8n?","a":"We can assess intended use, licensing, capacity, security and service level; no standard package is presumed."},{"q":"Can I know when a scheduled workflow stops running?","a":"We can configure heartbeat signals and missing-signal alerts. This requires workflow instrumentation and does not prove all results are correct."}]
 related: ["/servicos/integracao-de-sistemas-api","/servicos/automacao-de-infraestrutura","/servicos/bots-e-notificacoes","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

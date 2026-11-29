@@ -19,6 +19,4 @@ process: ["We identify your website technology, domain, data volume and support 
 faq: [{"q":"Do I need to transfer my domain?","a":"Not necessarily. We assess DNS records and whether the current registrar can be retained."},{"q":"Is HTTPS included?","a":"Certificate configuration is available; inclusion and renewal depend on the agreed plan or scope."},{"q":"Do you work with agencies?","a":"Yes, we can assess hosting and technical support for agency clients."},{"q":"Can I monitor my website availability?","a":"Yes, automated checks and alerts can be included in the proposal."}]
 related: ["/servicos/hospedagem-email","/servicos/hospedagem-de-sistemas","/servicos/consultoria-cloudflare","/servicos/assessoria-registro-de-dominios","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

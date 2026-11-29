@@ -19,6 +19,4 @@ process: ["We identify hardware, systems and dependencies.","We define the archi
 faq: [{"q":"Can I reuse existing servers?","a":"It depends on hardware capacity, compatibility and condition."},{"q":"Does migration require downtime?","a":"The maintenance window depends on architecture and system requirements."},{"q":"Can SDN be deployed in a virtualised environment?","a":"We assess platform compatibility, topology and requirements before accepting deployment."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

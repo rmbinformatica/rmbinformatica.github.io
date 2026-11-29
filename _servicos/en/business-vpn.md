@@ -19,6 +19,4 @@ process: ["We identify users, locations and resources requiring access.","We def
 faq: [{"q":"Can a VPN access every internal system?","a":"Only resources permitted by the defined routes and permissions."},{"q":"Do I need a static IP address?","a":"It depends on architecture, providers and connectivity; we assess alternatives."},{"q":"Can I connect branches and individual users?","a":"Yes, both scenarios can be assessed."}]
 related: ["/servicos/firewall-corporativo","/servicos/gerenciamento-de-redes","/servicos/redundancia-de-internet-natal","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["We identify technology, volume, workload and criticality.","We agree 
 faq: [{"q":"Can you work on production databases?","a":"Yes, after risk assessment, authorisation and change planning."},{"q":"Do you support every database technology?","a":"Compatibility and scope are assessed before contracting."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

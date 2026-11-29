@@ -19,6 +19,4 @@ process: ["We identify objectives, project stage and authorised access.","We ass
 faq: [{"q":"Do you review vibe coding projects?","a":"Yes, subject to assessment of code, documentation, permissions and available scope."},{"q":"Does review guarantee there are no vulnerabilities?","a":"No. Review has defined limits; specialist security testing may require separate scope."},{"q":"Must the project be rewritten?","a":"Not necessarily. Recommendations depend on identified issues."}]
 related: ["/servicos/preparacao-aplicacoes-ia-producao","/servicos/software-sob-medida","/servicos/documentacao-de-ti"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

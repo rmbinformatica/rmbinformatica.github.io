@@ -19,6 +19,4 @@ process: ["We identify audience, content and access needs.","We define informati
 faq: [{"q":"Can the portal be private?","a":"Yes, according to authentication and authorisation requirements."},{"q":"Can existing documentation be reused?","a":"We assess formats and import or reorganisation options."},{"q":"Is content creation included?","a":"Content production and review are scoped separately."},{"q":"Can I start with a simple knowledge base?","a":"Yes, we can assess an initial structure and expand it as content grows."}]
 related: ["/servicos/documentacao-de-ti","/servicos/criacao-de-sites","/servicos/implantacao-service-desk"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

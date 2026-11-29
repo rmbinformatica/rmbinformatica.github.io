@@ -19,6 +19,4 @@ process: ["We identify locations, equipment and authorised access.","We define c
 faq: [{"q":"Do you support multiple branches?","a":"Yes, subject to connectivity, equipment and remote access assessment."},{"q":"Is physical installation included?","a":"Remote administration is the focus; on-site work is assessed separately."}]
 related: ["/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-infraestrutura"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

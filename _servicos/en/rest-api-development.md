@@ -19,6 +19,4 @@ process: ["We identify systems, operations and access rules.","We define integra
 faq: [{"q":"Can you create an API for my existing system?","a":"It depends on available interfaces, architecture and authorised access."},{"q":"Do you document endpoints?","a":"Interface documentation is part of the agreed scope."},{"q":"Can the API be accessed over the internet?","a":"Where needed, we assess access controls, transport and appropriate exposure."},{"q":"Do you integrate third-party APIs?","a":"Feasibility depends on documentation, permissions, usage limits and availability."},{"q":"Can you create a legacy-system API?","a":"It depends on interfaces, code, documentation, usage rights and integration risks."}]
 related: ["/servicos/software-sob-medida","/servicos/conversores-de-arquivos","/servicos/bots-e-notificacoes"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

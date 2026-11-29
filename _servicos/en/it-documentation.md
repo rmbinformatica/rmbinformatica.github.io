@@ -19,6 +19,4 @@ process: ["We identify audience, purpose and existing documentation.","We define
 faq: [{"q":"Can you document an existing system?","a":"Yes, subject to authorised access, information availability and discovery scope."},{"q":"Can we reuse existing documents?","a":"Yes. We assess existing materials and identify gaps and update opportunities."},{"q":"Does documentation include passwords?","a":"Credentials should not be included in ordinary documents; access references must follow secure practices."}]
 related: ["/servicos/consultoria-de-ti-natal","/servicos/implantacao-service-desk","/servicos/gerenciamento-de-servidores"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

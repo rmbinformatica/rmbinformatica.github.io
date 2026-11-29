@@ -19,6 +19,4 @@ process: ["We identify data, volume, criticality and loss tolerance.","We define
 faq: [{"q":"Is file synchronisation sufficient as backup?","a":"Not necessarily. Deletions and changes can propagate; we assess history, retention and independent recovery."},{"q":"Can I keep a copy off-site?","a":"Yes, subject to security, connectivity, storage and data protection requirements."},{"q":"How do I know backups work?","a":"Successful execution matters, but restoration tests are needed to verify recovery."},{"q":"Does the service guarantee recovery from every incident?","a":"No. Recovery limits depend on strategy, infrastructure and agreed tests."},{"q":"Do snapshots replace independent backups?","a":"No. Snapshots can support short-term recovery but depend on the infrastructure and do not replace independent copies."}]
 related: ["/servicos/gerenciamento-de-servidores","/servicos/virtualizacao-de-servidores","/servicos/dba-remoto"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

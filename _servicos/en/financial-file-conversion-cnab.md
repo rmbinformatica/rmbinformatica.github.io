@@ -19,6 +19,4 @@ process: ["We identify the institution, layout and destination system.","We defi
 faq: [{"q":"Do you support CNAB 240 and 400?","a":"We can assess both layouts based on documentation, institution and intended use."},{"q":"Does the reader execute bank transactions?","a":"Reading and generating files does not itself execute transactions. Additional workflows require specific authorisation, certification and scope."},{"q":"Should I send banking files through the form?","a":"No. Documentation and anonymised samples should be handled later through appropriate channels."},{"q":"Can you generate CNAB remittance files?","a":"We assess layout, rules and institutional certification requirements before implementation."}]
 related: ["/servicos/conversores-de-arquivos","/servicos/conciliacao-bancaria","/servicos/integracao-pix-e-apis-bancarias"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["We identify project status and priority objectives.","We assess acces
 faq: [{"q":"Can every project be rescued?","a":"Not necessarily. Feasibility depends on available code, dependencies, data and technical conditions."},{"q":"Will migration preserve all original platform features?","a":"It depends on exportability, licences and platform-specific services."},{"q":"Do you guarantee performance improvements?","a":"Results must be measured under representative conditions; targets are defined after diagnosis."}]
 related: ["/servicos/auditoria-de-codigo-ia","/servicos/preparacao-aplicacoes-ia-producao","/servicos/modernizacao-de-sistemas-legados"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

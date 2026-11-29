@@ -19,6 +19,4 @@ process: ["We identify queries, technology and symptoms.","We analyse behaviour 
 faq: [{"q":"Do indexes always improve performance?","a":"No. Indexes can benefit reads while increasing write and storage costs."},{"q":"Do you guarantee a percentage improvement?","a":"Not without assessment. Results depend on queries, data and infrastructure."},{"q":"Can you work in production?","a":"Production changes require authorisation, planning and risk assessment."},{"q":"Do you support MySQL and MariaDB?","a":"Yes, we assess versions, metrics and representative workload before proposing adjustments."}]
 related: ["/servicos/dba-remoto","/servicos/engenharia-de-dados-etl","/servicos/relatorios-personalizados"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

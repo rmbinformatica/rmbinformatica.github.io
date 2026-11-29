@@ -19,6 +19,4 @@ process: ["We identify sources, users and decisions supported by the report.","W
 faq: [{"q":"Can you report on an existing system?","a":"It depends on authorised access and formats or interfaces made available by the system."},{"q":"Can report generation be automated?","a":"We can assess scheduling, distribution and execution according to the environment."},{"q":"Can reports be exported?","a":"Output formats such as spreadsheets or documents are defined according to need."}]
 related: ["/servicos/software-sob-medida","/servicos/dba-remoto","/servicos/automacao-de-emails"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

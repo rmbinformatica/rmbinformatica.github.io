@@ -19,6 +19,4 @@ process: ["We identify the process, requirements and available environment.","We
 faq: [{"q":"Is open-source software always free of charge?","a":"Not necessarily. Licences, support, infrastructure and maintenance may involve costs."},{"q":"Must I host software on company premises?","a":"No. We assess on-premises, contracted servers or cloud infrastructure according to requirements."},{"q":"Do you guarantee compatibility with every project?","a":"Feasibility is assessed before contracting, considering maintenance, documentation and dependencies."},{"q":"Can I have my own remote support platform?","a":"Yes, subject to platform, infrastructure, security and licensing assessment."},{"q":"Can you deploy booking or scheduling systems?","a":"We assess alternatives and operational requirements before confirming the solution and delivery capacity."}]
 related: ["/servicos/nextcloud-empresarial","/servicos/servidores-linux","/servicos/consultoria-docker"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

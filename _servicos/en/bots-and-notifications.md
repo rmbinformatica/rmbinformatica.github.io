@@ -19,6 +19,4 @@ process: ["We identify event sources and expected outcomes.","We define rules, r
 faq: [{"q":"Can my existing system be integrated?","a":"It depends on events, APIs and interfaces available; we assess before contracting."},{"q":"Can alerts be sent to groups?","a":"Yes, when the bot has appropriate permissions and delivery is authorised."},{"q":"Can bots receive confidential information?","a":"Channel security and necessity must be assessed; we recommend limiting content to what is needed."},{"q":"Do you develop interactive bots as well as alerts?","a":"Yes, we assess commands, workflows, integrations and access controls."},{"q":"Can notifications from different systems be centralised?","a":"We can assess integration based on available events and interfaces."}]
 related: ["/servicos/automacao-de-emails","/servicos/automacao-de-infraestrutura","/servicos/software-sob-medida","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

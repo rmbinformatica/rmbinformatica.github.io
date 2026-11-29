@@ -19,6 +19,4 @@ process: ["We assess formats and anonymised examples.","We define transformation
 faq: [{"q":"Can you convert any statement to OFX?","a":"Feasibility depends on the structure and quality of available data."},{"q":"Does conversion automatically reconcile transactions?","a":"Not necessarily. Reconciliation is a separate process that depends on destination system rules."},{"q":"Do I need to share banking passwords?","a":"Not for file conversion. Do not send credentials through the form."},{"q":"Can you automate bank reconciliation?","a":"We assess sources, identifiers, matching rules and review controls before defining the project."}]
 related: ["/servicos/conversores-de-arquivos","/servicos/integracao-bancaria-cnab","/servicos/relatorios-personalizados"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

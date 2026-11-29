@@ -19,6 +19,4 @@ process: ["We identify areas, devices and usage patterns.","We evaluate infrastr
 faq: [{"q":"Do more access points always improve Wi-Fi?","a":"No. Placement, interference, channels and capacity must be considered."},{"q":"Can existing equipment be reused?","a":"We assess compatibility and capacity before recommending replacement."},{"q":"Do you support guest networks?","a":"Yes, including access requirements and separation from internal networks."},{"q":"Can you create a guest login page?","a":"Yes, subject to equipment, authentication, terms and data minimisation."}]
 related: ["/servicos/redes-corporativas-natal","/servicos/cabeamento-estruturado-natal"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

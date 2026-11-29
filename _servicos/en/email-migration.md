@@ -19,6 +19,4 @@ process: ["We identify providers, mailbox counts and approximate data volumes.",
 faq: [{"q":"Can I keep my email addresses?","a":"Often yes, subject to control of the domain and destination compatibility."},{"q":"Do you migrate calendars and contacts?","a":"These depend on providers and must be explicitly assessed and contracted."},{"q":"Will I stop receiving messages?","a":"We plan to reduce disruption, but impacts depend on providers and transition conditions."},{"q":"Can very large mailboxes be migrated?","a":"Feasibility depends on volume, provider limits and required time."},{"q":"Do you convert message files between formats?","a":"We assess formats, volume, structure and compatibility before confirming feasibility."}]
 related: ["/servicos/hospedagem-email","/servicos/assessoria-registro-de-dominios","/servicos/automacao-de-emails"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

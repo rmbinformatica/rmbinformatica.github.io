@@ -19,6 +19,4 @@ process: ["We identify affected systems, code and integrations.","We define chan
 faq: [{"q":"Will existing numeric CNPJs stop working?","a":"Adaptation must preserve compatibility with existing identifiers."},{"q":"Is changing the input mask enough?","a":"Not necessarily. Storage, validation, queries and integrations may also need review."},{"q":"Do you guarantee adaptation of third-party systems?","a":"Feasibility depends on code, documentation and available interfaces."}]
 related: ["/servicos/software-sob-medida","/servicos/dba-remoto","/servicos/integracao-de-sistemas-api"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["We identify topology, connections, services and access needs.","We de
 faq: [{"q":"Do I need to replace my router?","a":"Not necessarily. We assess existing compatibility, capacity and architecture."},{"q":"Does a firewall stop every attack?","a":"No. It forms part of a protection strategy; security also depends on other measures and maintenance."},{"q":"Can the firewall be managed remotely?","a":"Yes, with secure, authorised administrative access."}]
 related: ["/servicos/vpn-empresarial","/servicos/redundancia-de-internet-natal","/servicos/gerenciamento-de-redes"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

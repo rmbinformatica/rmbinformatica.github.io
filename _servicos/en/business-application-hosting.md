@@ -19,6 +19,4 @@ process: ["We review vendor or developer requirements, dependencies and usage.",
 faq: [{"q":"Can any ERP be hosted?","a":"Compatibility depends on architecture, licensing and technical requirements, assessed before proposal."},{"q":"Is application support included?","a":"Software and infrastructure responsibilities are defined in scope; ERP support may depend on its vendor."},{"q":"How is hosting sized?","a":"We consider technical requirements, data, users and workload."},{"q":"Does monitoring check every application function?","a":"Not necessarily. Availability checks cover defined endpoints; broader functional testing requires separate assessment."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/gerenciamento-cpanel","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

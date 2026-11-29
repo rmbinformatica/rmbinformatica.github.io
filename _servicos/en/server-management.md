@@ -19,6 +19,4 @@ process: ["We identify systems, functions and authorised access.","We define cov
 faq: [{"q":"Can you administer servers hosted by another provider?","a":"Yes, subject to authorised access and technical compatibility."},{"q":"Are licences and hosting included?","a":"These are specified separately in the proposal."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

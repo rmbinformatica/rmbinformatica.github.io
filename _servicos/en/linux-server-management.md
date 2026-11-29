@@ -19,6 +19,4 @@ process: ["We identify the distribution, application and dependencies.","We defi
 faq: [{"q":"Do you support cloud servers?","a":"Yes, subject to technical assessment and authorised access."},{"q":"Must I upgrade a legacy application alongside the operating system?","a":"It depends on compatibility; we assess alternatives before changes."},{"q":"Do you support every Linux distribution?","a":"We assess the distribution, version and requirements before agreeing scope."}]
 related: ["/servicos/servidores-em-natal","/servicos/windows-server","/servicos/virtualizacao-de-servidores"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Wir erfassen Technologie, Volumen, Last und Kritikalität.","Wir defi
 faq: [{"q":"Arbeiten Sie in Produktivumgebungen?","a":"Ja, mit Genehmigung, Risikobewertung und geplanten Änderungen."},{"q":"Unterstützen Sie jede Technologie?","a":"Wir prüfen die Plattform und legen die passende Lösung fest."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

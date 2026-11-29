@@ -19,6 +19,4 @@ process: ["Wir erfassen Nutzer, Ziele und Rahmenbedingungen.","Wir schlagen Leis
 faq: [{"q":"Können Sie bestehende Systeme verbessern?","a":"Wir bewerten Quellcode, Abhängigkeiten und Anforderungen."},{"q":"Ist die Wartung enthalten?","a":"Die anschließende Betreuung können wir im Angebot festlegen."}]
 related: ["/servicos/relatorios-personalizados","/servicos/automacao-de-infraestrutura","/servicos/hospedagem-de-sistemas"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

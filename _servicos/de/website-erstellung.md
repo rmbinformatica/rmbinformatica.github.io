@@ -19,6 +19,4 @@ process: ["Wir erfassen Zielgruppe, Ziele und vorhandene Materialien.","Wir defi
 faq: [{"q":"Sind Hosting und Domain enthalten?","a":"Wir können diese Leistungen im Angebot kombinieren."},{"q":"Garantieren Sie Suchmaschinenplatzierungen?","a":"Wir wenden technische Best Practices an; Platzierungen hängen von vielen Faktoren ab."}]
 related: ["/servicos/criacao-de-landing-pages","/servicos/hospedagem-de-sites","/servicos/assessoria-registro-de-dominios"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Wir prüfen autorisierte Beispieldateien.","Wir definieren Zuordnunge
 faq: [{"q":"Können Sie proprietäre Formate konvertieren?","a":"Wir prüfen Dokumentation, Zugänge und Kompatibilität."},{"q":"Können Sie Dateien stapelweise verarbeiten?","a":"Ja, wir konzipieren die Automatisierung nach Datenvolumen und Umgebung."}]
 related: ["/servicos/integracao-de-sistemas-api","/servicos/software-sob-medida","/servicos/engenharia-de-dados-etl"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

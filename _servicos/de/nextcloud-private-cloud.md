@@ -19,6 +19,4 @@ process: ["Wir erfassen Nutzer, Volumen und Arbeitsabläufe.","Wir definieren In
 faq: [{"q":"Kann ich meinen eigenen Server verwenden?","a":"Ja, wir prüfen Kapazität und Anforderungen."},{"q":"Ersetzt Synchronisierung ein Backup?","a":"Nicht unbedingt; wir empfehlen eine unabhängige Wiederherstellungsstrategie."}]
 related: ["/servicos/solucoes-open-source","/servicos/backup-corporativo","/servicos/servidores-linux"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

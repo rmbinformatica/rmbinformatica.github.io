@@ -19,6 +19,4 @@ process: ["Wir prüfen Infrastruktur und Symptome.","Wir wählen passende Konfig
 faq: [{"q":"Richten Sie Cloudflare von Grund auf ein?","a":"Ja, wir berücksichtigen Domain, Hosting und bestehende Dienste."},{"q":"Hilft Cloudflare gegen DDoS?","a":"Cloudflare bietet Abwehrfunktionen, deren Wirksamkeit von Architektur und Konfiguration abhängt."},{"q":"Brauche ich einen kostenpflichtigen Tarif?","a":"Wir vergleichen Funktionen und Grenzen entsprechend Ihrem Bedarf."},{"q":"Ersetzt Cloudflare das Hosting?","a":"In der Regel ergänzt es den Ursprungsserver."},{"q":"Wird die Website schneller?","a":"Wir identifizieren Optimierungsmöglichkeiten und messen Ergebnisse abhängig von Anwendung und Umgebung."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/gerenciamento-cpanel","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

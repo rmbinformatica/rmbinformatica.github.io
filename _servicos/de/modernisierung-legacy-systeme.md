@@ -19,6 +19,4 @@ process: ["Wir identifizieren Abhängigkeiten und kritische Funktionen.","Wir sc
 faq: [{"q":"Muss alles neu geschrieben werden?","a":"Nicht immer: Wir bewerten Weiterentwicklung und schrittweisen Ersatz."},{"q":"Können Sie ältere Versionen weiter betreiben?","a":"Wir prüfen Risiken, Isolation und Aktualisierungsalternativen."}]
 related: ["/servicos/consultoria-docker","/servicos/servidores-linux","/servicos/virtualizacao-de-servidores"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

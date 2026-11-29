@@ -19,6 +19,4 @@ process: ["Wir erfassen Domain, Nutzer, Volumen und Zugänge.","Wir schlagen Inf
 faq: [{"q":"Kann ich meine Adressen behalten?","a":"Wenn Sie die Domain kontrollieren, prüfen wir, wie sie erhalten bleiben können."},{"q":"Können Sie Nachrichten migrieren?","a":"Ja, abhängig von Postfächern, Volumen und bisherigem Anbieter."},{"q":"Kann ich einen eigenen Mailserver betreiben?","a":"Ja, wir bewerten Infrastruktur, Zustellbarkeit, Sicherheit und Wartung."},{"q":"Was kostet das?","a":"Fordern Sie ein Angebot mit Speicherbedarf und Anzahl der Postfächer an."},{"q":"Garantiert Monitoring die Zustellung?","a":"Es prüft Erreichbarkeit und Verfügbarkeit; vollständige Sende- und Empfangstests erfordern eine besondere Konfiguration."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/hospedagem-de-sistemas","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

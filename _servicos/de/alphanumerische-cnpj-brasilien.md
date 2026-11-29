@@ -19,6 +19,4 @@ process: ["Wir identifizieren betroffene Systeme.","Wir definieren Änderungen u
 faq: [{"q":"Ist die Leistung außerhalb Brasiliens relevant?","a":"Sie richtet sich an Unternehmen und Systeme, die brasilianische CNPJ-Kennungen verarbeiten."},{"q":"Ist Steuerberatung enthalten?","a":"Unsere Leistung konzentriert sich auf die technische Anpassung."}]
 related: ["/servicos/software-sob-medida","/servicos/dba-remoto","/servicos/integracao-de-sistemas-api"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

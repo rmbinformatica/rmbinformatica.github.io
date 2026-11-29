@@ -19,6 +19,4 @@ process: ["Wir erfassen Nachrichtentypen und gewünschte Ergebnisse.","Wir defin
 faq: [{"q":"Extrahieren Sie Daten aus unterschiedlichen Formaten?","a":"Wir bewerten Beispiele und Regelmäßigkeit der Nachrichten."},{"q":"Können Sie Daten an ein anderes System übertragen?","a":"Ja, wir prüfen Formate und Schnittstellen."},{"q":"Muss ich Passwörter im Formular senden?","a":"Nein, wir verwalten Zugänge über geeignete Kanäle."},{"q":"Kann eine Nachricht einen Prozess auslösen?","a":"Ja, entsprechend autorisierten Schnittstellen und Regeln."},{"q":"Können Sie nur bestimmte Anhänge extrahieren?","a":"Ja, wir definieren Filter und Maßnahmen zur sicheren Verarbeitung."}]
 related: ["/servicos/migracao-de-emails","/servicos/software-sob-medida","/servicos/bots-e-notificacoes"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

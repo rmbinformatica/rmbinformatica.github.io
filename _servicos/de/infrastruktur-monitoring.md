@@ -19,6 +19,4 @@ process: ["Wir erfassen Ressourcen, kritische Dienste und Kennzahlen.","Wir defi
 faq: [{"q":"Ist persönlicher Support rund um die Uhr enthalten?","a":"Prüfungen können automatisiert werden; Reaktionszeiten werden separat vereinbart."},{"q":"Sind Updates automatisch?","a":"Wir definieren Richtlinien nach Kritikalität, Kompatibilität und freigegebenen Zeitfenstern."},{"q":"Kann ich mein eigenes RMM hosten?","a":"Ja, wir bewerten Plattform und Sicherheit."},{"q":"Überwachen Sie Dienste anderer Anbieter?","a":"Ja, über autorisierte und erreichbare Prüfpunkte."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

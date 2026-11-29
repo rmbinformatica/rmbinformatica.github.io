@@ -19,6 +19,4 @@ process: ["Wir erfassen Systeme, Anwendungen und Nutzerprofile.","Wir definieren
 faq: [{"q":"Können Sie das Paket an mein Unternehmen anpassen?","a":"Ja, wir wählen Anwendungen und Konfigurationen nach Ihren Anforderungen aus."},{"q":"Sind Lizenzen enthalten?","a":"Die erforderlichen Lizenzen müssen verfügbar und zur Nutzung freigegeben sein."}]
 related: ["/servicos/automacao-de-infraestrutura","/servicos/suporte-de-ti-para-empresas","/servicos/documentacao-de-ti"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Wir erfassen Versionen, Architektur und Zugänge.","Wir vereinbaren A
 faq: [{"q":"Verwalten Sie Server bei Drittanbietern?","a":"Ja, mit Genehmigung und geeignetem Zugang."},{"q":"Sind Lizenzen enthalten?","a":"Lizenzen und Infrastruktur werden separat ausgewiesen."},{"q":"Arbeiten Sie mit Agenturen zusammen?","a":"Ja, wir vereinbaren Verantwortlichkeiten und Kooperationsbedingungen."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/consultoria-cloudflare"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Wir erfassen Quellen und Abgleichkriterien.","Wir definieren Regeln u
 faq: [{"q":"Ersetzt das Werkzeug die buchhalterische Prüfung?","a":"Es erleichtert die Verarbeitung und meldet Ausnahmen; buchhalterische Entscheidungen obliegen den Verantwortlichen."},{"q":"Können Sie Daten mehrerer Banken verarbeiten?","a":"Wir prüfen Formate und Unterschiede zwischen Anbietern."}]
 related: ["/servicos/conversores-de-arquivos","/servicos/integracao-bancaria-cnab","/servicos/relatorios-personalizados"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

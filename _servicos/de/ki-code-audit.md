@@ -19,6 +19,4 @@ process: ["Wir erfassen Ziele, Repository und Technologien.","Wir prüfen autori
 faq: [{"q":"Sind Codekorrekturen enthalten?","a":"Das Audit identifiziert Probleme; Korrekturen können wir separat anbieten."},{"q":"Garantieren Sie die Abwesenheit von Schwachstellen?","a":"Die Prüfung reduziert erkennbare Risiken, garantiert aber keine vollständige Fehlerfreiheit."}]
 related: ["/servicos/revisao-arquitetura-software-ia","/servicos/recuperacao-projetos-vibe-coding","/servicos/documentacao-de-ti"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Wir erfassen Ereignisse und Kanäle.","Wir definieren Regeln und Zug�
 faq: [{"q":"Können Sie Meldungen über Telegram versenden?","a":"Ja, wir bewerten Integration und Kanalberechtigungen."},{"q":"Können Sie doppelte Nachrichten vermeiden?","a":"Wir konzipieren Deduplizierungsregeln entsprechend den Ereignissen."}]
 related: ["/servicos/automacao-de-emails","/servicos/automacao-de-infraestrutura","/servicos/software-sob-medida","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

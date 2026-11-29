@@ -19,6 +19,4 @@ process: ["Wir erfassen Dokumente, Quellen und Ziele.","Wir definieren Formate u
 faq: [{"q":"Ist Steuerberatung enthalten?","a":"Die Leistung ist technischer Natur und nutzt von den steuerlich Verantwortlichen validierte Regeln."},{"q":"Ist sie für andere Länder anwendbar?","a":"Dieses Angebot betrifft Brasilien; andere Formate erfordern eine gesonderte Bewertung."}]
 related: ["/servicos/engenharia-de-dados-etl","/servicos/conversores-de-arquivos","/servicos/integracao-de-sistemas-api"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

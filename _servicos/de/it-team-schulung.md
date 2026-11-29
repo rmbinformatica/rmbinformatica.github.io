@@ -19,6 +19,4 @@ process: ["Wir erfassen Teilnehmende, Kenntnisse und Ziele.","Wir definieren Sch
 faq: [{"q":"Wird die Schulung individuell angepasst?","a":"Ja, wir passen Inhalte an Ziele und Kenntnisstand des Teams an."},{"q":"Ist eine offizielle Zertifizierung enthalten?","a":"Wir bieten keine Herstellerzertifizierungen an; das Schulungsprogramm wird im Angebot definiert."}]
 related: ["/servicos/consultoria-de-ti-natal","/servicos/documentacao-de-ti","/servicos/implantacao-service-desk"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

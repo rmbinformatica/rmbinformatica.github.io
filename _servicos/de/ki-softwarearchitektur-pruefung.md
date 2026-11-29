@@ -19,6 +19,4 @@ process: ["Wir erfassen Anforderungen und aktuelle Architektur.","Wir analysiere
 faq: [{"q":"Müssen alle Technologien ausgetauscht werden?","a":"Nicht unbedingt; wir priorisieren Änderungen nach Problemen und Zielen."},{"q":"Können Sie die Empfehlungen umsetzen?","a":"Wir können die Umsetzungsschritte separat bewerten."}]
 related: ["/servicos/preparacao-aplicacoes-ia-producao","/servicos/software-sob-medida","/servicos/documentacao-de-ti"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

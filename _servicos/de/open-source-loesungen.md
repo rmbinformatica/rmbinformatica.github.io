@@ -19,6 +19,4 @@ process: ["Wir erfassen Anforderungen und Ressourcen.","Wir bewerten Alternative
 faq: [{"q":"Bedeutet Open Source keine Kosten?","a":"Lizenzkosten können sinken, aber Infrastruktur, Wartung und Support bleiben erforderlich."},{"q":"Kann ich die Kontrolle über meine Daten behalten?","a":"Wir planen Speicherort, Zugriffe und Betrieb nach Ihren Anforderungen."}]
 related: ["/servicos/nextcloud-empresarial","/servicos/servidores-linux","/servicos/consultoria-docker"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

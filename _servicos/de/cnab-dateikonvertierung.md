@@ -19,6 +19,4 @@ process: ["Wir prüfen Spezifikationen und autorisierte Beispiele.","Wir definie
 faq: [{"q":"Ist CNAB ein internationaler Standard?","a":"Das Format wird in Brasilien verwendet; andere Formate bewerten wir anhand ihrer Spezifikationen."},{"q":"Können Sie Dateien mehrerer Banken anpassen?","a":"Ja, nach Prüfung der Varianten und Anforderungen jedes Instituts."}]
 related: ["/servicos/conversores-de-arquivos","/servicos/conciliacao-bancaria","/servicos/integracao-pix-e-apis-bancarias"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

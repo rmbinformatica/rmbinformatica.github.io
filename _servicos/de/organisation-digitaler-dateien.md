@@ -19,6 +19,4 @@ process: ["Wir prüfen Beispiele und Ziele.","Wir definieren Regeln und den Schu
 faq: [{"q":"Können Sie die Originaldateien erhalten?","a":"Wir konzipieren den Prozess so, dass sie entsprechend den Anforderungen geschützt bleiben."},{"q":"Können Sie Dateien anhand von Metadaten organisieren?","a":"Ja, sofern diese verfügbar und für die Klassifizierung geeignet sind."}]
 related: ["/servicos/backup-corporativo","/servicos/engenharia-de-dados-etl","/servicos/nextcloud-empresarial"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

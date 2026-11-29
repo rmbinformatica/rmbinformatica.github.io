@@ -19,6 +19,4 @@ process: ["Wir erfassen Anbieter, Vorgänge und Anforderungen.","Wir definieren 
 faq: [{"q":"Arbeiten Sie mit allen Banken?","a":"Wir prüfen die Dokumentation und verfügbaren Zugänge jedes Instituts."},{"q":"Funktioniert Pix in jedem Land?","a":"Pix ist ein brasilianisches System; andere Anbieter bewerten wir nach Land und verfügbaren Schnittstellen."}]
 related: ["/servicos/integracao-de-sistemas-api","/servicos/integracao-bancaria-cnab","/servicos/software-sob-medida"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

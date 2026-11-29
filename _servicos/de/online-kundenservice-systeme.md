@@ -19,6 +19,4 @@ process: ["Wir erfassen Kanäle, Teams und Anforderungen.","Wir definieren Lösu
 faq: [{"q":"Ist Personal zur Beantwortung von Anfragen enthalten?","a":"Die Leistung umfasst die technische Einrichtung; der Betrieb durch Mitarbeiter wird separat geregelt."},{"q":"Kann ich meine bestehende Website integrieren?","a":"Ja, wir prüfen Technologie und Integrationsmöglichkeiten."}]
 related: ["/servicos/solucoes-open-source","/servicos/implantacao-service-desk","/servicos/criacao-de-sites"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -7,6 +7,4 @@ category_id: "infra"
 translation_key: "category-infra"
 permalink: "/de/dienstleistungen/unternehmensinfrastruktur/"
 services: ["/de/dienstleistungen/wlan-planung-unternehmen/","/de/dienstleistungen/remote-netzwerkverwaltung/","/de/dienstleistungen/unternehmens-firewall/"]
-noindex: true
-sitemap: false
 ---

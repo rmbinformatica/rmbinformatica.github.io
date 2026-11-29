@@ -19,6 +19,4 @@ process: ["Wir erfassen Daten, Volumen, Kritikalität und tolerierbaren Datenver
 faq: [{"q":"Ist Dateisynchronisierung dasselbe wie ein Backup?","a":"Nicht unbedingt: Änderungen und Löschungen können übernommen werden. Wir planen eine unabhängige Wiederherstellung."},{"q":"Kann ich eine externe Kopie aufbewahren?","a":"Ja, unter Berücksichtigung von Sicherheit, Konnektivität und Speicher."},{"q":"Woher weiß ich, dass es funktioniert?","a":"Wir prüfen die Ausführung und führen vereinbarte Wiederherstellungstests durch."},{"q":"Ist eine Wiederherstellung nach jedem Vorfall möglich?","a":"Die Grenzen hängen von Strategie, Infrastruktur und Tests ab."},{"q":"Ersetzen Snapshots unabhängige Backups?","a":"Nein, sie ermöglichen frühere Zustände, hängen jedoch von der Infrastruktur ab."}]
 related: ["/servicos/gerenciamento-de-servidores","/servicos/virtualizacao-de-servidores","/servicos/dba-remoto"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

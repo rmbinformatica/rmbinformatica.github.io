@@ -19,6 +19,4 @@ process: ["Wir erfassen Ziele, Team und Werkzeuge.","Wir definieren den Bedarf a
 faq: [{"q":"Ersetzen Sie den Entwickler?","a":"Wir können technische Unterstützung bieten und die Verantwortlichkeiten projektbezogen festlegen."},{"q":"Arbeiten Sie mit allen KI-Assistenten?","a":"Die Beratung konzentriert sich auf das technische Ergebnis und bewertet die eingesetzten Werkzeuge."}]
 related: ["/servicos/revisao-arquitetura-software-ia","/servicos/auditoria-de-codigo-ia","/servicos/treinamento-de-ti"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

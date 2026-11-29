@@ -19,6 +19,4 @@ process: ["Wir prüfen Abhängigkeiten, Herstellervorgaben und Nutzung.","Wir de
 faq: [{"q":"Kann jedes ERP gehostet werden?","a":"Wir prüfen Architektur, Lizenzen und Anforderungen für eine passende Umgebung."},{"q":"Ist ERP-Support enthalten?","a":"Wir klären die Verantwortung und stimmen uns bei Bedarf mit dem Softwareanbieter ab."},{"q":"Wie dimensionieren Sie die Umgebung?","a":"Wir berücksichtigen Nutzer, Volumen, Last und technische Anforderungen."},{"q":"Prüfen Sie alle Funktionen?","a":"Verfügbarkeitsprüfungen betreffen definierte Prüfpunkte; Funktionstests werden separat bewertet."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/gerenciamento-cpanel","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Wir erfassen Anwendungen, Dienste und Infrastruktur.","Wir definieren
 faq: [{"q":"Arbeiten Sie mit Umgebungen von Drittanbietern?","a":"Ja, mit autorisiertem Zugang."},{"q":"Ist Anwendungsentwicklung enthalten?","a":"Unser Schwerpunkt ist die Umgebung; Entwicklung kann separat bewertet werden."},{"q":"Kann jede Anwendung containerisiert werden?","a":"Wir prüfen Architektur, Abhängigkeiten, Lizenzen, Persistenz und Betrieb."},{"q":"Können Sie Deployments automatisieren?","a":"Ja, unter Berücksichtigung von Repository, Infrastruktur, Tests und Rollback."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

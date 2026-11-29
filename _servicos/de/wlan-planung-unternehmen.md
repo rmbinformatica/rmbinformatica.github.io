@@ -19,6 +19,4 @@ process: ["Wir erfassen Bereiche, Geräte und Nutzungsarten.","Wir bewerten Infr
 faq: [{"q":"Verbessern mehr Access Points immer das WLAN?","a":"Platzierung, Störungen, Kanäle und Kapazität sind entscheidend."},{"q":"Kann ich vorhandene Geräte weiterverwenden?","a":"Wir prüfen Kompatibilität und Kapazität vor einem Austausch."},{"q":"Planen Sie Gastnetzwerke?","a":"Ja, getrennt vom internen Netzwerk."},{"q":"Können Sie eine Anmeldeseite erstellen?","a":"Ja, angepasst an Geräte, Authentifizierung und Datenminimierung."}]
 related: ["/servicos/redes-corporativas-natal","/servicos/cabeamento-estruturado-natal"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

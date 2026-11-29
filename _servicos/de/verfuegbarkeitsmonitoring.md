@@ -19,6 +19,4 @@ process: ["Wir erfassen Dienste und Prüfpunkte.","Wir definieren Prüfintervall
 faq: [{"q":"Muss ich meine Systeme bei RMB hosten?","a":"Nein, wir können Dienste anderer Anbieter über erreichbare und autorisierte Prüfpunkte überwachen."},{"q":"Ist persönlicher Support rund um die Uhr enthalten?","a":"Die Prüfungen erfolgen automatisiert; Reaktionszeiten und Verantwortlichkeiten werden separat vereinbart."},{"q":"Prüfen Sie alle Systemfunktionen?","a":"Die Prüfungen betreffen konfigurierte Endpunkte, nicht zwangsläufig alle Funktionen oder die tatsächliche Nachrichtenzustellung."},{"q":"Kann ich den Status mit meinen Kunden teilen?","a":"Ja, wir bewerten Statusseiten und Berechtigungen entsprechend Ihren Anforderungen."}]
 related: ["/servicos/monitoramento-de-infraestrutura","/servicos/hospedagem-de-sites","/servicos/gerenciamento-de-servidores","/servicos/bots-e-notificacoes"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Wir erfassen Anwendungen und Ressourcen.","Wir definieren Betriebsmod
 faq: [{"q":"Worin unterscheiden sich die Modelle?","a":"Beim Managed VPS vereinbaren wir Administrationsaufgaben; beim Unmanaged VPS verwaltet Ihr Team das System."},{"q":"Sind Backups enthalten?","a":"Datenschutz und Wiederherstellung werden im Angebot festgelegt."},{"q":"Kann ich Ressourcen erweitern?","a":"Wir prüfen die Möglichkeiten der jeweiligen Infrastruktur."},{"q":"Kann ich nur Monitoring buchen?","a":"Ja, erreichbare Dienste lassen sich ohne Administration des Betriebssystems überwachen."}]
 related: ["/servicos/gerenciamento-de-servidores","/servicos/servidores-linux","/servicos/hospedagem-de-sistemas","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

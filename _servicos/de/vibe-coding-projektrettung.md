@@ -19,6 +19,4 @@ process: ["Wir prüfen Projektzustand und Ziele.","Wir schlagen Strategie und Pr
 faq: [{"q":"Kann vorhandener Code immer gerettet werden?","a":"Wir bewerten seinen Zustand und den Wiederherstellungsaufwand im Vergleich zu Alternativen."},{"q":"Können Sie mit Projekten verschiedener KI-Werkzeuge arbeiten?","a":"Ja, wir prüfen Technologien, verfügbaren Code und autorisierte Zugänge."}]
 related: ["/servicos/auditoria-de-codigo-ia","/servicos/preparacao-aplicacoes-ia-producao","/servicos/modernizacao-de-sistemas-legados"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

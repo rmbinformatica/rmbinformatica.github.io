@@ -19,6 +19,4 @@ process: ["Wir erfassen Systeme und Informationsflüsse.","Wir definieren Schnit
 faq: [{"q":"Können Sie beliebige Plattformen verbinden?","a":"Wir prüfen verfügbare APIs, Dokumentation und Berechtigungen."},{"q":"Lässt sich der Datenaustausch automatisieren?","a":"Ja, wir definieren Häufigkeit und Mechanismen entsprechend dem Prozess."}]
 related: ["/servicos/software-sob-medida","/servicos/conversores-de-arquivos","/servicos/bots-e-notificacoes"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

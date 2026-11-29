@@ -19,6 +19,4 @@ process: ["Wir erfassen Nutzer, Anforderungen und Projektzustand.","Wir definier
 faq: [{"q":"Können Sie jeden Prototyp veröffentlichen?","a":"Wir bewerten zunächst Zustand, Anforderungen und Risiken, um den geeigneten Weg festzulegen."},{"q":"Ist anschließender Support enthalten?","a":"Wir können Hosting, Monitoring und Wartung entsprechend dem Anwendungsbedarf vereinbaren."}]
 related: ["/servicos/revisao-arquitetura-software-ia","/servicos/consultoria-docker","/servicos/hospedagem-de-sistemas"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

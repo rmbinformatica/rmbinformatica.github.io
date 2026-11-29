@@ -7,6 +7,4 @@ category_id: "backup"
 translation_key: "category-backup"
 permalink: "/de/dienstleistungen/backup-und-betriebskontinuitaet/"
 services: ["/de/dienstleistungen/unternehmens-backup/"]
-noindex: true
-sitemap: false
 ---

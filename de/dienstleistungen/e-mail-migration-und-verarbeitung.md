@@ -7,6 +7,4 @@ category_id: "mail"
 translation_key: "category-mail"
 permalink: "/de/dienstleistungen/e-mail-migration-und-verarbeitung/"
 services: ["/de/dienstleistungen/e-mail-migration/","/de/dienstleistungen/e-mail-automatisierung/"]
-noindex: true
-sitemap: false
 ---

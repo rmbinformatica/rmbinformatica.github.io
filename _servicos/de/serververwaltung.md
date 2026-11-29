@@ -19,6 +19,4 @@ process: ["Wir erfassen Systeme, Funktionen und Zugänge.","Wir definieren Leist
 faq: [{"q":"Verwalten Sie Server von Drittanbietern?","a":"Ja, bei autorisiertem Zugang und technischer Kompatibilität."},{"q":"Sind Lizenzen und Hosting enthalten?","a":"Diese Leistungen werden im Angebot ausgewiesen."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

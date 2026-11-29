@@ -19,6 +19,4 @@ process: ["Wir erfassen Hardware, Systeme und Abhängigkeiten.","Wir definieren 
 faq: [{"q":"Kann ich vorhandene Server weiterverwenden?","a":"Wir bewerten Kapazität, Kompatibilität und Zustand der Hardware."},{"q":"Erfordert die Migration eine Unterbrechung?","a":"Wir planen das Zeitfenster nach Architektur und Bedarf."},{"q":"Können Sie SDN einrichten?","a":"Ja, wir bewerten Plattform, Topologie und Anforderungen."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

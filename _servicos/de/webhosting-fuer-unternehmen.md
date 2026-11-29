@@ -19,6 +19,4 @@ process: ["Wir erfassen Technologien, Domain, Datenvolumen und Supportbedarf.","
 faq: [{"q":"Muss ich meine Domain übertragen?","a":"Nicht unbedingt. Wir prüfen die DNS-Einträge, um Ihren bisherigen Registrar nach Möglichkeit beizubehalten."},{"q":"Ist HTTPS enthalten?","a":"Konfiguration und Erneuerung der Zertifikate werden im Angebot festgelegt."},{"q":"Arbeiten Sie mit Agenturen zusammen?","a":"Ja, wir können eine Lösung für die Websites Ihrer Kunden erarbeiten."},{"q":"Kann ich meine Website überwachen lassen?","a":"Ja, automatisierte Prüfungen und Benachrichtigungen sind möglich."}]
 related: ["/servicos/hospedagem-email","/servicos/hospedagem-de-sistemas","/servicos/consultoria-cloudflare","/servicos/assessoria-registro-de-dominios","/servicos/monitoramento-de-disponibilidade"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

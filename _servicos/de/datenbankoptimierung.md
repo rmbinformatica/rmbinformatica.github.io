@@ -19,6 +19,4 @@ process: ["Wir erfassen Symptome, Last und Technologie.","Wir analysieren Abfrag
 faq: [{"q":"Garantieren Sie eine bestimmte Leistungssteigerung?","a":"Wir messen die Ergebnisse anhand identifizierter Probleme und der jeweiligen Umgebung."},{"q":"Können Sie an Produktivdatenbanken arbeiten?","a":"Ja, mit Zugriffskontrollen und geplanten Änderungen."}]
 related: ["/servicos/dba-remoto","/servicos/engenharia-de-dados-etl","/servicos/relatorios-personalizados"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

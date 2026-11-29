@@ -19,6 +19,4 @@ process: ["Wir erfassen Distribution, Anwendung und Abhängigkeiten.","Wir defin
 faq: [{"q":"Arbeiten Sie mit Cloud-Servern?","a":"Ja, mit autorisiertem Zugang."},{"q":"Muss ich eine ältere Anwendung zusammen mit dem Betriebssystem aktualisieren?","a":"Wir prüfen Kompatibilitätsalternativen vor Änderungen."},{"q":"Unterstützen Sie alle Distributionen?","a":"Wir prüfen Version, Distribution und Anforderungen."}]
 related: ["/servicos/servidores-em-natal","/servicos/windows-server","/servicos/virtualizacao-de-servidores"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

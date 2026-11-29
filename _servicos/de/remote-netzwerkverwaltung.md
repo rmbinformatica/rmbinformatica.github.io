@@ -19,6 +19,4 @@ process: ["Wir erfassen Standorte, Geräte und Zugänge.","Wir definieren Verant
 faq: [{"q":"Verwalten Sie mehrere Standorte?","a":"Ja, entsprechend Konnektivität und Fernzugriff."},{"q":"Ist die physische Installation enthalten?","a":"Unser Schwerpunkt ist die Fernverwaltung; Arbeiten vor Ort werden separat koordiniert."}]
 related: ["/servicos/suporte-de-ti-para-empresas","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-infraestrutura"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

@@ -19,6 +19,4 @@ process: ["Wir erfassen Nutzer, Anwendungen, Versionen und Lizenzen.","Wir defin
 faq: [{"q":"Kann ich meine Domäne behalten?","a":"Wir prüfen Integrität und Version, um zwischen Wartung und Migration zu entscheiden."},{"q":"Benötigt der Fernzugriff Lizenzen?","a":"Das hängt von Nutzungsmodell und Benutzern ab; wir bewerten es im Angebot."},{"q":"Konfigurieren Sie Ordnerberechtigungen?","a":"Ja, anhand freigegebener Gruppen und Regeln."}]
 related: ["/servicos/servidores-em-natal","/servicos/servidores-linux","/servicos/virtualizacao-de-servidores"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

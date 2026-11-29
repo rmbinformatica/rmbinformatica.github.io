@@ -19,6 +19,4 @@ process: ["Wir erfassen Anbieter, Postfächer und Volumen.","Wir definieren Vera
 faq: [{"q":"Kann ich meine Adressen behalten?","a":"In vielen Fällen ja, abhängig von Domainkontrolle und Zielanbieter."},{"q":"Migrieren Sie Kontakte und Kalender?","a":"Wir bewerten diese separat entsprechend den Anbietern."},{"q":"Werde ich keine Nachrichten mehr empfangen?","a":"Wir planen den Übergang, um Unterbrechungen unter Berücksichtigung der Anbieterbedingungen zu minimieren."},{"q":"Können Sie sehr große Postfächer migrieren?","a":"Wir prüfen Volumen, Grenzen und Fristen."},{"q":"Konvertieren Sie Archive?","a":"Ja, nach Prüfung von Formaten und Kompatibilität."}]
 related: ["/servicos/hospedagem-email","/servicos/assessoria-registro-de-dominios","/servicos/automacao-de-emails"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

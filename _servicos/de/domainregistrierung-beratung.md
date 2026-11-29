@@ -19,6 +19,4 @@ process: ["Wir erfassen Namen, Endungen und Zweck.","Wir prüfen Verfügbarkeit 
 faq: [{"q":"Wird die Domain auf mein Unternehmen registriert?","a":"Wir legen den Inhaber entsprechend den Regeln der Domainendung fest."},{"q":"Kann ich internationale Domains registrieren?","a":"Ja, wenn die jeweiligen Voraussetzungen erfüllt sind."},{"q":"Garantieren Sie die Verfügbarkeit?","a":"Sie kann sich vor der Registrierung ändern; Markenrechte sollten ebenfalls geprüft werden."},{"q":"Ist Hosting enthalten?","a":"Das sind separate Leistungen, die wir kombinieren können."}]
 related: ["/servicos/hospedagem-de-sites","/servicos/hospedagem-email","/servicos/consultoria-cloudflare"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

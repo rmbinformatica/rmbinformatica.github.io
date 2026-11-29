@@ -19,6 +19,4 @@ process: ["Wir definieren Kennzahlen und Quellen.","Wir konzipieren den Bericht 
 faq: [{"q":"Können Sie Daten aus meinem ERP nutzen?","a":"Wir bewerten autorisierten Zugriff und Datenstruktur."},{"q":"Können Sie regelmäßige Berichte erstellen?","a":"Ja, abhängig von Datenverfügbarkeit und Umgebung."}]
 related: ["/servicos/software-sob-medida","/servicos/dba-remoto","/servicos/automacao-de-emails"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

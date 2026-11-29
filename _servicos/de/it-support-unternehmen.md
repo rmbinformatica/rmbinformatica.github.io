@@ -19,6 +19,4 @@ process: ["Wir erfassen Nutzer, Geräte und wiederkehrende Probleme.","Wir defin
 faq: [{"q":"Ist der Support unbegrenzt?","a":"Das Angebot legt Umfang und Bedingungen fest."},{"q":"Kann ich einen einzelnen Einsatz anfragen?","a":"Ja, wir prüfen das Problem und die Verfügbarkeit."}]
 related: ["/servicos/gerenciamento-de-redes","/servicos/suporte-n2-terceirizado","/servicos/monitoramento-de-infraestrutura"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

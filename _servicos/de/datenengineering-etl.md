@@ -19,6 +19,4 @@ process: ["Wir erfassen autorisierte Quellen und Ziele.","Wir definieren Regeln 
 faq: [{"q":"Können Sie unterschiedliche Datenformate verarbeiten?","a":"Ja, wir bewerten Struktur, Volumen und Dokumentation."},{"q":"Können Sie regelmäßige Ladevorgänge automatisieren?","a":"Ja, abhängig von Quellen, Häufigkeit und Ressourcen."}]
 related: ["/servicos/dba-remoto","/servicos/conversores-de-arquivos","/servicos/relatorios-personalizados"]
 delivery: ["remote"]
-noindex: true
-sitemap: false
 ---

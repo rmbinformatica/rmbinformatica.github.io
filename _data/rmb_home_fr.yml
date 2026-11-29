@@ -1,0 +1,69 @@
+solutions:
+  - tone: msp
+    icon: 'M4 4h16v6H4z M4 14h16v6H4z M8 7h.01 M8 17h.01 M12 7h4 M12 17h4'
+    title: "Mon entreprise a besoin d'une informatique fiable"
+    description: "Infrastructure, serveurs, réseaux, assistance et supervision."
+    url: /fr/services/services-informatiques-geres/
+  - tone: cloud
+    icon: 'M5 17a4 4 0 0 1-1-8 6 6 0 0 1 11-3 5 5 0 0 1 3 11z M8 20h8'
+    title: "J'ai besoin d'hébergement pour mes applications et ma messagerie"
+    description: "Hébergement et services cloud adaptés à votre entreprise."
+    url: /fr/services/hebergement-et-cloud/
+  - tone: security
+    icon: 'M12 3 21 7v5c0 5-4 8-9 10-5-2-9-5-9-10V7z M8 12l3 3 5-6'
+    title: "Je dois protéger mes données"
+    description: "Sauvegarde, protection, connectivité et continuité d'activité."
+    url: /fr/services/sauvegarde-et-continuite/
+  - tone: automation
+    icon: 'M3 3h6v6H3z M15 15h6v6h-6z M9 6h6a3 3 0 0 1 3 3v6 M6 9v6a3 3 0 0 0 3 3h6'
+    title: "Je souhaite automatiser mes processus"
+    description: "Développement, intégrations et automatisation des tâches répétitives."
+    url: /fr/services/automatisation-des-processus/
+  - tone: diagnostic
+    icon: 'M4 19h16 M5 15l4-5 4 3 6-8 M16 5h3v3'
+    title: "Mon système est lent ou difficile à maintenir"
+    description: "Diagnostic, optimisation, bases de données et modernisation des applications."
+    url: /fr/services/conseil-et-formation/
+  - tone: ai
+    icon: 'M9 3v3 M15 3v3 M9 18v3 M15 18v3 M3 9h3 M3 15h3 M18 9h3 M18 15h3 M6 6h12v12H6z M9 9h6v6H9z'
+    title: "J'ai créé une solution avec l'IA et j'ai besoin d'aide"
+    description: "Évaluation, reprise et préparation à la production des applications créées avec l'IA."
+    url: /fr/services/ingenierie-solutions-ia/
+
+featured:
+  - tone: msp
+    kicker: "Infogérance"
+    title: "Services informatiques gérés"
+    description: "Réseaux, serveurs, assistance et supervision pour une exploitation plus fiable."
+    url: /fr/services/services-informatiques-geres/
+    icon: 'M4 4h16v6H4z M4 14h16v6H4z M8 7h.01 M8 17h.01 M12 7h4 M12 17h4'
+  - tone: monitor
+    kicker: "Disponibilité"
+    title: "Supervision des sites et applications"
+    description: "Recevez des alertes et consultez la disponibilité de vos services essentiels."
+    url: /fr/services/supervision-disponibilite/
+    icon: 'M2 12h5l3-7 4 14 3-7h5'
+  - tone: cloud
+    kicker: "Infrastructure cloud"
+    title: "Hébergement professionnel"
+    description: "Sites web, messagerie, applications et serveurs virtuels adaptés à vos besoins opérationnels."
+    url: /fr/services/hebergement-et-cloud/
+    icon: 'M5 17a4 4 0 0 1-1-8 6 6 0 0 1 11-3 5 5 0 0 1 3 11z M8 20h8'
+  - tone: security
+    kicker: "Continuité"
+    title: "Sauvegarde et restauration"
+    description: "Protégez vos informations et préparez la restauration de vos services après un incident."
+    url: /fr/services/sauvegarde-et-continuite/
+    icon: 'M12 3 21 7v5c0 5-4 8-9 10-5-2-9-5-9-10V7z M8 12l3 3 5-6'
+  - tone: automation
+    kicker: "Productivité"
+    title: "Automatisation des processus"
+    description: "Réduisez les tâches répétitives et améliorez la cohérence de vos processus."
+    url: /fr/services/automatisation-des-processus/
+    icon: 'M3 3h6v6H3z M15 15h6v6h-6z M9 6h6a3 3 0 0 1 3 3v6 M6 9v6a3 3 0 0 0 3 3h6'
+  - tone: ai
+    kicker: "Ingénierie logicielle"
+    title: "Logiciels développés avec l'IA"
+    description: "Évaluez, récupérez et préparez les applications créées avec l'IA pour un usage professionnel."
+    url: /fr/services/ingenierie-solutions-ia/
+    icon: 'M9 3v3 M15 3v3 M9 18v3 M15 18v3 M3 9h3 M3 15h3 M18 9h3 M18 15h3 M6 6h12v12H6z M9 9h6v6H9z'

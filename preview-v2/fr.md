@@ -1,5 +1,5 @@
 ---
-layout: rmb-preview-localized
+layout: rmb-home-fr
 title: RMB Informática
 description: "Infrastructure, logiciels et assistance technique avec une communication claire."
 lang: fr

@@ -1,25 +1,43 @@
 {% assign form_locale = page.lang | default: 'pt-BR' %}
 {% assign form_ui = site.data.proposal_ui %}
 {% assign questions = site.data.proposal_forms[page.proposal_form] %}
+{% assign processor = site.data.form_processor %}
+{% assign processor_lang = form_locale | downcase | split: '-' | first %}
 {% if questions %}
 <section id="proposal" class="rmb-section"><div class="rmb-container"><div class="rmb-cta rmb-proposal">
 <h2>{{ form_ui.title[form_locale] | escape }}</h2><p>{{ form_ui.intro[form_locale] | escape }}</p>
-<p id="proposal-status" role="status">{{ form_ui.preview[form_locale] | escape }}</p>
-<form class="rmb-proposal-form" data-proposal-form="{{ page.proposal_form | escape }}" data-page-id="{{ page.page_id | escape }}" data-service-ids="{{ page.service_ids | join: ',' | escape }}" data-locale="{{ form_locale | escape }}" autocomplete="off">
+{% unless processor.enabled %}<p role="status">{{ form_ui.preview[form_locale] | escape }}</p>{% endunless %}
+<form class="rmb-proposal-form" data-proposal-form="{{ page.proposal_form | escape }}" data-page-id="{{ page.page_id | escape }}" data-service-ids="{{ page.service_ids | join: ',' | escape }}" data-locale="{{ form_locale | escape }}" {% if processor.enabled %}action="{{ processor.endpoint | escape }}" method="post" data-rmb-form{% endif %} autocomplete="off">
+<input type="hidden" name="lang" value="{{ processor_lang | escape }}">
+<input type="hidden" name="form_id" value="{{ page.proposal_form | escape }}">
+<input type="hidden" name="page_id" value="{{ page.page_id | escape }}">
+<input type="hidden" name="service_ids" value="{{ page.service_ids | join: ',' | escape }}">
+<input type="hidden" name="source_path" value="{{ page.url | escape }}">
 <p>{{ form_ui.required[form_locale] | escape }}</p>
 <div class="rmb-form-grid">
 {% assign common = "name,email,phone,company" | split: "," %}
 {% for key in common %}
 <label for="proposal-{{ key }}">{{ form_ui[key][form_locale] | escape }}{% unless key == 'company' %} *{% endunless %}
-<input id="proposal-{{ key }}" name="{{ key }}" type="{% if key == 'email' %}email{% elsif key == 'phone' %}tel{% else %}text{% endif %}" maxlength="{% if key == 'phone' %}40{% else %}254{% endif %}" {% unless key == 'company' %}required{% endunless %} autocomplete="{% case key %}{% when 'name' %}name{% when 'email' %}email{% when 'phone' %}tel{% when 'company' %}organization{% endcase %}"></label>
+<input id="proposal-{{ key }}" name="{% case key %}{% when 'name' %}nome{% when 'phone' %}celular{% when 'company' %}empresa{% else %}email{% endcase %}" type="{% if key == 'email' %}email{% elsif key == 'phone' %}tel{% else %}text{% endif %}" maxlength="{% if key == 'phone' %}40{% else %}254{% endif %}" {% unless key == 'company' %}required{% endunless %} autocomplete="{% case key %}{% when 'name' %}name{% when 'email' %}email{% when 'phone' %}tel{% when 'company' %}organization{% endcase %}"></label>
 {% endfor %}
 {% for question in questions %}
 <label for="proposal-q-{{ question.id }}">{{ question.label[form_locale] | escape }}
 {% if question.type == 'select' %}<select id="proposal-q-{{ question.id }}" name="answer_{{ question.id }}"><option value="">{{ form_ui.choose[form_locale] | escape }}</option>{% for option in question.options %}<option value="{{ option.value | escape }}">{{ option.label[form_locale] | escape }}</option>{% endfor %}</select>{% else %}<input id="proposal-q-{{ question.id }}" name="answer_{{ question.id }}" type="text" maxlength="254">{% endif %}</label>
 {% endfor %}
-</div><label for="proposal-notes">{{ form_ui.notes[form_locale] | escape }}<textarea id="proposal-notes" name="notes" rows="4" maxlength="2000" aria-describedby="proposal-privacy"></textarea></label>
+</div><label for="proposal-notes">{{ form_ui.notes[form_locale] | escape }}<textarea id="proposal-notes" name="mensagem" rows="4" maxlength="2000" aria-describedby="proposal-privacy"></textarea></label>
 <p id="proposal-privacy">{{ form_ui.privacy[form_locale] | escape }}</p>
-<button class="rmb-button" type="submit" disabled>{{ form_ui.send[form_locale] | escape }}</button>
+{% if processor.enabled %}
+<label class="rmb-form-consent"><input type="checkbox" name="privacy_ack" value="1" required> {{ form_ui.privacy_ack[form_locale] | escape }}</label>
+<div hidden aria-hidden="true"><input type="text" name="website_hp" tabindex="-1" autocomplete="off"></div>
+<div class="cf-turnstile" data-sitekey="{{ processor.site_key | escape }}" data-action="form_submit" data-language="{{ processor_lang | escape }}" data-theme="auto" data-size="flexible"></div>
+{% endif %}
+<button class="rmb-button" type="submit"{% unless processor.enabled %} disabled{% endunless %}>{{ form_ui.send[form_locale] | escape }}</button>
+<p id="proposal-status" data-rmb-form-status role="status" aria-live="polite" aria-atomic="true"></p>
 </form></div></div></section>
+{% if processor.enabled %}
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script src="{{ '/assets/js/form-processor.js' | relative_url }}" defer></script>
+{% else %}
 <script src="{{ '/assets/js/proposal.js' | relative_url }}" defer></script>
+{% endif %}
 {% endif %}

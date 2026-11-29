@@ -128,7 +128,7 @@ def validate_english(root, urls):
             if page.forms:
                 assert len(page.forms) == 1 and page.forms[0].get("data-locale") == "en", route
                 assert "Frequently asked questions" in html and "Request a proposal" in html, route
-                assert "Submission is not available yet" in html, route
+                assert 'data-rmb-form' in html or 'Submission is not available yet' in html, route
             else:
                 assert "Explore our solutions" in html and "Explore service" in html, route
         seen[route] = {urlsplit(x).path for x in page.links if x.startswith("/en/") or x.startswith("/preview-v2/en/")}
@@ -179,7 +179,7 @@ def validate_spanish(root, urls):
             if page.forms:
                 assert len(page.forms) == 1 and page.forms[0].get("data-locale") == "es", route
                 assert "Preguntas frecuentes" in html and "Solicitar propuesta" in html, route
-                assert "disabled" in html, route
+                assert 'data-rmb-form' in html or 'disabled' in html, route
             else:
                 assert "Conoce nuestras soluciones" in html and "Conocer servicio" in html, route
         seen[route] = {urlsplit(x).path for x in page.links if x.startswith("/es/") or x.startswith("/preview-v2/es/")}
@@ -231,7 +231,7 @@ def validate_italian(root, urls):
             if page.forms:
                 assert len(page.forms) == 1 and page.forms[0].get("data-locale") == "it", route
                 assert "Domande frequenti" in html and "Richiedi un preventivo" in html, route
-                assert "disabled" in html, route
+                assert 'data-rmb-form' in html or 'disabled' in html, route
             else:
                 assert "Scopri le nostre soluzioni" in html and "Scopri il servizio" in html, route
         seen[route] = {urlsplit(x).path for x in page.links if x.startswith("/it/") or x.startswith("/preview-v2/it/")}
@@ -284,7 +284,7 @@ def validate_french(root, urls):
             if page.forms:
                 assert len(page.forms) == 1 and page.forms[0].get("data-locale") == "fr", route
                 assert "Questions fréquentes" in html and "Demander un devis" in html, route
-                assert "disabled" in html, route
+                assert 'data-rmb-form' in html or 'disabled' in html, route
             else:
                 assert "Découvrez nos solutions" in html and "Découvrir le service" in html, route
         seen[route] = {urlsplit(x).path for x in page.links if x.startswith("/fr/") or x.startswith("/preview-v2/fr/")}
@@ -338,7 +338,7 @@ def validate_german(root, urls):
             if page.forms:
                 assert len(page.forms) == 1 and page.forms[0].get("data-locale") == "de", route
                 assert "Häufig gestellte Fragen" in html and "Angebot anfragen" in html, route
-                assert "disabled" in html, route
+                assert 'data-rmb-form' in html or 'disabled' in html, route
             else:
                 assert "Entdecken Sie unsere Lösungen" in html and "Dienstleistung entdecken" in html, route
         seen[route] = {urlsplit(x).path for x in page.links if x.startswith("/de/") or x.startswith("/preview-v2/de/")}

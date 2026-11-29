@@ -129,3 +129,8 @@ p{margin:0 0 1rem}code,pre{font-family:var(--mono)}pre{overflow:auto}
 @media(hover:hover) and (pointer:fine){.rmb-home .rmb-category[data-tone]:hover{border-color:var(--tone-accent);box-shadow:0 8px 24px #0003}}
 
 .rmb-chat-link{background:none;border:0;padding:0;color:var(--link);text-decoration:underline;text-underline-offset:.2em}.rmb-chat-link:disabled,[data-chat-load]:disabled{cursor:wait;opacity:.75}
+
+.rmb-proposal-form .rmb-form-consent { display:flex; align-items:flex-start; gap:.5rem; }
+.rmb-proposal-form .rmb-form-consent input { width:auto; flex:none; margin-top:.25rem; }
+.rmb-proposal-form .cf-turnstile { max-width:100%; margin-block:1rem; }
+.rmb-proposal-form [data-rmb-form-status] { overflow-wrap:anywhere; }

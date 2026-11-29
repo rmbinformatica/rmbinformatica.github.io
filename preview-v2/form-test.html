@@ -13,7 +13,7 @@ noindex: true
       <h1>Homologação do processador de formulários</h1>
       <p>Teste interno de desenvolvimento. Utilize somente dados fictícios. O envio grava uma solicitação de teste e tenta notificar o responsável pelo Telegram.</p>
       <p>O formulário utiliza o mesmo JavaScript compartilhado previsto para as páginas comerciais. Para testar a deduplicação, envie novamente os mesmos valores após a renovação do CAPTCHA.</p>
-      <form class="rmb-proposal-form" action="https://rmbinformatica.com.br/contatinhos/" method="post" data-rmb-form autocomplete="off">
+      <form class="rmb-proposal-form" action="{{ site.data.form_processor.endpoint | escape }}" method="post" data-rmb-form autocomplete="off">
         <input type="hidden" name="form_id" value="homologacao">
         <input type="hidden" name="service_id" value="teste-form-processor">
         <input type="hidden" name="ambiente" value="preview">
@@ -60,7 +60,7 @@ noindex: true
         <div hidden aria-hidden="true">
           <input type="text" name="website_hp" tabindex="-1" autocomplete="off">
         </div>
-        <div class="cf-turnstile" data-sitekey="0x4AAAAAAGYsYzOwGU00ESmD" data-action="form_submit" data-language="pt" data-theme="auto"></div>
+        <div class="cf-turnstile" data-sitekey="{{ site.data.form_processor.site_key | escape }}" data-action="form_submit" data-language="pt" data-theme="auto"></div>
         <button class="rmb-button" type="submit">Enviar teste</button>
         <p data-rmb-form-status role="status" aria-live="polite" aria-atomic="true"></p>
       </form>

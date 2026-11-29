@@ -120,11 +120,19 @@
     "de": "Prüfen Sie die Pflichtfelder."
   },
   "privacy": {
-    "pt-BR": "Não informe senhas ou credenciais.",
-    "en": "Do not enter passwords or credentials.",
-    "es": "No introduzcas contraseñas ni credenciales.",
-    "it": "Non inserire password o credenziali.",
-    "fr": "Ne saisissez pas de mots de passe ni d’identifiants secrets.",
-    "de": "Keine Passwörter oder Zugangsdaten eingeben."
+    "pt-BR": "A RMB Informática utilizará os dados informados para analisar e responder à sua solicitação comercial. O envio é protegido pelo Cloudflare Turnstile; recebemos notificações pelo Telegram. Não informe senhas ou credenciais.",
+    "en": "RMB Informática will use your details to assess and respond to your business inquiry. Cloudflare Turnstile protects submission; we receive notifications via Telegram. Do not enter passwords or credentials.",
+    "es": "RMB Informática utilizará los datos facilitados para evaluar y responder a tu solicitud comercial. El envío está protegido por Cloudflare Turnstile; recibimos notificaciones por Telegram. No introduzcas contraseñas ni credenciales.",
+    "it": "RMB Informática utilizzerà i dati forniti per valutare e rispondere alla tua richiesta commerciale. L’invio è protetto da Cloudflare Turnstile; riceviamo notifiche tramite Telegram. Non inserire password o credenziali.",
+    "fr": "RMB Informática utilisera les données fournies pour étudier votre demande commerciale et y répondre. L’envoi est protégé par Cloudflare Turnstile ; nous recevons des notifications via Telegram. Ne saisissez pas de mots de passe ni d’identifiants secrets.",
+    "de": "RMB Informática verwendet die angegebenen Daten zur Prüfung und Beantwortung Ihrer geschäftlichen Anfrage. Cloudflare Turnstile schützt die Übermittlung; wir erhalten Benachrichtigungen über Telegram. Geben Sie keine Passwörter oder Zugangsdaten ein."
+  },
+  "privacy_ack": {
+    "pt-BR": "Li o aviso sobre o tratamento dos dados desta solicitação.",
+    "en": "I have read the notice about the processing of my inquiry data.",
+    "es": "He leído el aviso sobre el tratamiento de los datos de mi solicitud.",
+    "it": "Ho letto l’informativa sul trattamento dei dati della mia richiesta.",
+    "fr": "J’ai lu la notice relative au traitement des données de ma demande.",
+    "de": "Ich habe den Hinweis zur Verarbeitung meiner Anfragedaten gelesen."
   }
 }

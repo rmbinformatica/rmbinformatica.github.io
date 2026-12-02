@@ -5,12 +5,12 @@ root=Path(sys.argv[1])
 slugs=["hospedagem-de-sites","hospedagem-email","hospedagem-de-sistemas","gerenciamento-cpanel","consultoria-cloudflare","assessoria-registro-de-dominios"]
 cloud_slugs=slugs.copy()
 msp_slugs=["gerenciamento-de-redes","suporte-de-ti-para-empresas","suporte-n2-terceirizado","monitoramento-de-infraestrutura","dba-remoto","gerenciamento-de-servidores","virtualizacao-de-servidores","consultoria-docker","implantacao-service-desk"]
-server_slugs=["servidores-em-natal","windows-server","servidores-linux"]
-infra_slugs=["redes-corporativas-natal","cabeamento-estruturado-natal","wifi-corporativo-natal"]
-security_slugs=["firewall-corporativo","vpn-empresarial","redundancia-de-internet-natal"]
+server_slugs=["servidores","windows-server","servidores-linux"]
+infra_slugs=["redes-corporativas","cabeamento-estruturado","wifi-corporativo"]
+security_slugs=["firewall-corporativo","vpn-empresarial","redundancia-de-internet"]
 backup_slugs=["backup-corporativo"]
 development_slugs=["migracao-de-emails","automacao-de-emails","software-sob-medida","automacao-de-infraestrutura","bots-e-notificacoes","relatorios-personalizados"]
-final_slugs=["padronizacao-de-estacoes","solucoes-open-source","nextcloud-empresarial","consultoria-de-ti-natal","documentacao-de-ti"]
+final_slugs=["padronizacao-de-estacoes","solucoes-open-source","nextcloud-empresarial","consultoria-de-ti","documentacao-de-ti"]
 slugs+=msp_slugs+server_slugs+infra_slugs+security_slugs+backup_slugs+development_slugs+final_slugs
 slugs+=["plano-de-contingencia","conversores-de-arquivos","integracao-de-sistemas-api","modernizacao-de-sistemas-legados","engenharia-de-dados-etl","otimizacao-de-banco-de-dados"]
 slugs+=["atendimento-online","criacao-de-sites","criacao-de-landing-pages","base-de-conhecimento","treinamento-de-ti"]
@@ -33,11 +33,11 @@ for slug in cloud_slugs:
 msp=(root/'servicos/servicos-gerenciados-ti/index.html').read_text(encoding='utf-8')
 for slug in msp_slugs:
     assert 'href="/servicos/'+slug+'"' in msp, slug
-for category_slug, category_slugs in [('sistemas-e-servidores', ["servidores-em-natal","windows-server","servidores-linux","virtualizacao-de-servidores","dba-remoto","gerenciamento-de-servidores","hospedagem-email"]), ('infraestrutura-empresarial', ["redes-corporativas-natal","cabeamento-estruturado-natal","wifi-corporativo-natal"])]:
+for category_slug, category_slugs in [('sistemas-e-servidores', ["servidores","windows-server","servidores-linux","virtualizacao-de-servidores","dba-remoto","gerenciamento-de-servidores","hospedagem-email"]), ('infraestrutura-empresarial', ["redes-corporativas","cabeamento-estruturado","wifi-corporativo"])]:
     category_html=(root/'servicos'/category_slug/'index.html').read_text(encoding='utf-8')
     for slug in category_slugs:
         assert 'href="/servicos/'+slug+'"' in category_html, slug
-for category_slug, category_slugs in [('seguranca-e-conectividade', ["firewall-corporativo","vpn-empresarial","redundancia-de-internet-natal","suporte-de-ti-para-empresas","wifi-corporativo-natal","solucoes-open-source","monitoramento-de-infraestrutura"]), ('backup-e-continuidade', ["backup-corporativo"])]:
+for category_slug, category_slugs in [('seguranca-e-conectividade', ["firewall-corporativo","vpn-empresarial","redundancia-de-internet","suporte-de-ti-para-empresas","wifi-corporativo","solucoes-open-source","monitoramento-de-infraestrutura"]), ('backup-e-continuidade', ["backup-corporativo"])]:
     category_html=(root/'servicos'/category_slug/'index.html').read_text(encoding='utf-8')
     for slug in category_slugs:
         assert 'href="/servicos/'+slug+'"' in category_html, slug
@@ -45,7 +45,7 @@ for category_slug, category_slugs in [('migracao-e-processamento-de-emails', ["m
     category_html=(root/'servicos'/category_slug/'index.html').read_text(encoding='utf-8')
     for slug in category_slugs:
         assert 'href="/servicos/'+slug+'"' in category_html, slug
-for category_slug, category_slugs in [["open-source-e-self-hosted",["solucoes-open-source","nextcloud-empresarial","bots-e-notificacoes"]],["consultoria-e-treinamento",["consultoria-de-ti-natal","documentacao-de-ti","implantacao-service-desk"]],["engenharia-de-dados",["dba-remoto","relatorios-personalizados"]]]:
+for category_slug, category_slugs in [["open-source-e-self-hosted",["solucoes-open-source","nextcloud-empresarial","bots-e-notificacoes"]],["consultoria-e-treinamento",["consultoria-de-ti","documentacao-de-ti","implantacao-service-desk"]],["engenharia-de-dados",["dba-remoto","relatorios-personalizados"]]]:
     category_html=(root/'servicos'/category_slug/'index.html').read_text(encoding='utf-8')
     for slug in category_slugs:
         assert 'href="/servicos/'+slug+'"' in category_html, slug
@@ -53,7 +53,7 @@ for category_slug, category_slugs in [["backup-e-continuidade",["backup-corporat
     category_html=(root/'servicos'/category_slug/'index.html').read_text(encoding='utf-8')
     for slug in category_slugs:
         assert 'href="/servicos/'+slug+'"' in category_html, slug
-for category_slug, category_slugs in [["open-source-e-self-hosted",["solucoes-open-source","nextcloud-empresarial","bots-e-notificacoes","atendimento-online"]],["consultoria-e-treinamento",["consultoria-de-ti-natal","documentacao-de-ti","implantacao-service-desk","treinamento-de-ti"]],["desenvolvimento-web",["criacao-de-sites","criacao-de-landing-pages","base-de-conhecimento","software-sob-medida"]]]:
+for category_slug, category_slugs in [["open-source-e-self-hosted",["solucoes-open-source","nextcloud-empresarial","bots-e-notificacoes","atendimento-online"]],["consultoria-e-treinamento",["consultoria-de-ti","documentacao-de-ti","implantacao-service-desk","treinamento-de-ti"]],["desenvolvimento-web",["criacao-de-sites","criacao-de-landing-pages","base-de-conhecimento","software-sob-medida"]]]:
     category_html=(root/'servicos'/category_slug/'index.html').read_text(encoding='utf-8')
     for slug in category_slugs:
         assert 'href="/servicos/'+slug+'"' in category_html, slug

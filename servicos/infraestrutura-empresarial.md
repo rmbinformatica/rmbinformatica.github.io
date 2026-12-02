@@ -6,5 +6,5 @@ lang: "pt-BR"
 category_id: "infra"
 translation_key: "category-infra"
 permalink: "/servicos/infraestrutura-empresarial/"
-services: ["/servicos/redes-corporativas-natal","/servicos/cabeamento-estruturado-natal","/servicos/wifi-corporativo-natal"]
+services: ["/servicos/redes-corporativas","/servicos/cabeamento-estruturado","/servicos/wifi-corporativo"]
 ---

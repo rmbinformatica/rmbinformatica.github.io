@@ -1,6 +1,40 @@
 # Approved permanent URL migrations. JSON syntax is valid YAML 1.2.
 {
   "redirects": [
-    {"from": "/contato.html", "to": "/contato", "status": 301}
+    {
+      "from": "/contato.html",
+      "to": "/contato",
+      "status": 301
+    },
+    {
+      "from": "/servicos/wifi-corporativo-natal",
+      "to": "/servicos/wifi-corporativo",
+      "status": 301
+    },
+    {
+      "from": "/servicos/redes-corporativas-natal",
+      "to": "/servicos/redes-corporativas",
+      "status": 301
+    },
+    {
+      "from": "/servicos/cabeamento-estruturado-natal",
+      "to": "/servicos/cabeamento-estruturado",
+      "status": 301
+    },
+    {
+      "from": "/servicos/consultoria-de-ti-natal",
+      "to": "/servicos/consultoria-de-ti",
+      "status": 301
+    },
+    {
+      "from": "/servicos/redundancia-de-internet-natal",
+      "to": "/servicos/redundancia-de-internet",
+      "status": 301
+    },
+    {
+      "from": "/servicos/servidores-em-natal",
+      "to": "/servicos/servidores",
+      "status": 301
+    }
   ]
 }

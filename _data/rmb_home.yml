@@ -23,7 +23,7 @@ solutions:
     icon: 'M4 19h16 M5 15l4-5 4 3 6-8 M16 5h3v3'
     title: Meu sistema está lento ou difícil de manter
     description: Diagnóstico, otimização, bancos de dados e modernização de aplicações.
-    url: /servicos/consultoria-de-ti-natal
+    url: /servicos/consultoria-de-ti
   - tone: ai
     icon: 'M9 3v3 M15 3v3 M9 18v3 M15 18v3 M3 9h3 M3 15h3 M18 9h3 M18 15h3 M6 6h12v12H6z M9 9h6v6H9z'
     title: Criei uma solução com IA e preciso de ajuda
